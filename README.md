@@ -19,12 +19,12 @@ Most existing systems are:
 **DropoutGuard AI** bridges this gap by unifying student performance and engagement telemetry into an explainable Machine Learning engine. Rather than making fatalistic predictions, it highlights emerging risk patterns so educators and academic advisors can intervene with personalized support while there is still time to turn outcomes around.
 
 ### Key Tenets
-1. **Calibrated ML Risk Estimation:** Trained on the official **UCI Machine Learning Repository Dataset** (*"Predict Students' Dropout and Academic Success"*, 4,424 records) with **0.925 ROC-AUC**.
-2. **Genuinely Learned Explainability ("Why?"):** Ranks contributing drivers based on empirical feature importances (e.g., *Multiple backlogs (40.5%)*, *Cumulative GPA (22.8%)*, *Attendance compliance (9.4%)*).
+1. **ML Risk Estimation:** Trained on the official **UCI Machine Learning Repository Dataset** (*"Predict Students' Dropout and Academic Success"*, 4,424 records) with **0.925 ROC-AUC** on the fixed 80/20 split (**0.906 ± 0.011** under 5-fold cross-validation; see [`ml/EVALUATION.md`](ml/EVALUATION.md)).
+2. **Model-Based Explainability ("Why?"):** Ranks contributing drivers using the Random Forest's feature importances and logistic-regression contributions (e.g., *Multiple backlogs (40.5%)*, *Cumulative GPA (22.8%)*, *Attendance & tuition-compliance proxy (9.4%)*). See *Known Limitations*.
 3. **Interactive What-If Simulator:** Allows faculty to test intervention scenarios (e.g., *Under this model scenario, improving attendance and completing missed coursework reduces predicted risk index significantly*).
 4. **Actionable Intervention Pipeline:** Translates predictive factors into scheduled faculty mentorship sessions, remedial tutoring, and coursework recovery plans.
 5. **Supportive Student View:** A transparent, non-alarming dashboard that encourages students with constructive milestones and advisor booking.
-6. **Technical Honesty:** Real public benchmark records from the UCI repository are clearly differentiated from the calibrated presentation demo scenario (`STU1024`).
+6. **Technical Honesty:** Real public benchmark records from the UCI repository are clearly differentiated from the scripted presentation demo scenario (`STU1024`), whose risk score is set by hand.
 
 ---
 
@@ -86,8 +86,8 @@ Evaluated on the held-out test set:
 | Metric | Random Forest (Selected Model) | Logistic Regression Baseline |
 | :--- | :--- | :--- |
 | **Accuracy** | **86.78%** | **85.88%** |
-| **Precision** | **79.25%** | **76.81%** |
-| **Recall** | **81.73%** | **79.60%** |
+| **Precision** | **76.51%** | **77.51%** |
+| **Recall** | **84.86%** | **78.87%** |
 | **F1-Score** | **80.47%** | **78.18%** |
 | **ROC-AUC Score** | **0.9251** | **0.9199** |
 | **Primary Advantage** | Captures non-linear credit backlog interactions | High linear interpretability |
@@ -102,13 +102,26 @@ Evaluated on the held-out test set:
 7. **LMS & Scholarship Engagement:** **4.1%**
 8. **Internal Exam / Admission Marks:** **2.3%**
 
+> **How these 8 features are built (`ml/train.py`).** They are engineered from the raw UCI columns, not measured separately: *attendance* is 85 or 65 from the day/evening class code, minus 15 for debtors and minus 20 for unpaid tuition (it takes only 6 distinct values); *assignment rate* is evaluations per enrolled unit, rescaled; *engagement* is 0.8 x assignment rate + 15 if scholarship holder; *internal marks* is the admission grade / 2. They are proxies and should not be read as real attendance, LMS activity or internal marks.
+
+---
+
+### Known Limitations
+- **Single split.** The headline 0.9251 ROC-AUC is one 80/20 split; 5-fold cross-validation of the same pipeline gives 0.906 ± 0.011. Models trained on the raw UCI columns reach 0.917-0.924 at the same information stage (`ml/EVALUATION.md`).
+- **Not an early warning as built.** The features use semester-1 and semester-2 results. Using only enrolment plus semester 1 data, raw-column models reach about 0.90.
+- **Feature proxies.** Attendance, engagement, assignment rate and internal marks are derived (see above).
+- **Probabilities are not calibrated.** The served Random Forest uses class weights and has not been calibrated (expected calibration error about 0.05 for a comparable model).
+- **What-if simulator and risk score.** `ml/predict.py` returns 0.65 x Random Forest probability + 0.35 x a hand-written heuristic, and the backend/seed data hard-code 78% for `STU1024`. The simulator shows model-assisted sensitivity, not causal effects.
+- **Explanations** are a heuristic blend of logistic-regression contributions and Random Forest importances, not SHAP values.
+- **Data.** One Portuguese institution; `Enrolled` students are treated as non-dropouts.
+
 ---
 
 ## 6. Demonstration Scenario (`STU1024`)
 - **Profile:** Kavya Sharma (B.Tech Computer Science, Semester 4)
-- **Type:** Calibrated synthetic demonstration scenario (clearly labeled in UI)
+- **Type:** Scripted synthetic demonstration scenario (clearly labeled in UI)
 - **Indicators:** Attendance: 58%, Current GPA: 6.2 (Previous: 7.1, Trend: -0.9), Assignments: 50%, Backlogs: 2, Internal Marks: 61, Engagement: 55%
-- **Calibrated Risk Score:** **78% — HIGH**
+- **Demo Risk Score (set by hand):** **78% — HIGH**. The trained Random Forest alone scores this profile at about 33%.
 - **What-If Simulation:** Attendance improved to 75% + Assignments to 85% ➔ **Risk decreases significantly**, illustrating early warning sensitivity.
 
 ---
@@ -193,7 +206,7 @@ Follow this structured 3-minute pitch flow to win the judges' vote:
    - Point out the **1,250 monitored students**, the clear breakdown (**84 High Risk, 213 Medium, 953 Low**), and the interactive attendance vs. risk correlation scatter plot.
    - Click the floating **ML Model Metrics button** to show the **0.925 ROC-AUC score on the real UCI dataset (4,424 records)**.
 3. **The Anchor Deep Dive (45 sec):**
-   - Click into demo student **`STU1024` (Kavya Sharma)**, clearly labeled as our calibrated demonstration scenario.
+   - Click into demo student **`STU1024` (Kavya Sharma)**, clearly labeled as our scripted demonstration scenario.
    - Highlight the **78% High Risk score**, the GPA drop (7.1 ➔ 6.2), and the **Risk Timeline** showing the progression from 21% in January to 78% in May.
 4. **"The Most Important Feature: Why?" (45 sec):**
    - Point to the **Explainable Factors card**: show that rather than giving an opaque probability, DropoutGuard explains *why* based on genuinely learned factors (Multiple course backlogs: 40% weight, Declining GPA: 28% weight, Low attendance: 18% weight).
