@@ -203,7 +203,7 @@ Follow this structured 3-minute pitch flow to win the judges' vote:
    > *"Colleges today don't fail students because of a lack of data—they fail because warning signals hide in isolated silos until it's too late. DropoutGuard AI is an early-warning and intervention platform designed to Detect, Explain, Intervene, and Monitor."*
 2. **The Bird's-Eye View (30 sec):** 
    - Open the **Admin Dashboard**.
-   - Point out the **1,250 monitored students**, the clear breakdown (**84 High Risk, 213 Medium, 953 Low**), and the interactive attendance vs. risk correlation scatter plot.
+   - Point out the **1,250 monitored students**, the clear breakdown (**138 High Risk, 145 Medium, 967 Low**), and the interactive attendance vs. risk correlation scatter plot.
    - Click the floating **ML Model Metrics button** to show the **0.925 ROC-AUC score on the real UCI dataset (4,424 records)**.
 3. **The Anchor Deep Dive (45 sec):**
    - Click into demo student **`STU1024` (Kavya Sharma)**, clearly labeled as our scripted demonstration scenario.

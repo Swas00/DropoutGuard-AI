@@ -22,7 +22,6 @@ import {
   VolumeX,
   Menu,
   X,
-  Globe,
   Sun,
   Moon
 } from 'lucide-react';
@@ -38,7 +37,7 @@ interface NavbarProps {
 
 export const Navbar: React.FC<NavbarProps> = ({ onOpenCommandPalette }) => {
   const location = useLocation();
-  const { user, isAuthenticated, logout, quickLoginDemo } = useAuth();
+  const { user, logout, quickLoginDemo } = useAuth();
   const { theme, toggleTheme } = useTheme();
   
   const [isAuthModalOpen, setIsAuthModalOpen] = useState(false);

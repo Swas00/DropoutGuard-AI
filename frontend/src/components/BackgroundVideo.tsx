@@ -11,9 +11,6 @@ import {
   Waves, 
   Volume2, 
   VolumeX, 
-  Crosshair, 
-  Tv, 
-  Activity,
   ChevronUp,
   ChevronDown
 } from 'lucide-react';
