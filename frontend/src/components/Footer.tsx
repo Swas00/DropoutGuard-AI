@@ -1,5 +1,5 @@
 import React from 'react';
-import { ShieldAlert, Heart, ExternalLink, Cpu, Lock, CheckCircle2, Sparkles, Activity } from 'lucide-react';
+import { ShieldAlert, Cpu, Lock, CheckCircle2, Sparkles, Activity } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 export const Footer: React.FC = () => {
