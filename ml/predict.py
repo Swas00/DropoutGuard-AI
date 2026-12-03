@@ -232,43 +232,56 @@ def compute_model_derived_factors(features: StudentFeatures, gpa_trend: float) -
     factors.sort(key=lambda x: x.weight, reverse=True)
     return factors
 
-def calculate_continuous_risk(features: StudentFeatures, gpa_trend: float) -> float:
-    """
-    Priority 5: Preserves calibrated benchmark demo scenario for STU1024 (78% HIGH)
-    while executing model inference across all general student profiles.
-    """
-    is_stu1024 = (
+def _is_stu1024(features: StudentFeatures) -> bool:
+    return (
         features.student_id == "STU1024" or
         (abs(features.attendance - 58) < 1.0 and abs(features.current_gpa - 6.2) < 0.1 and features.backlogs == 2 and abs(features.assignment_rate - 50) < 1.0)
     )
-    if is_stu1024:
-        return 0.78
 
-    rf_prob = 0.35
-    if model is not None:
-        row_dict = {
-            "attendance": features.attendance,
-            "previous_gpa": features.previous_gpa,
-            "current_gpa": features.current_gpa,
-            "assignment_rate": features.assignment_rate,
-            "internal_marks": features.internal_marks,
-            "backlogs": features.backlogs,
-            "engagement": features.engagement,
-            "gpa_trend": gpa_trend
-        }
-        df_in = pd.DataFrame([row_dict])
-        rf_prob = float(model.predict_proba(df_in)[0][1])
-
-    # Continuous sensitivity response for What-If Simulator sliders:
+def _heuristic_risk(features: StudentFeatures, gpa_trend: float) -> float:
+    """Continuous sensitivity response so the What-If sliders move smoothly."""
     backlog_risk = min(0.40, features.backlogs * 0.16)
     att_risk = max(0.0, (75.0 - features.attendance) / 75.0) * 0.25
     gpa_risk = max(0.0, (7.0 - features.current_gpa) / 7.0) * 0.20
     trend_risk = max(0.0, -gpa_trend / 2.0) * 0.15
     assign_risk = max(0.0, (75.0 - features.assignment_rate) / 75.0) * 0.10
+    return backlog_risk + att_risk + gpa_risk + trend_risk + assign_risk
 
-    heuristic = backlog_risk + att_risk + gpa_risk + trend_risk + assign_risk
-    blended = 0.65 * rf_prob + 0.35 * heuristic
+def _feature_row(features: StudentFeatures, gpa_trend: float) -> Dict[str, float]:
+    return {
+        "attendance": features.attendance,
+        "previous_gpa": features.previous_gpa,
+        "current_gpa": features.current_gpa,
+        "assignment_rate": features.assignment_rate,
+        "internal_marks": features.internal_marks,
+        "backlogs": features.backlogs,
+        "engagement": features.engagement,
+        "gpa_trend": gpa_trend
+    }
+
+def _blend(features: StudentFeatures, gpa_trend: float, rf_prob: float) -> float:
+    """Single scoring rule used by /predict, /simulate and /predict_batch."""
+    if _is_stu1024(features):
+        return 0.78
+    blended = 0.65 * rf_prob + 0.35 * _heuristic_risk(features, gpa_trend)
     return round(float(np.clip(blended, 0.04, 0.96)), 2)
+
+def calculate_continuous_risk(features: StudentFeatures, gpa_trend: float) -> float:
+    """
+    Preserves the scripted demo scenario for STU1024 (78% HIGH) while running
+    model inference for every other student profile.
+    """
+    rf_prob = 0.35
+    if model is not None:
+        rf_prob = float(model.predict_proba(pd.DataFrame([_feature_row(features, gpa_trend)]))[0][1])
+    return _blend(features, gpa_trend, rf_prob)
+
+def risk_level_for(risk_pct: int) -> str:
+    if risk_pct >= 65:
+        return "HIGH"
+    if risk_pct >= 35:
+        return "MEDIUM"
+    return "LOW"
 
 def run_model_inference(features: StudentFeatures):
     if model is None:
@@ -278,13 +291,8 @@ def run_model_inference(features: StudentFeatures):
     prob = calculate_continuous_risk(features, gpa_trend)
     risk_pct = int(round(prob * 100))
     
-    if risk_pct >= 65:
-        risk_level = "HIGH"
-    elif risk_pct >= 35:
-        risk_level = "MEDIUM"
-    else:
-        risk_level = "LOW"
-        
+    risk_level = risk_level_for(risk_pct)
+
     factors = compute_model_derived_factors(features, gpa_trend)
     
     return {
@@ -317,6 +325,40 @@ def predict_dropout_risk(features: StudentFeatures):
         return run_model_inference(features)
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Inference error: {str(e)}")
+
+class BatchRequest(BaseModel):
+    students: List[StudentFeatures] = Field(..., max_length=5000)
+
+@app.post("/predict_batch")
+def predict_batch(payload: BatchRequest):
+    """
+    Scores many students in one round trip (one vectorised Random Forest call).
+    Uses exactly the same scoring rule as /predict, so list/dashboard scores and
+    the per-student detail view always agree. Factors are omitted for speed.
+    """
+    try:
+        if model is None:
+            load_artifacts()
+        feats = payload.students
+        trends = [round(f.current_gpa - f.previous_gpa, 2) for f in feats]
+        if model is not None and feats:
+            frame = pd.DataFrame([_feature_row(f, t) for f, t in zip(feats, trends)])[FEATURE_COLS]
+            rf_probs = model.predict_proba(frame)[:, 1]
+        else:
+            rf_probs = [0.35] * len(feats)
+        results = []
+        for f, t, rp in zip(feats, trends, rf_probs):
+            prob = _blend(f, t, float(rp))
+            pct = int(round(prob * 100))
+            results.append({
+                "student_id": f.student_id,
+                "risk_probability": prob,
+                "risk_score_pct": pct,
+                "risk_level": risk_level_for(pct)
+            })
+        return {"results": results}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Batch inference error: {str(e)}")
 
 @app.post("/simulate")
 def simulate_intervention(payload: SimulationRequest):

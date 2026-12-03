@@ -2,8 +2,17 @@ const fs = require('fs');
 const path = require('path');
 const mongoose = require('mongoose');
 const bcrypt = require('bcryptjs');
+const axios = require('axios');
 
 const DATASET_CSV_PATH = path.join(__dirname, '../../ml/dataset/students_dataset.csv');
+
+function resolveMlUrl() {
+  let url = process.env.ML_API_URL || 'http://127.0.0.1:5001';
+  if (!url.startsWith('http://') && !url.startsWith('https://')) url = `http://${url}`;
+  return url;
+}
+
+const levelFor = (score) => (score >= 65 ? 'HIGH' : score >= 35 ? 'MEDIUM' : 'LOW');
 
 class DataStore {
   constructor() {
@@ -17,6 +26,11 @@ class DataStore {
   async init(mongoUri = process.env.MONGODB_URI || 'mongodb://localhost:27017/dropoutguard') {
     // 1. Load CSV data into memory first
     this.loadFromCSV();
+
+    // 1b. Re-score every student with the ML service so list/dashboard scores
+    //     match the per-student detail view. Falls back to the rule-based score
+    //     (and keeps retrying in the background) if the service is unreachable.
+    await this.rescoreAll();
     
     // 2. Attempt MongoDB connection with 3-second timeout
     try {
@@ -122,6 +136,69 @@ class DataStore {
 
     this.students = records;
     console.log(`✓ [DropoutGuard] Loaded ${this.students.length} student records from CSV.`);
+  }
+
+  // ------------------------------------------------------------------
+  // ML-backed scoring (single source of truth for risk scores)
+  // ------------------------------------------------------------------
+  toMlFeatures(s) {
+    return {
+      student_id: s.studentId,
+      attendance: s.attendance,
+      previous_gpa: s.previousGpa,
+      current_gpa: s.currentGpa,
+      assignment_rate: s.assignmentRate,
+      internal_marks: s.internalMarks,
+      backlogs: s.backlogs,
+      engagement: s.engagement
+    };
+  }
+
+  /** Scores a list of students via /predict_batch. Returns an array of { riskScore, riskLevel } or null on failure. */
+  async scoreWithMl(list, timeout = 8000) {
+    if (!list.length) return [];
+    try {
+      const res = await axios.post(`${resolveMlUrl()}/predict_batch`, {
+        students: list.map(s => this.toMlFeatures(s))
+      }, { timeout });
+      const results = res.data && res.data.results;
+      if (!Array.isArray(results) || results.length !== list.length) return null;
+      return results.map(r => ({ riskScore: r.risk_score_pct, riskLevel: r.risk_level }));
+    } catch (err) {
+      return null;
+    }
+  }
+
+  async rescoreAll() {
+    const scored = await this.scoreWithMl(this.students);
+    if (scored) {
+      this.students.forEach((s, i) => {
+        s.riskScore = scored[i].riskScore;
+        s.riskLevel = scored[i].riskLevel;
+      });
+      this.mlScored = true;
+      if (this.rescoreTimer) { clearInterval(this.rescoreTimer); this.rescoreTimer = null; }
+      console.log(`✓ [DropoutGuard] Risk scores for ${this.students.length} students computed by the ML service.`);
+      return true;
+    }
+    this.mlScored = false;
+    console.log('ℹ [DropoutGuard] ML service unreachable; using rule-based risk scores and retrying in the background.');
+    if (!this.rescoreTimer) {
+      this.rescoreTimer = setInterval(() => { this.rescoreAll(); }, 30000);
+      if (this.rescoreTimer.unref) this.rescoreTimer.unref();
+    }
+    return false;
+  }
+
+  /** Applies ML scores to a list of student objects in place; leaves rule-based scores if the service is down. */
+  async applyMlScores(list) {
+    const scored = await this.scoreWithMl(list, 3000);
+    if (!scored) return false;
+    list.forEach((s, i) => {
+      s.riskScore = scored[i].riskScore;
+      s.riskLevel = scored[i].riskLevel;
+    });
+    return true;
   }
 
   async syncToMongo() {
@@ -621,6 +698,8 @@ class DataStore {
       riskLevel
     };
 
+    await this.applyMlScores([newStudent]);
+
     // Insert at front of list so it's immediately visible
     this.students.unshift(newStudent);
 
@@ -659,6 +738,7 @@ class DataStore {
     merged.riskScore = riskScore;
     merged.riskLevel = riskLevel;
     merged.gpaTrend = gpaTrend;
+    await this.applyMlScores([merged]);
 
     this.students[index] = merged;
 
@@ -734,6 +814,8 @@ class DataStore {
 
       imported.push(studentObj);
     }
+
+    await this.applyMlScores(imported);
 
     // Prepend imported students to memory
     this.students = [...imported, ...this.students];
