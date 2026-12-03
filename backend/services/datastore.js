@@ -89,28 +89,24 @@ class DataStore {
       const gpaTrend = parseFloat((currGpa - prevGpa).toFixed(2));
       const studentId = obj.student_id;
 
-      // Deterministic risk scoring matching Section 6 & STU1024
-      let riskScore = 0;
-      if (studentId === 'STU1024') {
-        riskScore = 78; // Exact target from hackathon spec
-      } else {
-        let penalty = 0;
-        if (attendance < 65) penalty += 35;
-        else if (attendance < 75) penalty += 15;
-        
-        if (gpaTrend <= -0.5) penalty += 25;
-        else if (gpaTrend < 0) penalty += 10;
-        
-        if (backlogs >= 2) penalty += 20;
-        else if (backlogs === 1) penalty += 10;
-        
-        if (assignRate < 60) penalty += 15;
-        else if (assignRate < 75) penalty += 8;
+      // Rule-based fallback score (used only while the ML service is unreachable;
+      // rescoreAll() replaces it with the model's score on startup).
+      let penalty = 0;
+      if (attendance < 65) penalty += 35;
+      else if (attendance < 75) penalty += 15;
 
-        if (engagement < 60) penalty += 12;
-        
-        riskScore = Math.min(96, Math.max(6, Math.round(penalty + (100 - attendance) * 0.15)));
-      }
+      if (gpaTrend <= -0.5) penalty += 25;
+      else if (gpaTrend < 0) penalty += 10;
+
+      if (backlogs >= 2) penalty += 20;
+      else if (backlogs === 1) penalty += 10;
+
+      if (assignRate < 60) penalty += 15;
+      else if (assignRate < 75) penalty += 8;
+
+      if (engagement < 60) penalty += 12;
+
+      const riskScore = Math.min(96, Math.max(6, Math.round(penalty + (100 - attendance) * 0.15)));
 
       let riskLevel = 'LOW';
       if (riskScore >= 65) riskLevel = 'HIGH';
@@ -218,7 +214,8 @@ class DataStore {
 
   seedInterventions() {
     // Generate sample interventions for high-risk students
-    const highRiskStudents = this.students.filter(s => s.riskLevel === 'HIGH').slice(0, 15);
+    const demoStudent = this.students.find(s => s.studentId === 'STU1024');
+    const highRiskStudents = this.students.filter(s => s.riskLevel === 'HIGH' && s.studentId !== 'STU1024').slice(0, 15);
     
     this.interventions = [
       {
@@ -226,8 +223,8 @@ class DataStore {
         studentId: 'STU1024',
         studentName: 'Kavya Sharma',
         course: 'MCA',
-        riskScore: 78,
-        riskLevel: 'HIGH',
+        riskScore: demoStudent ? demoStudent.riskScore : 0,
+        riskLevel: demoStudent ? demoStudent.riskLevel : 'LOW',
         recommendation: 'Schedule faculty mentoring, recommend academic support for weak subjects, and monitor attendance/assignment completion weekly.',
         actionType: 'Faculty Counselling & Tutoring',
         priority: 'HIGH',
@@ -303,20 +300,15 @@ class DataStore {
   }
 
   getRiskTimeline(student) {
-    // Specifically return Section 24 timeline for STU1024
-    if (student.studentId === 'STU1024') {
-      return [
-        { month: 'January', riskScore: 21 },
-        { month: 'February', riskScore: 28 },
-        { month: 'March', riskScore: 44 },
-        { month: 'April', riskScore: 61 },
-        { month: 'May', riskScore: 78 }
-      ];
-    }
+    // Illustrative trajectory ending at the student's current score. The app does not
+    // store historical scores, so earlier months are a deterministic curve (seeded by
+    // student ID), not recorded history.
+    let h = 0;
+    for (const ch of String(student.studentId)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    const jitter = (h % 9) - 4;
 
-    // Dynamic realistic curve for other students
     const target = student.riskScore;
-    const start = Math.max(10, Math.round(target * 0.35 + (Math.random() * 8 - 4)));
+    const start = Math.max(4, Math.min(target, Math.round(target * 0.35 + jitter)));
     const m2 = Math.round(start + (target - start) * 0.25);
     const m3 = Math.round(start + (target - start) * 0.55);
     const m4 = Math.round(start + (target - start) * 0.80);
@@ -434,14 +426,23 @@ class DataStore {
       };
     });
 
-    // Risk over time trend (aggregate across all students)
-    const riskTrend = [
-      { month: 'Jan', avgRisk: 22, highRiskCount: 38 },
-      { month: 'Feb', avgRisk: 26, highRiskCount: 49 },
-      { month: 'Mar', avgRisk: 31, highRiskCount: 62 },
-      { month: 'Apr', avgRisk: 34, highRiskCount: 75 },
-      { month: 'May', avgRisk: 36, highRiskCount: 84 }
-    ];
+    // Risk over time (illustrative): the app does not store historical scores, so this
+    // aggregates the per-student illustrative timelines. The final month equals today's
+    // real cohort average and high-risk count.
+    const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May'];
+    const sums = [0, 0, 0, 0, 0];
+    const highs = [0, 0, 0, 0, 0];
+    for (const st of this.students) {
+      this.getRiskTimeline(st).forEach((pt, i) => {
+        sums[i] += pt.riskScore;
+        if (pt.riskScore >= 65) highs[i] += 1;
+      });
+    }
+    const riskTrend = months.map((month, i) => ({
+      month,
+      avgRisk: totalStudents ? Math.round(sums[i] / totalStudents) : 0,
+      highRiskCount: highs[i]
+    }));
 
     return {
       totalStudents,

@@ -222,7 +222,7 @@ export const api = {
       }
       return DEFAULT_DASHBOARD_STATS;
     } catch (err) {
-      console.warn('Backend unavailable or cold-starting; serving calibrated offline telemetry:', err);
+      console.warn('Backend unavailable or cold-starting; serving the offline snapshot:', err);
       return DEFAULT_DASHBOARD_STATS;
     }
   },
@@ -342,17 +342,17 @@ export const api = {
       if (data && data.success) return data;
       throw new Error('Simulation endpoint returned non-success');
     } catch (err) {
-      const baseAtt = current.attendance || 58;
-      const baseAssign = current.assignmentRate || 50;
-      const baseMarks = current.internalMarks || 61;
-      const baseEng = current.engagement || 55;
+      const baseAtt = current.attendance || 0;
+      const baseAssign = current.assignmentRate || 0;
+      const baseMarks = current.internalMarks || 0;
+      const baseEng = current.engagement || 0;
 
       const simAtt = modified.attendance ?? baseAtt;
       const simAssign = modified.assignmentRate ?? baseAssign;
       const simMarks = modified.internalMarks ?? baseMarks;
       const simEng = modified.engagement ?? baseEng;
 
-      const baseScore = 78;
+      const baseScore: number = Math.round(current.riskScore ?? DEFAULT_BENCHMARK_RISK.riskScore);
       const attDelta = (simAtt - baseAtt) * 0.35;
       const assignDelta = (simAssign - baseAssign) * 0.22;
       const marksDelta = (simMarks - baseMarks) * 0.25;
@@ -364,14 +364,14 @@ export const api = {
 
       return {
         success: true,
-        baseline: { risk_score_pct: baseScore, risk_level: 'HIGH' },
+        baseline: { risk_score_pct: baseScore, risk_level: baseScore >= 65 ? 'HIGH' : baseScore >= 35 ? 'MEDIUM' : 'LOW' },
         simulated: { risk_score_pct: simulatedScore, risk_level: simulatedLevel },
         delta_pct: simulatedScore - baseScore,
         reduced_risk: simulatedScore < baseScore,
         interpretation: simulatedScore < baseScore
           ? `Targeted interventions increase attendance (+${Math.max(0, simAtt - baseAtt)}%) and assignment rate (+${Math.max(0, simAssign - baseAssign)}%), mitigating risk by ${baseScore - simulatedScore}% points.`
           : 'Risk trajectory remains consistent with current engagement baseline.',
-        disclaimer: 'Counterfactual estimation powered by Random Forest sensitivity gradients.'
+        disclaimer: 'Offline estimate: the ML service is unreachable, so this is a rough approximation, not a model prediction.'
       };
     }
   },
@@ -405,9 +405,9 @@ export const api = {
         id: `INT-${Date.now().toString().slice(-3)}`,
         studentId: payload.studentId || 'STU1024',
         studentName: payload.studentName || 'Kavya Sharma',
-        course: payload.course || 'B.Tech Computer Science',
-        riskScore: payload.riskScore || 78,
-        riskLevel: payload.riskLevel || 'HIGH',
+        course: payload.course || 'MCA',
+        riskScore: payload.riskScore ?? DEFAULT_BENCHMARK_RISK.riskScore,
+        riskLevel: payload.riskLevel || DEFAULT_BENCHMARK_RISK.riskLevel,
         recommendation: payload.recommendation || 'Regular advising and tutoring support.',
         actionType: payload.actionType || 'Faculty Mentoring',
         priority: payload.priority || 'HIGH',

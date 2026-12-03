@@ -1,21 +1,27 @@
 """
-DropoutGuard AI - Dataset Generator
-Generates a realistic educational dataset of 1,250 students with academic and engagement signals.
-Calibrated to reflect the hackathon plan distribution:
-- Total Students: 1,250
-- High Risk: ~84
-- Medium Risk: ~213
-- Low Risk: ~953
-Anchored to exact benchmark demo record: STU1024 (MCA, Sem 3, 78% risk).
+DropoutGuard AI - Simulated demo cohort generator.
+
+Generates 1,250 SIMULATED students for the demo. These are not real students and
+carry no outcome labels. Each student gets one hidden "struggle" level that moves
+all of their indicators together (attendance, grades, assignments, backlogs, ...),
+plus noise, so the cohort has a continuous spread instead of hand-sized buckets.
+
+88% of students are drawn from a mostly-healthy population and 12% from a
+struggling subgroup. The risk spread shown on the dashboard is whatever the
+trained model scores for these students; it is not a finding about real students.
+The model itself is trained and evaluated on the real UCI dataset (see train.py).
+
+Demo anchor STU1024 (Kavya Sharma) is a fixed example profile that the model
+rates HIGH risk on its own (no score override anywhere in the app).
 """
 
 import os
-import random
 import numpy as np
 import pandas as pd
 
-np.random.seed(42)
-random.seed(42)
+SEED = 42
+N_STUDENTS = 1250
+STRUGGLING_SHARE = 0.12
 
 COURSES = ["B.Tech Computer Science", "MCA", "BCA", "B.Tech Electronics", "MBA", "B.Tech Mechanical"]
 FIRST_NAMES = [
@@ -29,144 +35,55 @@ LAST_NAMES = [
     "Gupta", "Das", "Joshi", "Bose", "Chatterjee", "Mishra", "Malhotra", "Kapoor", "Chopra", "Kulkarni"
 ]
 
-def generate_students(n=1250):
-    os.makedirs(os.path.dirname(os.path.abspath(__file__)), exist_ok=True)
-    
-    students = []
-    
-    n_high = 84
-    n_med = 213
-    n_low = n - n_high - n_med # 953
-    
-    # 1. Low Risk Students (953)
-    for i in range(1, n_low + 1):
-        stu_id = f"STU{i:04d}"
-        first = random.choice(FIRST_NAMES)
-        last = random.choice(LAST_NAMES)
-        name = f"{first} {last}"
-        course = random.choice(COURSES)
-        semester = random.randint(1, 8)
-        
-        attendance = int(np.clip(np.random.normal(87, 5), 76, 99))
-        prev_gpa = round(float(np.clip(np.random.normal(8.2, 0.5), 7.2, 9.8)), 2)
-        gpa_shift = float(np.clip(np.random.normal(0.15, 0.2), -0.3, 0.8))
-        curr_gpa = round(float(np.clip(prev_gpa + gpa_shift, 7.0, 10.0)), 2)
-        assignment_rate = int(np.clip(np.random.normal(92, 5), 80, 100))
-        internal_marks = int(np.clip(np.random.normal(86, 6), 72, 99))
-        backlogs = 0 if random.random() < 0.94 else 1
-        engagement = int(np.clip(np.random.normal(85, 7), 70, 98))
-        dropout = 0
-        
-        students.append({
-            "student_id": stu_id,
-            "name": name,
-            "course": course,
-            "semester": semester,
-            "attendance": attendance,
-            "previous_gpa": prev_gpa,
-            "current_gpa": curr_gpa,
-            "assignment_rate": assignment_rate,
-            "internal_marks": internal_marks,
-            "backlogs": backlogs,
-            "engagement": engagement,
-            "dropout": dropout
-        })
-        
-    # 2. Medium Risk Students (213)
-    for i in range(n_low + 1, n_low + n_med + 1):
-        stu_id = f"STU{i:04d}"
-        first = random.choice(FIRST_NAMES)
-        last = random.choice(LAST_NAMES)
-        name = f"{first} {last}"
-        course = random.choice(COURSES)
-        semester = random.randint(1, 8)
-        
-        attendance = int(np.clip(np.random.normal(70, 4), 62, 77))
-        prev_gpa = round(float(np.clip(np.random.normal(7.3, 0.4), 6.4, 8.2)), 2)
-        gpa_shift = float(np.clip(np.random.normal(-0.4, 0.25), -0.9, 0.1))
-        curr_gpa = round(float(np.clip(prev_gpa + gpa_shift, 5.8, 7.8)), 2)
-        assignment_rate = int(np.clip(np.random.normal(68, 6), 55, 78))
-        internal_marks = int(np.clip(np.random.normal(68, 6), 54, 78))
-        backlogs = random.choice([0, 1, 1, 2])
-        engagement = int(np.clip(np.random.normal(65, 7), 52, 75))
-        dropout = 1 if random.random() < 0.25 else 0
-        
-        students.append({
-            "student_id": stu_id,
-            "name": name,
-            "course": course,
-            "semester": semester,
-            "attendance": attendance,
-            "previous_gpa": prev_gpa,
-            "current_gpa": curr_gpa,
-            "assignment_rate": assignment_rate,
-            "internal_marks": internal_marks,
-            "backlogs": backlogs,
-            "engagement": engagement,
-            "dropout": dropout
-        })
-        
-    # 3. High Risk Students (84)
-    start_high = n_low + n_med + 1
-    for i in range(start_high, start_high + n_high):
-        stu_id = f"STU{i:04d}"
-        first = random.choice(FIRST_NAMES)
-        last = random.choice(LAST_NAMES)
-        name = f"{first} {last}"
-        course = random.choice(COURSES)
-        semester = random.randint(2, 8)
-        
-        attendance = int(np.clip(np.random.normal(55, 6), 35, 64))
-        prev_gpa = round(float(np.clip(np.random.normal(7.0, 0.5), 6.0, 7.8)), 2)
-        gpa_shift = float(np.clip(np.random.normal(-0.9, 0.25), -1.5, -0.4))
-        curr_gpa = round(float(np.clip(prev_gpa + gpa_shift, 4.5, 6.4)), 2)
-        assignment_rate = int(np.clip(np.random.normal(50, 7), 30, 62))
-        internal_marks = int(np.clip(np.random.normal(58, 6), 40, 68))
-        backlogs = int(np.clip(np.random.choice([1, 2, 2, 3], p=[0.2, 0.5, 0.2, 0.1]), 1, 4))
-        engagement = int(np.clip(np.random.normal(52, 7), 30, 60))
-        dropout = 1
-        
-        students.append({
-            "student_id": stu_id,
-            "name": name,
-            "course": course,
-            "semester": semester,
-            "attendance": attendance,
-            "previous_gpa": prev_gpa,
-            "current_gpa": curr_gpa,
-            "assignment_rate": assignment_rate,
-            "internal_marks": internal_marks,
-            "backlogs": backlogs,
-            "engagement": engagement,
-            "dropout": dropout
-        })
-        
-    df = pd.DataFrame(students)
-    
-    # Exact anchor student from the Hackathon specification (Page 4, 7, 8):
-    # STU1024, Course: MCA, Semester: 3, Attendance: 58%, Current GPA: 6.2, Previous GPA: 7.1,
-    # Assignment rate: 50% (5/10), Backlogs: 2, Internal marks: 61, Engagement: 55%, Dropout: 1
-    target_idx = df.index[df['student_id'] == 'STU1024']
-    if len(target_idx) > 0:
-        idx = target_idx[0]
-        df.loc[idx, 'name'] = "Kavya Sharma"
-        df.loc[idx, 'course'] = "MCA"
-        df.loc[idx, 'semester'] = 3
-        df.loc[idx, 'attendance'] = 58
-        df.loc[idx, 'previous_gpa'] = 7.1
-        df.loc[idx, 'current_gpa'] = 6.2
-        df.loc[idx, 'assignment_rate'] = 50
-        df.loc[idx, 'internal_marks'] = 61
-        df.loc[idx, 'backlogs'] = 2
-        df.loc[idx, 'engagement'] = 55
-        df.loc[idx, 'dropout'] = 1
-    
-    df['gpa_trend'] = (df['current_gpa'] - df['previous_gpa']).round(2)
-    
+
+def draw_features(rng, n, a, b):
+    s = rng.beta(a, b, n)  # hidden struggle level in [0, 1]
+    attendance = np.clip(92 - 48 * s + rng.normal(0, 4, n), 30, 99).round()
+    previous_gpa = np.clip(8.3 - 1.6 * s + rng.normal(0, 0.45, n), 4.5, 9.8).round(2)
+    shift = 0.2 - 1.5 * s + rng.normal(0, 0.25, n)
+    current_gpa = np.clip(previous_gpa + shift, 3.5, 10).round(2)
+    assignment_rate = np.clip(95 - 60 * s + rng.normal(0, 6, n), 15, 100).round()
+    internal_marks = np.clip(88 - 38 * s + rng.normal(0, 6, n), 30, 99).round()
+    backlogs = np.minimum(rng.poisson(0.25 + 4.5 * s ** 1.3), 6)
+    engagement = np.clip(88 - 48 * s + rng.normal(0, 7, n), 20, 98).round()
+    return pd.DataFrame({
+        "attendance": attendance.astype(int),
+        "previous_gpa": previous_gpa,
+        "current_gpa": current_gpa,
+        "assignment_rate": assignment_rate.astype(int),
+        "internal_marks": internal_marks.astype(int),
+        "backlogs": backlogs.astype(int),
+        "engagement": engagement.astype(int),
+    })
+
+
+def generate_students(n=N_STUDENTS):
+    rng = np.random.default_rng(SEED)
+    n_struggling = int(round(n * STRUGGLING_SHARE))
+    df = pd.concat([
+        draw_features(rng, n - n_struggling, 1.3, 4.5),
+        draw_features(rng, n_struggling, 4.0, 2.5),
+    ], ignore_index=True)
+    df = df.sample(frac=1, random_state=SEED).reset_index(drop=True)
+
+    df.insert(0, "student_id", [f"STU{i:04d}" for i in range(1, n + 1)])
+    df.insert(1, "name", [f"{rng.choice(FIRST_NAMES)} {rng.choice(LAST_NAMES)}" for _ in range(n)])
+    df.insert(2, "course", rng.choice(COURSES, n))
+    df.insert(3, "semester", rng.integers(1, 9, n))
+
+    # Fixed demo anchor. A struggling-student example the model rates HIGH on its own.
+    idx = df.index[df["student_id"] == "STU1024"][0]
+    df.loc[idx, ["name", "course", "semester"]] = ["Kavya Sharma", "MCA", 3]
+    df.loc[idx, ["attendance", "previous_gpa", "current_gpa", "assignment_rate",
+                 "internal_marks", "backlogs", "engagement"]] = [52, 7.1, 5.6, 40, 58, 3, 45]
+
+    df["gpa_trend"] = (df["current_gpa"] - df["previous_gpa"]).round(2)
+
     output_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "students_dataset.csv")
     df.to_csv(output_path, index=False)
-    print(f"Generated dataset with {len(df)} rows saved to: {output_path}")
+    print(f"Generated simulated cohort with {len(df)} rows saved to: {output_path}")
     return df
+
 
 if __name__ == "__main__":
     generate_students()

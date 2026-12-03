@@ -232,12 +232,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCommandPalette }) => {
                 onClick={() => soundFx.playClick()}
                 onMouseEnter={() => soundFx.playHover()}
                 className="hidden xl:flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/30 text-amber-200 text-xs font-mono transition-all group shadow-sm whitespace-nowrap"
-                title="Open Calibrated Benchmark Student (STU1024 - Kavya Sharma)"
+                title="Open the demo student (STU1024 - Kavya Sharma, simulated)"
               >
                 <Activity className="w-3 h-3 text-amber-400 group-hover:scale-110 transition-transform animate-pulse" />
                 <span className="text-[11px] font-bold">STU1024</span>
                 <span className="text-[9px] px-1.5 py-0.2 rounded-full bg-amber-500/30 text-amber-200 font-bold">
-                  78%
+                  Demo
                 </span>
               </Link>
 
@@ -749,11 +749,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCommandPalette }) => {
               </div>
               <div>
                 <div className="font-bold text-slate-900 dark:text-white font-mono">STU1024 • Kavya Sharma</div>
-                <div className="text-[10px] text-amber-700 dark:text-amber-300/80 font-medium">Benchmark Student Case Study</div>
+                <div className="text-[10px] text-amber-700 dark:text-amber-300/80 font-medium">Demo Student (Simulated)</div>
               </div>
             </div>
             <span className="px-2.5 py-1 rounded-full bg-amber-200/70 dark:bg-amber-500/25 text-[10px] font-mono font-bold text-amber-800 dark:text-amber-200 border border-amber-300 dark:border-amber-500/40">
-              78% High Risk
+              Demo student
             </span>
           </Link>
 

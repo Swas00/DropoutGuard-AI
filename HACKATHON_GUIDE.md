@@ -9,7 +9,7 @@
 - **Live Web Application**: [http://localhost:5173/](http://localhost:5173/) (or port 5000 in unified production mode)
 - **API Health Check**: [http://localhost:5000/health](http://localhost:5000/health)
 - **Machine Learning Telemetry**: [http://localhost:5001/metrics](http://localhost:5001/metrics)
-- **Benchmark Student Case Study**: [`/students/STU1024`](http://localhost:5173/students/STU1024) (Kavya Sharma, 78% High Risk)
+- **Benchmark Student Case Study**: [`/students/STU1024`](http://localhost:5173/students/STU1024) (Kavya Sharma, 74% High Risk, simulated demo student)
 
 ---
 
@@ -39,17 +39,19 @@
 ### [0:00 - 0:45] The Hook & Executive Intelligence
 > *"Good morning judges. Every semester, thousands of university students quietly slip through the cracks—not because they lack ability, but because institutional warning signs remain buried across disconnected systems.*
 > 
-> *Meet **DropoutGuard AI**—an enterprise academic intelligence platform monitoring over 1,250 active students at Apex University. Here on our Executive Console, academic deans instantly visualize cohort risk distributions, department vulnerabilities, and high-risk students in real time."*
+> *Meet **DropoutGuard AI**—an enterprise academic intelligence platform showing a simulated cohort of 1,250 students at a fictional Apex University. Here on our Executive Console, academic deans instantly visualize cohort risk distributions, department vulnerabilities, and high-risk students in real time."*
 
 ### [0:45 - 1:45] Explainable AI & Benchmark Case (STU1024)
 > *"Let's examine student **STU1024 — Kavya Sharma**. 
-> Our ML model flags her at **78% High Risk**. But rather than giving educators an uninterpretable black-box percentage, our Explainable AI engine isolates the exact drivers:
-> 1. **2 Course Backlogs** (40.5% model importance)
-> 2. **Declining GPA** (-0.6 trend)
-> 3. **Attendance at 58%**, breaching the mandatory 75% threshold."*
+> Our ML model flags her at **74% High Risk**. But rather than giving educators an uninterpretable black-box percentage, our Explainable AI engine isolates the exact drivers:
+> 1. **Attendance at 52%**, breaching the mandatory 75% threshold
+> 2. **Reduced engagement** (45%)
+> 3. **Declining GPA** (7.1 to 5.6)
+> 
+> (These are the top factors the app shows for her; confirm on screen before presenting.)"*
 
 ### [1:45 - 2:30] Counterfactual Simulation & Prescriptive Actions
-> *"Notice our **Counterfactual Intervention Simulator**. An academic mentor can drag the attendance slider to 75% and simulated remedial tutoring: the model recalculates instantly, showing an immediate **28% drop in predicted risk**. We turn data into verifiable action plans."*
+> *"Notice our **Counterfactual Intervention Simulator**. An academic mentor can drag the attendance slider to 75% and simulated remedial tutoring: the model recalculates instantly, showing a drop in predicted risk from 74% to about 51% when attendance reaches 75% and assignment completion reaches 85%. We turn data into verifiable action plans."*
 
 ### [2:30 - 3:15] Direct LMS Telemetry (LTI 1.3 Advantage)
 > *"Universities don't have time for manual CSV imports. We built an automated sync gateway connecting directly to **Canvas, Moodle, Google Classroom, and Ellucian Banner**. With one click, daily digital attendance and assignment rates ingest into our Bayesian inference engine, recalculating cohort risk on the fly."*

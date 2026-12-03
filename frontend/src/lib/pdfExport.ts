@@ -318,7 +318,7 @@ export function exportStudentDossierPDF(profile: RiskAnalysisResponse, user?: an
 
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(7);
-  doc.text('Raising Attendance to 80%, Assignment Rate to 80%, and completing Midterm backlog re-evaluation reduces predicted risk from 78% to 24% (-54% net reduction).', margin + 4, y + 19.5);
+  doc.text('Use the What-If simulator on the student profile to estimate how improved attendance and coursework completion change the predicted risk. Estimates are model sensitivity, not guaranteed outcomes.', margin + 4, y + 19.5);
 
   y += 29;
 

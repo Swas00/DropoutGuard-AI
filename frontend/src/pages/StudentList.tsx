@@ -117,7 +117,7 @@ export const StudentList: React.FC = () => {
           <Link
             to="/students/STU1024"
             className="btn-amber group text-xs flex items-center gap-1.5 shadow-neon-amber/20"
-            title="Open Calibrated Benchmark Student (STU1024 - Kavya Sharma)"
+            title="Open the demo student (STU1024 - Kavya Sharma, simulated)"
           >
             <AlertTriangle className="w-3.5 h-3.5 text-amber-300 group-hover:scale-110 transition-transform duration-200 animate-pulse" />
             <span>Benchmark: STU1024</span>

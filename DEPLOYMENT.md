@@ -160,7 +160,7 @@ For institutional on-premise or cloud hosting on a dedicated Ubuntu 22.04 LTS se
 Before releasing to production or judging committees, verify:
 - [x] All 3 background services respond to health checks (`/health`, `/metrics`, `/`).
 - [x] Pre-configured demo accounts can log in with 1 click (`admin@apex.edu`, `faculty@apex.edu`, `student@apex.edu`).
-- [x] Calibrated benchmark student `STU1024` accurately returns **78% High Risk**.
+- [x] Demo student `STU1024` is scored by the model (currently **74% High Risk**, no override).
 - [x] Counterfactual What-If simulator reduces risk in real time (e.g. to **24%**).
 - [x] CSV bulk cohort ingestion parses and scores student records without failure.
 - [x] Single-page routing (SPA) allows refreshing any URL (e.g. `/students/STU1024`) without 404 errors.

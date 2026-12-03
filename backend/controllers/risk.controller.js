@@ -257,7 +257,7 @@ exports.simulate = async (req, res) => {
         return Math.min(95, Math.max(5, Math.round(risk + (100 - att) * 0.15)));
       };
 
-      const baseScore = current.studentId === 'STU1024' ? 78 : calcRisk(current);
+      const baseScore = calcRisk(current);
       const modScore = calcRisk(modified);
       const delta = modScore - baseScore;
 

@@ -44,7 +44,7 @@ def load_and_preprocess_data():
     """
     Loads real UCI dataset if present, mapping raw institutional indicators
     to collegiate early-warning feature schema while preserving technical integrity.
-    Falls back gracefully to synthetic benchmark dataset if necessary.
+    The simulated demo cohort is never used for training (it has no real outcomes).
     """
     if os.path.exists(UCI_DATA_PATH):
         print(f"[OK] Loading Real UCI Dataset from: {UCI_DATA_PATH}")
@@ -85,12 +85,11 @@ def load_and_preprocess_data():
         
         source_name = "UCI Machine Learning Repository (Predict Students' Dropout and Academic Success)"
     else:
-        print(f"Loading benchmark dataset from: {SYNTHETIC_DATA_PATH}")
-        df = pd.read_csv(SYNTHETIC_DATA_PATH)
-        if "gpa_trend" not in df.columns:
-            df["gpa_trend"] = df["current_gpa"] - df["previous_gpa"]
-        source_name = "HackDevengers Synthetic Benchmark"
-        
+        raise FileNotFoundError(
+            f"Real UCI dataset not found at {UCI_DATA_PATH}. The simulated demo cohort "
+            f"({SYNTHETIC_DATA_PATH}) has no outcome labels and cannot be used for training."
+        )
+
     return df, source_name
 
 def train_and_evaluate():
@@ -185,16 +184,16 @@ def train_and_evaluate():
     print(f"[OK] Saved models to {ML_DIR}")
     print(f"[OK] Saved metrics to {os.path.join(ML_DIR, 'evaluation_metrics.json')}")
     
-    # Verify Anchor Demo Student STU1024
+    # Sanity-check the demo student STU1024 (simulated profile, no score override)
     stu1024_input = pd.DataFrame([{
-        "attendance": 58.0,
+        "attendance": 52.0,
         "previous_gpa": 7.1,
-        "current_gpa": 6.2,
-        "assignment_rate": 50.0,
-        "internal_marks": 61.0,
-        "backlogs": 2,
-        "engagement": 55.0,
-        "gpa_trend": -0.9
+        "current_gpa": 5.6,
+        "assignment_rate": 40.0,
+        "internal_marks": 58.0,
+        "backlogs": 3,
+        "engagement": 45.0,
+        "gpa_trend": -1.5
     }])
     raw_rf = float(rf.predict_proba(stu1024_input)[0][1])
     raw_lr = float(lr.predict_proba(scaler.transform(stu1024_input))[0][1])

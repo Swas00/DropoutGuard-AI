@@ -149,11 +149,11 @@ export const AdminDashboard: React.FC = () => {
             </h1>
             <span className="badge-enterprise bg-indigo-500/10 text-indigo-300 border-indigo-500/30">
               <span className="w-2 h-2 rounded-full bg-indigo-400 animate-pulse"></span>
-              Live Telemetry
+              Simulated Demo Cohort
             </span>
           </div>
           <p className="text-xs sm:text-sm text-slate-400 mt-1 font-sans">
-            Active Cohort: <span className="text-slate-200 font-semibold">Spring 2026 Midterm Evaluation Cycle</span> • Multi-signal risk assessment across 1,250 student profiles.
+            Active Cohort: <span className="text-slate-200 font-semibold">Spring 2026 Midterm Evaluation Cycle</span> • Multi-signal risk assessment across {stats ? stats.totalStudents.toLocaleString() : "1,250"} simulated student profiles (demo data, scored live by the ML model).
           </p>
         </div>
 
@@ -259,7 +259,7 @@ export const AdminDashboard: React.FC = () => {
             </div>
           </div>
           <div className="mt-4 text-3xl sm:text-4xl font-extrabold text-rose-400 font-mono tabular-nums flex items-baseline gap-2">
-            <span>{stats ? stats.highRisk : "84"}</span>
+            <span>{stats ? stats.highRisk : "-"}</span>
             <span className="text-xs font-normal text-slate-400">
               ({stats ? ((stats.highRisk / stats.totalStudents) * 100).toFixed(1) : "6.7"}%)
             </span>
@@ -282,7 +282,7 @@ export const AdminDashboard: React.FC = () => {
             </div>
           </div>
           <div className="mt-4 text-3xl sm:text-4xl font-extrabold text-amber-400 font-mono tabular-nums flex items-baseline gap-2">
-            <span>{stats ? stats.mediumRisk : "213"}</span>
+            <span>{stats ? stats.mediumRisk : "-"}</span>
             <span className="text-xs font-normal text-slate-400">
               ({stats ? ((stats.mediumRisk / stats.totalStudents) * 100).toFixed(1) : "17.0"}%)
             </span>
@@ -305,9 +305,9 @@ export const AdminDashboard: React.FC = () => {
             </div>
           </div>
           <div className="mt-4 text-3xl sm:text-4xl font-extrabold text-emerald-400 font-mono tabular-nums flex items-baseline gap-2">
-            <span>{stats ? stats.lowRisk.toLocaleString() : "953"}</span>
+            <span>{stats ? stats.lowRisk.toLocaleString() : "-"}</span>
             <span className="text-xs font-normal text-slate-400">
-              ({stats ? ((stats.lowRisk / stats.totalStudents) * 100).toFixed(1) : "76.2"}%)
+              ({stats ? ((stats.lowRisk / stats.totalStudents) * 100).toFixed(1) : "-"}%)
             </span>
           </div>
           <div className="mt-2.5 text-[11px] text-emerald-300/80 flex items-center justify-between font-mono">
@@ -479,7 +479,7 @@ export const AdminDashboard: React.FC = () => {
               <p className="text-xs text-slate-400 mt-0.5 font-sans">Aggregate high-risk caseload curve and average cohort risk index</p>
             </div>
             <span className="text-[10px] font-mono text-emerald-300 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/25">
-              5-Month Trend
+              5-Month Trend (illustrative)
             </span>
           </div>
           <div className="h-64 w-full min-h-[256px]">

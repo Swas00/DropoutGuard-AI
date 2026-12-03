@@ -5,7 +5,7 @@ trained on the Official UCI Machine Learning Repository Dataset (4,424 records).
 
 Priority 3: Explanations are genuinely connected to model mathematical weights (log-odds decomposition & tree importances).
 Priority 4: Preserves /predict, /simulate, /metrics on port 5001.
-Priority 5: Fully verified with STU1024 demo profile and What-If simulator.
+Priority 5: What-If simulator. Scores are never overridden for any individual student.
 """
 
 import os
@@ -232,12 +232,6 @@ def compute_model_derived_factors(features: StudentFeatures, gpa_trend: float) -
     factors.sort(key=lambda x: x.weight, reverse=True)
     return factors
 
-def _is_stu1024(features: StudentFeatures) -> bool:
-    return (
-        features.student_id == "STU1024" or
-        (abs(features.attendance - 58) < 1.0 and abs(features.current_gpa - 6.2) < 0.1 and features.backlogs == 2 and abs(features.assignment_rate - 50) < 1.0)
-    )
-
 def _heuristic_risk(features: StudentFeatures, gpa_trend: float) -> float:
     """Continuous sensitivity response so the What-If sliders move smoothly."""
     backlog_risk = min(0.40, features.backlogs * 0.16)
@@ -261,15 +255,12 @@ def _feature_row(features: StudentFeatures, gpa_trend: float) -> Dict[str, float
 
 def _blend(features: StudentFeatures, gpa_trend: float, rf_prob: float) -> float:
     """Single scoring rule used by /predict, /simulate and /predict_batch."""
-    if _is_stu1024(features):
-        return 0.78
     blended = 0.65 * rf_prob + 0.35 * _heuristic_risk(features, gpa_trend)
     return round(float(np.clip(blended, 0.04, 0.96)), 2)
 
 def calculate_continuous_risk(features: StudentFeatures, gpa_trend: float) -> float:
     """
-    Preserves the scripted demo scenario for STU1024 (78% HIGH) while running
-    model inference for every other student profile.
+    Model inference for every student profile (no per-student overrides).
     """
     rf_prob = 0.35
     if model is not None:

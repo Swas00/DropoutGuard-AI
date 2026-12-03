@@ -1,1251 +1,1251 @@
-student_id,name,course,semester,attendance,previous_gpa,current_gpa,assignment_rate,internal_marks,backlogs,engagement,dropout,gpa_trend
-STU0001,Ayaan Sharma,B.Tech Mechanical,5,89,8.13,8.41,99,84,0,83,0,0.28
-STU0002,Krishna Mehta,B.Tech Mechanical,2,94,8.58,8.64,94,83,0,81,0,0.06
-STU0003,Aditya Sharma,B.Tech Computer Science,4,88,7.24,7.05,89,79,0,87,0,-0.19
-STU0004,Shreya Sharma,MBA,4,82,7.49,7.93,90,86,0,75,0,0.44
-STU0005,Neha Bose,MCA,8,84,8.26,8.18,93,82,0,82,0,-0.08
-STU0006,Aarav Kumar,B.Tech Mechanical,7,83,9.13,9.28,86,90,0,76,0,0.15
-STU0007,Ishaan Iyer,BCA,2,88,7.22,7.1,92,90,0,86,0,-0.12
-STU0008,Reyansh Das,BCA,5,86,8.05,7.9,88,83,0,92,0,-0.15
-STU0009,Zoya Kapoor,B.Tech Computer Science,7,88,7.32,7.53,90,81,0,89,0,0.21
-STU0010,Aadhya Kulkarni,BCA,4,92,8.67,8.65,90,87,0,91,0,-0.02
-STU0011,Aditya Nair,BCA,2,84,8.11,8.04,86,90,0,94,0,-0.07
-STU0012,Reyansh Joshi,BCA,8,86,8.7,8.92,88,88,0,95,0,0.22
-STU0013,Riya Kumar,BCA,6,86,8.98,8.68,96,86,0,82,0,-0.3
-STU0014,Saanvi Patel,MBA,3,87,7.21,7.32,93,94,0,81,0,0.11
-STU0015,Ananya Kumar,B.Tech Electronics,7,82,7.95,8.28,93,82,0,88,0,0.33
-STU0016,Priya Nair,B.Tech Mechanical,6,87,8.68,8.69,90,83,0,74,0,0.01
-STU0017,Vihaan Nair,B.Tech Computer Science,6,88,8.33,8.48,90,77,0,82,0,0.15
-STU0018,Arjun Iyer,MBA,6,85,7.8,7.92,94,97,0,86,0,0.12
-STU0019,Kavya Joshi,B.Tech Mechanical,8,88,8.16,7.93,91,86,0,98,0,-0.23
-STU0020,Krishna Nair,B.Tech Mechanical,5,86,8.35,8.49,86,92,0,90,0,0.14
-STU0021,Sneha Chopra,B.Tech Electronics,6,90,7.75,8.18,84,89,0,98,0,0.43
-STU0022,Krishna Malhotra,B.Tech Electronics,2,82,7.92,8.09,89,76,0,85,0,0.17
-STU0023,Ayaan Singh,B.Tech Mechanical,3,81,8.44,8.41,99,81,0,82,0,-0.03
-STU0024,Sneha Kulkarni,B.Tech Computer Science,7,91,7.58,7.78,98,76,0,86,0,0.2
-STU0025,Zoya Malhotra,BCA,1,88,8.59,8.49,85,89,0,87,0,-0.1
-STU0026,Ayaan Kapoor,BCA,6,88,8.37,8.38,93,87,0,79,0,0.01
-STU0027,Sneha Kumar,B.Tech Electronics,1,96,8.44,8.35,95,80,1,90,0,-0.09
-STU0028,Diya Malhotra,MCA,2,92,7.79,8.13,94,90,0,98,0,0.34
-STU0029,Pari Malhotra,MBA,4,85,7.82,7.79,87,85,0,87,0,-0.03
-STU0030,Shaurya Kapoor,MBA,1,88,8.61,8.76,99,84,0,98,0,0.15
-STU0031,Kavya Sharma,B.Tech Computer Science,6,90,7.77,7.71,94,84,0,89,0,-0.06
-STU0032,Pari Nair,B.Tech Computer Science,4,89,8.16,8.14,84,83,0,90,0,-0.02
-STU0033,Sai Patel,B.Tech Mechanical,8,88,7.58,7.76,93,80,0,86,0,0.18
-STU0034,Neha Singh,MCA,8,87,7.63,7.85,94,92,1,92,0,0.22
-STU0035,Shaurya Reddy,MBA,7,80,7.73,7.98,94,89,1,98,0,0.25
-STU0036,Neha Iyer,B.Tech Mechanical,5,89,8.77,9.11,95,84,0,90,0,0.34
-STU0037,Riya Chatterjee,MBA,8,83,8.08,8.13,92,99,0,71,0,0.05
-STU0038,Rohan Patel,BCA,1,90,7.39,7.45,97,86,0,77,0,0.06
-STU0039,Rohan Chopra,MCA,1,83,8.54,8.54,93,86,0,80,0,0.0
-STU0040,Vihaan Nair,B.Tech Computer Science,1,97,8.52,8.26,92,82,0,90,0,-0.26
-STU0041,Arjun Malhotra,MCA,5,83,8.14,8.39,96,78,0,82,0,0.25
-STU0042,Kabir Kapoor,MCA,8,84,7.87,8.37,94,78,0,91,0,0.5
-STU0043,Rahul Bose,MCA,2,97,8.72,8.57,89,93,0,80,0,-0.15
-STU0044,Sneha Das,B.Tech Electronics,7,89,8.59,8.55,91,72,0,77,0,-0.04
-STU0045,Vihaan Mehta,B.Tech Computer Science,7,85,7.58,8.06,84,83,0,85,0,0.48
-STU0046,Reyansh Nair,MCA,4,94,7.48,7.86,92,80,0,88,0,0.38
-STU0047,Krishna Bose,MCA,5,87,7.9,8.06,90,86,0,89,0,0.16
-STU0048,Arjun Chatterjee,MBA,2,94,7.58,8.16,82,85,0,89,0,0.58
-STU0049,Neha Sharma,B.Tech Computer Science,4,88,7.89,8.0,89,82,0,90,0,0.11
-STU0050,Kavya Mishra,MCA,7,88,7.85,8.18,93,90,0,89,0,0.33
-STU0051,Shaurya Joshi,B.Tech Computer Science,7,82,7.92,8.22,95,85,0,85,0,0.3
-STU0052,Zoya Rao,B.Tech Electronics,8,93,7.9,8.16,90,84,0,92,0,0.26
-STU0053,Aadhya Iyer,B.Tech Computer Science,1,91,8.61,9.02,92,90,0,82,0,0.41
-STU0054,Vihaan Verma,MBA,8,88,8.13,8.3,94,81,0,98,0,0.17
-STU0055,Vikram Kumar,B.Tech Computer Science,2,81,7.59,7.97,95,89,0,89,0,0.38
-STU0056,Arjun Kulkarni,B.Tech Computer Science,4,86,7.75,7.92,88,91,0,83,0,0.17
-STU0057,Amit Nair,MBA,1,82,8.04,8.27,89,81,0,86,0,0.23
-STU0058,Pooja Chopra,MBA,6,88,7.95,8.01,93,77,0,75,0,0.06
-STU0059,Kabir Gupta,MCA,5,83,8.09,8.3,99,91,0,83,0,0.21
-STU0060,Pari Chatterjee,BCA,2,86,7.7,7.85,90,87,0,79,0,0.15
-STU0061,Simran Chopra,B.Tech Computer Science,2,89,8.97,9.1,94,90,0,82,0,0.13
-STU0062,Deepak Reddy,MCA,6,88,8.21,8.38,88,86,0,88,0,0.17
-STU0063,Ananya Das,BCA,3,94,8.68,9.26,88,91,0,86,0,0.58
-STU0064,Neha Rao,MBA,1,97,7.8,7.78,89,73,0,81,0,-0.02
-STU0065,Priya Rao,B.Tech Mechanical,2,83,8.28,8.5,100,91,0,80,0,0.22
-STU0066,Krishna Reddy,B.Tech Computer Science,2,82,8.45,8.34,100,93,0,81,0,-0.11
-STU0067,Ishaan Reddy,BCA,4,78,8.88,9.01,98,76,0,80,0,0.13
-STU0068,Kabir Reddy,MBA,8,87,8.22,8.28,95,79,0,84,0,0.06
-STU0069,Vihaan Patel,B.Tech Mechanical,7,87,8.46,8.75,86,76,0,93,0,0.29
-STU0070,Aditya Sharma,BCA,3,88,7.83,8.29,92,93,0,85,0,0.46
-STU0071,Diya Kumar,B.Tech Mechanical,8,97,9.08,9.18,96,89,0,94,0,0.1
-STU0072,Sneha Kapoor,B.Tech Computer Science,2,82,8.54,8.9,83,78,0,70,0,0.36
-STU0073,Ishaan Kapoor,B.Tech Computer Science,6,85,8.56,9.01,92,95,0,75,0,0.45
-STU0074,Ishaan Bose,MCA,1,78,8.17,8.4,91,73,0,84,0,0.23
-STU0075,Aditya Das,MCA,4,80,8.53,8.75,87,82,0,77,0,0.22
-STU0076,Navya Kapoor,B.Tech Electronics,3,86,8.68,8.63,94,82,0,79,0,-0.05
-STU0077,Ananya Kumar,MCA,7,86,7.68,7.72,86,97,0,85,0,0.04
-STU0078,Isha Bose,B.Tech Mechanical,4,83,8.31,8.44,90,89,0,90,0,0.13
-STU0079,Reyansh Joshi,B.Tech Computer Science,8,84,7.91,8.0,80,76,0,94,0,0.09
-STU0080,Zoya Das,BCA,4,95,8.08,8.35,93,99,0,92,0,0.27
-STU0081,Dhruv Joshi,BCA,5,86,7.72,7.55,93,81,0,75,0,-0.17
-STU0082,Saanvi Das,B.Tech Mechanical,7,83,7.66,8.15,96,85,0,95,0,0.49
-STU0083,Neha Gupta,B.Tech Computer Science,2,87,7.77,8.22,94,79,0,83,0,0.45
-STU0084,Diya Kumar,MBA,5,82,7.51,7.85,100,77,0,88,0,0.34
-STU0085,Shreya Bose,BCA,6,83,7.96,7.99,87,86,0,79,0,0.03
-STU0086,Deepak Mehta,B.Tech Electronics,4,88,8.17,8.27,87,82,0,90,0,0.1
-STU0087,Sneha Sharma,MBA,4,89,7.71,7.88,95,75,0,88,0,0.17
-STU0088,Arjun Gupta,MBA,6,83,8.49,8.49,82,76,0,85,0,0.0
-STU0089,Ayaan Rao,MBA,5,88,7.75,8.03,83,85,0,76,0,0.28
-STU0090,Fatima Joshi,B.Tech Mechanical,5,83,8.22,8.2,90,92,0,80,0,-0.02
-STU0091,Dhruv Bose,B.Tech Mechanical,7,91,7.64,7.9,99,72,0,79,0,0.26
-STU0092,Atharva Kulkarni,MBA,5,89,8.1,8.32,88,86,0,83,0,0.22
-STU0093,Aarav Rao,BCA,4,92,8.33,8.55,89,83,0,81,0,0.22
-STU0094,Manish Kulkarni,B.Tech Mechanical,6,88,7.99,8.2,100,91,0,82,0,0.21
-STU0095,Tanvi Iyer,MBA,8,93,8.0,7.74,86,74,0,82,0,-0.26
-STU0096,Shaurya Patel,BCA,6,87,9.04,9.26,90,90,0,70,0,0.22
-STU0097,Ananya Rao,MCA,4,88,8.59,8.44,97,88,0,82,0,-0.15
-STU0098,Aditya Nair,B.Tech Electronics,2,90,9.34,9.53,93,83,0,79,0,0.19
-STU0099,Amit Iyer,B.Tech Mechanical,7,91,7.77,7.93,89,88,0,87,0,0.16
-STU0100,Ananya Singh,B.Tech Mechanical,1,92,7.94,8.04,87,83,0,87,0,0.1
-STU0101,Reyansh Bose,MCA,3,90,7.74,8.06,98,88,0,98,0,0.32
-STU0102,Vikram Chatterjee,B.Tech Computer Science,4,83,7.58,7.37,99,89,0,84,0,-0.21
-STU0103,Ayaan Chatterjee,MCA,8,88,7.64,8.28,92,86,0,90,0,0.64
-STU0104,Priya Kulkarni,BCA,8,89,8.31,8.3,94,97,0,94,0,-0.01
-STU0105,Deepak Bose,MBA,8,94,7.94,7.89,91,86,0,92,0,-0.05
-STU0106,Rahul Chatterjee,BCA,4,78,8.96,9.08,89,79,0,73,0,0.12
-STU0107,Saanvi Malhotra,B.Tech Electronics,4,91,8.24,8.13,85,83,0,96,0,-0.11
-STU0108,Arjun Rao,MCA,5,85,7.45,7.55,90,72,0,84,0,0.1
-STU0109,Neha Patel,MCA,3,85,8.55,9.07,97,84,0,77,0,0.52
-STU0110,Ishaan Iyer,B.Tech Computer Science,7,99,8.23,8.38,91,87,0,83,0,0.15
-STU0111,Neha Chatterjee,B.Tech Electronics,1,84,7.93,8.07,89,81,0,85,0,0.14
-STU0112,Pooja Joshi,MBA,1,85,8.95,8.65,97,93,0,70,0,-0.3
-STU0113,Amit Joshi,B.Tech Electronics,1,85,8.01,7.88,88,79,1,97,0,-0.13
-STU0114,Pari Joshi,B.Tech Electronics,4,91,8.84,9.13,86,82,0,88,0,0.29
-STU0115,Saanvi Bose,B.Tech Electronics,1,80,8.56,8.66,90,90,0,88,0,0.1
-STU0116,Meera Kumar,B.Tech Electronics,3,85,8.78,8.71,95,89,1,82,0,-0.07
-STU0117,Neha Sharma,B.Tech Electronics,1,88,7.57,7.9,91,82,0,92,0,0.33
-STU0118,Sneha Singh,B.Tech Electronics,3,83,7.5,7.34,95,78,0,97,0,-0.16
-STU0119,Myra Gupta,MCA,8,76,9.05,9.24,91,82,0,87,0,0.19
-STU0120,Myra Reddy,B.Tech Electronics,5,86,8.75,8.92,92,83,0,84,0,0.17
-STU0121,Rahul Sharma,B.Tech Mechanical,1,88,7.34,7.22,95,87,1,83,0,-0.12
-STU0122,Navya Nair,B.Tech Mechanical,2,87,8.37,8.41,88,87,0,78,0,0.04
-STU0123,Aditya Sharma,MCA,4,89,7.35,7.71,94,87,0,91,0,0.36
-STU0124,Simran Singh,MCA,3,95,8.71,8.49,85,82,0,85,0,-0.22
-STU0125,Ayaan Chopra,MCA,8,89,7.84,8.03,88,82,0,75,0,0.19
-STU0126,Riya Kumar,MBA,2,82,7.52,7.47,97,80,0,98,0,-0.05
-STU0127,Shaurya Rao,B.Tech Computer Science,1,89,8.29,8.27,95,82,0,85,0,-0.02
-STU0128,Amit Joshi,B.Tech Electronics,4,99,8.15,8.53,88,85,0,97,0,0.38
-STU0129,Ananya Mehta,B.Tech Mechanical,5,83,9.11,9.4,89,89,0,91,0,0.29
-STU0130,Shreya Mehta,MBA,1,90,7.41,7.41,90,85,0,89,0,0.0
-STU0131,Sneha Das,B.Tech Computer Science,6,87,7.53,7.76,95,89,0,92,0,0.23
-STU0132,Pooja Mishra,B.Tech Computer Science,7,91,8.43,8.57,83,88,1,86,0,0.14
-STU0133,Zoya Singh,B.Tech Electronics,3,88,7.56,7.49,97,85,0,89,0,-0.07
-STU0134,Saanvi Kulkarni,MBA,8,87,8.21,8.55,89,86,0,81,0,0.34
-STU0135,Manish Reddy,BCA,4,84,8.05,8.24,89,93,0,78,0,0.19
-STU0136,Sai Reddy,B.Tech Electronics,4,86,7.98,8.42,92,92,0,74,0,0.44
-STU0137,Amit Kulkarni,B.Tech Mechanical,7,88,8.64,8.81,97,82,0,94,0,0.17
-STU0138,Kavya Gupta,MCA,8,98,8.02,8.08,99,95,0,81,0,0.06
-STU0139,Diya Gupta,BCA,5,84,8.06,7.94,87,79,0,79,0,-0.12
-STU0140,Vikram Iyer,B.Tech Computer Science,4,86,8.32,8.78,87,91,0,83,0,0.46
-STU0141,Kavya Kapoor,MCA,8,86,8.54,8.47,93,86,0,88,0,-0.07
-STU0142,Kavya Chatterjee,B.Tech Computer Science,2,88,9.43,9.45,89,82,0,81,0,0.02
-STU0143,Meera Nair,BCA,6,83,8.79,9.22,89,81,0,88,0,0.43
-STU0144,Vikram Das,B.Tech Electronics,6,84,8.52,8.71,84,95,0,97,0,0.19
-STU0145,Zoya Reddy,BCA,5,83,8.01,8.22,93,89,0,98,0,0.21
-STU0146,Dhruv Gupta,B.Tech Computer Science,3,86,7.8,7.67,88,85,0,97,0,-0.13
-STU0147,Rahul Reddy,B.Tech Mechanical,5,84,8.31,8.46,97,99,1,81,0,0.15
-STU0148,Dhruv Rao,MCA,6,84,8.72,9.01,100,89,0,82,0,0.29
-STU0149,Aarav Kapoor,MCA,5,89,8.75,9.06,94,92,0,93,0,0.31
-STU0150,Vihaan Kapoor,BCA,3,93,8.52,8.64,92,93,0,79,0,0.12
-STU0151,Kavya Mehta,B.Tech Computer Science,5,88,8.0,8.16,98,87,0,85,0,0.16
-STU0152,Tanvi Gupta,MCA,1,80,8.57,8.85,100,84,0,86,0,0.28
-STU0153,Rahul Mehta,B.Tech Computer Science,7,88,8.99,9.12,93,89,0,86,0,0.13
-STU0154,Amit Verma,MCA,3,84,8.3,8.66,86,86,0,80,0,0.36
-STU0155,Pari Patel,MCA,2,92,7.44,7.48,93,95,0,84,0,0.04
-STU0156,Pooja Kulkarni,MBA,4,84,9.14,9.0,81,88,0,81,0,-0.14
-STU0157,Myra Chatterjee,B.Tech Electronics,5,81,8.55,8.75,89,78,0,91,0,0.2
-STU0158,Sneha Rao,MBA,1,90,8.15,8.67,86,76,0,80,0,0.52
-STU0159,Reyansh Iyer,B.Tech Mechanical,4,86,8.32,8.42,93,78,0,95,0,0.1
-STU0160,Sai Kumar,MCA,3,86,8.76,8.98,94,89,0,88,0,0.22
-STU0161,Shaurya Sharma,B.Tech Electronics,8,90,8.86,9.05,95,85,0,95,0,0.19
-STU0162,Rahul Rao,B.Tech Computer Science,4,83,9.1,9.24,84,86,0,80,0,0.14
-STU0163,Aadhya Chatterjee,B.Tech Computer Science,4,91,7.87,7.93,82,83,0,70,0,0.06
-STU0164,Manish Iyer,B.Tech Electronics,2,79,8.58,8.89,94,80,0,84,0,0.31
-STU0165,Ishaan Reddy,MCA,2,86,7.62,8.07,96,84,0,85,0,0.45
-STU0166,Pari Kulkarni,B.Tech Mechanical,5,88,7.2,7.3,88,79,0,83,0,0.1
-STU0167,Zoya Rao,B.Tech Mechanical,7,95,8.52,8.56,94,94,1,91,0,0.04
-STU0168,Deepak Kapoor,B.Tech Electronics,8,87,7.88,8.17,93,91,0,89,0,0.29
-STU0169,Aditya Bose,B.Tech Mechanical,6,92,7.93,8.34,92,98,0,80,0,0.41
-STU0170,Vivaan Patel,MCA,1,95,8.3,8.32,89,84,1,87,0,0.02
-STU0171,Saanvi Chopra,B.Tech Computer Science,3,89,7.91,8.06,100,96,0,88,0,0.15
-STU0172,Tanvi Reddy,MCA,7,87,8.26,8.53,86,84,0,73,0,0.27
-STU0173,Kavya Patel,B.Tech Electronics,6,88,8.52,8.57,99,78,0,74,0,0.05
-STU0174,Fatima Mehta,MCA,6,88,8.72,9.21,89,92,0,84,0,0.49
-STU0175,Kavya Rao,B.Tech Mechanical,7,86,8.64,8.92,84,94,0,94,0,0.28
-STU0176,Priya Verma,B.Tech Electronics,2,83,8.4,8.65,93,82,0,80,0,0.25
-STU0177,Fatima Mehta,B.Tech Electronics,1,86,8.79,9.05,90,90,0,70,0,0.26
-STU0178,Neha Chatterjee,B.Tech Electronics,1,92,7.33,7.41,86,78,0,93,0,0.08
-STU0179,Riya Kulkarni,B.Tech Electronics,8,84,8.37,8.51,94,86,0,76,0,0.14
-STU0180,Kabir Reddy,MBA,3,91,7.95,7.79,89,95,0,90,0,-0.16
-STU0181,Tanvi Mishra,B.Tech Computer Science,1,85,8.03,8.12,100,88,1,88,0,0.09
-STU0182,Shreya Nair,B.Tech Mechanical,3,92,8.32,8.42,91,85,0,84,0,0.1
-STU0183,Aarav Kapoor,B.Tech Electronics,2,90,8.23,8.53,91,86,0,71,0,0.3
-STU0184,Ayaan Chatterjee,B.Tech Computer Science,3,91,8.37,8.72,80,98,0,84,0,0.35
-STU0185,Aadhya Malhotra,B.Tech Mechanical,5,92,7.68,7.95,86,82,0,98,0,0.27
-STU0186,Rahul Mishra,MCA,8,86,8.31,8.63,94,86,0,87,0,0.32
-STU0187,Myra Iyer,MBA,3,99,8.17,8.36,97,92,0,93,0,0.19
-STU0188,Saanvi Bose,BCA,5,90,7.63,8.11,86,87,0,79,0,0.48
-STU0189,Aadhya Rao,MBA,8,86,8.36,8.57,94,95,0,88,0,0.21
-STU0190,Tanvi Kapoor,B.Tech Electronics,6,85,8.68,9.07,85,89,0,89,0,0.39
-STU0191,Neha Joshi,B.Tech Electronics,6,85,8.89,9.01,92,84,0,85,0,0.12
-STU0192,Ananya Chopra,B.Tech Electronics,4,81,7.48,7.95,87,80,0,70,0,0.47
-STU0193,Pooja Verma,BCA,8,83,7.54,8.02,97,81,0,98,0,0.48
-STU0194,Myra Joshi,B.Tech Mechanical,3,91,8.04,7.74,100,77,0,73,0,-0.3
-STU0195,Aditya Singh,MBA,6,92,9.42,9.85,94,89,0,90,0,0.43
-STU0196,Tanvi Mehta,MBA,8,90,8.34,8.51,91,81,0,83,0,0.17
-STU0197,Ishaan Bose,B.Tech Mechanical,3,78,8.15,8.1,86,87,0,94,0,-0.05
-STU0198,Diya Gupta,MBA,7,91,7.41,7.36,96,80,0,83,0,-0.05
-STU0199,Isha Kapoor,B.Tech Electronics,6,89,7.72,7.89,85,82,0,87,0,0.17
-STU0200,Kavya Kapoor,B.Tech Computer Science,2,79,8.42,8.57,94,87,0,94,0,0.15
-STU0201,Aadhya Nair,B.Tech Mechanical,2,87,7.99,8.16,94,86,0,85,0,0.17
-STU0202,Reyansh Mehta,B.Tech Electronics,3,83,7.87,7.74,100,78,0,80,0,-0.13
-STU0203,Vivaan Verma,BCA,1,83,8.65,8.74,98,81,0,86,0,0.09
-STU0204,Riya Bose,MCA,4,82,9.27,9.18,93,89,0,87,0,-0.09
-STU0205,Amit Kumar,MCA,3,86,8.14,8.3,91,91,0,98,0,0.16
-STU0206,Myra Kulkarni,B.Tech Mechanical,4,84,7.52,7.65,100,81,0,96,0,0.13
-STU0207,Manish Singh,MCA,8,95,7.92,8.18,100,83,0,83,0,0.26
-STU0208,Zoya Reddy,B.Tech Mechanical,1,84,7.69,7.71,85,86,0,79,0,0.02
-STU0209,Zoya Rao,B.Tech Mechanical,3,88,7.42,7.64,96,74,0,87,0,0.22
-STU0210,Navya Chopra,BCA,7,93,7.6,8.08,94,81,0,84,0,0.48
-STU0211,Zoya Rao,MCA,7,89,8.24,8.5,87,87,0,75,0,0.26
-STU0212,Reyansh Nair,B.Tech Electronics,6,86,7.75,7.75,98,92,0,89,0,0.0
-STU0213,Aadhya Sharma,B.Tech Mechanical,7,81,8.04,8.43,92,99,0,87,0,0.39
-STU0214,Amit Verma,MBA,8,87,8.05,8.23,91,90,0,91,0,0.18
-STU0215,Aadhya Nair,MBA,6,83,7.53,7.31,94,79,0,70,0,-0.22
-STU0216,Dhruv Kulkarni,BCA,3,88,9.45,9.6,96,86,0,84,0,0.15
-STU0217,Aditya Rao,B.Tech Electronics,1,91,8.05,8.25,93,81,0,91,0,0.2
-STU0218,Krishna Patel,BCA,6,86,7.82,8.08,87,86,0,84,0,0.26
-STU0219,Atharva Iyer,MCA,6,92,8.44,8.58,96,94,0,88,0,0.14
-STU0220,Saanvi Kumar,BCA,8,87,7.54,7.48,90,82,1,83,0,-0.06
-STU0221,Aadhya Gupta,B.Tech Computer Science,8,87,8.46,8.6,94,86,1,71,0,0.14
-STU0222,Ishaan Nair,B.Tech Mechanical,7,82,8.13,8.04,94,95,1,93,0,-0.09
-STU0223,Priya Das,B.Tech Computer Science,7,85,8.95,9.13,90,82,0,82,0,0.18
-STU0224,Neha Mehta,B.Tech Electronics,6,85,8.29,8.47,92,88,0,93,0,0.18
-STU0225,Diya Chopra,B.Tech Electronics,6,91,7.46,7.16,96,77,0,83,0,-0.3
-STU0226,Rohan Mishra,B.Tech Computer Science,6,81,7.3,7.56,95,82,0,70,0,0.26
-STU0227,Rohan Patel,B.Tech Mechanical,8,84,8.4,8.25,92,85,0,89,0,-0.15
-STU0228,Pari Bose,B.Tech Computer Science,3,87,7.71,8.1,91,85,0,78,0,0.39
-STU0229,Aditya Rao,B.Tech Electronics,2,84,7.76,7.88,100,77,0,73,0,0.12
-STU0230,Neha Singh,B.Tech Electronics,8,94,8.1,8.12,97,82,0,97,0,0.02
-STU0231,Neha Bose,MBA,3,90,7.96,8.54,88,90,0,87,0,0.58
-STU0232,Reyansh Mishra,MBA,7,93,8.98,9.14,88,88,0,80,0,0.16
-STU0233,Saanvi Verma,B.Tech Mechanical,6,97,8.27,8.35,92,77,0,78,0,0.08
-STU0234,Tanvi Nair,BCA,2,93,7.87,7.81,94,93,1,90,0,-0.06
-STU0235,Riya Kapoor,B.Tech Mechanical,6,91,7.82,7.69,99,84,0,83,0,-0.13
-STU0236,Saanvi Iyer,B.Tech Computer Science,8,93,8.48,8.72,100,82,0,91,0,0.24
-STU0237,Kabir Kulkarni,B.Tech Computer Science,1,87,8.33,8.79,94,89,0,92,0,0.46
-STU0238,Ananya Singh,MBA,4,85,7.78,7.72,82,98,0,77,0,-0.06
-STU0239,Priya Iyer,MBA,4,85,8.06,8.27,96,91,0,80,0,0.21
-STU0240,Rohan Gupta,MCA,1,86,8.34,8.44,100,88,0,90,0,0.1
-STU0241,Ishaan Singh,MBA,5,90,8.79,8.98,85,88,0,80,0,0.19
-STU0242,Ayaan Sharma,MCA,1,84,8.49,8.89,92,87,0,96,0,0.4
-STU0243,Ananya Chopra,BCA,1,88,9.5,9.76,83,90,0,87,0,0.26
-STU0244,Vihaan Singh,B.Tech Mechanical,7,93,8.54,8.66,85,84,0,79,0,0.12
-STU0245,Arjun Mishra,B.Tech Electronics,6,84,8.49,8.97,93,78,0,88,0,0.48
-STU0246,Reyansh Chatterjee,MBA,4,92,7.9,8.02,92,81,1,89,0,0.12
-STU0247,Aditya Malhotra,BCA,8,86,8.41,8.38,89,90,0,82,0,-0.03
-STU0248,Vivaan Verma,B.Tech Electronics,7,95,8.0,8.19,96,77,0,72,0,0.19
-STU0249,Reyansh Mishra,B.Tech Mechanical,8,79,8.83,8.87,100,82,0,86,0,0.04
-STU0250,Sai Gupta,MBA,3,94,9.2,9.76,98,92,0,89,0,0.56
-STU0251,Saanvi Kulkarni,B.Tech Mechanical,6,90,7.92,7.91,91,84,0,81,0,-0.01
-STU0252,Shreya Malhotra,BCA,8,90,8.68,8.85,99,79,0,83,0,0.17
-STU0253,Sneha Mehta,B.Tech Mechanical,2,83,7.27,7.4,91,95,0,89,0,0.13
-STU0254,Priya Iyer,B.Tech Electronics,8,81,9.13,9.52,94,84,0,78,0,0.39
-STU0255,Pooja Gupta,B.Tech Electronics,7,85,8.74,9.27,99,83,0,77,0,0.53
-STU0256,Reyansh Gupta,B.Tech Electronics,6,87,7.32,7.53,91,83,0,73,0,0.21
-STU0257,Riya Singh,B.Tech Mechanical,8,89,7.93,7.85,80,85,0,97,0,-0.08
-STU0258,Sai Patel,B.Tech Electronics,2,95,7.97,8.0,94,80,0,87,0,0.03
-STU0259,Riya Singh,MBA,1,90,8.81,8.94,90,80,0,79,0,0.13
-STU0260,Priya Kapoor,BCA,2,85,8.38,8.71,87,94,0,83,0,0.33
-STU0261,Sneha Verma,BCA,5,86,7.83,7.53,96,90,0,83,0,-0.3
-STU0262,Amit Malhotra,MCA,3,87,8.46,8.3,89,90,0,76,0,-0.16
-STU0263,Rohan Mehta,BCA,6,88,7.52,7.76,91,76,0,93,0,0.24
-STU0264,Saanvi Chopra,MCA,7,83,7.79,7.98,97,79,0,85,0,0.19
-STU0265,Simran Kulkarni,B.Tech Mechanical,1,89,8.55,8.74,90,81,0,85,0,0.19
-STU0266,Saanvi Sharma,MCA,5,81,7.2,7.44,96,72,0,77,0,0.24
-STU0267,Pari Gupta,BCA,1,90,9.23,9.38,88,84,0,94,0,0.15
-STU0268,Ishaan Chopra,B.Tech Mechanical,7,83,7.8,7.85,87,86,0,96,0,0.05
-STU0269,Vivaan Patel,B.Tech Mechanical,4,88,8.07,8.16,84,91,0,84,0,0.09
-STU0270,Zoya Gupta,MCA,6,86,9.8,10.0,88,83,0,93,0,0.2
-STU0271,Fatima Chopra,MBA,2,87,7.48,7.81,88,97,0,92,0,0.33
-STU0272,Ishaan Kumar,MBA,1,84,8.84,9.0,96,88,0,79,0,0.16
-STU0273,Saanvi Chatterjee,B.Tech Mechanical,7,83,8.71,8.79,89,80,0,87,0,0.08
-STU0274,Tanvi Bose,BCA,4,97,7.67,7.82,99,85,0,88,0,0.15
-STU0275,Ayaan Das,B.Tech Electronics,2,81,8.41,8.52,96,93,0,98,0,0.11
-STU0276,Manish Mishra,MBA,5,89,8.36,8.55,90,88,0,82,0,0.19
-STU0277,Meera Kulkarni,B.Tech Computer Science,1,87,8.86,8.81,97,93,0,84,0,-0.05
-STU0278,Kabir Singh,BCA,5,76,7.9,8.31,91,80,0,81,0,0.41
-STU0279,Aarav Mishra,B.Tech Mechanical,7,91,8.47,8.57,90,83,0,78,0,0.1
-STU0280,Myra Kapoor,B.Tech Mechanical,4,95,8.04,8.43,99,91,0,81,0,0.39
-STU0281,Navya Patel,B.Tech Electronics,1,89,8.19,8.16,93,78,0,93,0,-0.03
-STU0282,Zoya Patel,BCA,7,84,8.3,8.51,90,89,0,81,0,0.21
-STU0283,Pooja Rao,B.Tech Computer Science,7,91,7.53,7.71,100,79,0,80,0,0.18
-STU0284,Fatima Kumar,MBA,8,89,8.29,8.51,94,89,0,92,0,0.22
-STU0285,Riya Patel,B.Tech Electronics,2,89,8.08,8.36,100,85,0,78,0,0.28
-STU0286,Manish Joshi,MBA,2,92,8.14,7.86,96,82,0,84,0,-0.28
-STU0287,Pari Gupta,MCA,6,88,8.3,8.59,89,89,0,83,0,0.29
-STU0288,Arjun Malhotra,B.Tech Mechanical,2,90,8.51,8.47,97,82,0,90,0,-0.04
-STU0289,Dhruv Das,BCA,3,88,9.12,9.23,90,85,0,82,0,0.11
-STU0290,Ishaan Reddy,MCA,3,90,7.39,7.33,86,91,0,96,0,-0.06
-STU0291,Arjun Kumar,B.Tech Mechanical,8,86,8.12,8.28,97,80,0,86,0,0.16
-STU0292,Amit Chopra,B.Tech Electronics,6,91,8.45,8.64,97,72,0,89,0,0.19
-STU0293,Fatima Singh,B.Tech Electronics,2,83,7.28,7.53,98,85,0,91,0,0.25
-STU0294,Pari Reddy,MBA,1,95,8.86,9.34,95,86,0,73,0,0.48
-STU0295,Arjun Rao,B.Tech Electronics,8,85,7.78,8.36,91,86,0,88,0,0.58
-STU0296,Riya Rao,B.Tech Computer Science,2,87,9.05,9.08,92,81,0,75,0,0.03
-STU0297,Deepak Joshi,B.Tech Electronics,1,83,8.18,8.24,88,77,0,84,0,0.06
-STU0298,Amit Iyer,BCA,8,79,8.58,8.75,84,84,0,79,0,0.17
-STU0299,Vihaan Chatterjee,B.Tech Computer Science,6,88,8.87,8.64,92,85,1,89,0,-0.23
-STU0300,Sai Malhotra,B.Tech Mechanical,3,88,7.82,7.91,88,92,0,85,0,0.09
-STU0301,Tanvi Chatterjee,MBA,3,96,8.17,8.18,84,75,0,73,0,0.01
-STU0302,Aadhya Joshi,B.Tech Electronics,6,88,8.45,8.28,96,83,0,86,0,-0.17
-STU0303,Vihaan Gupta,B.Tech Computer Science,6,95,8.65,8.75,87,73,0,79,0,0.1
-STU0304,Myra Rao,BCA,3,85,7.71,7.83,92,84,0,80,0,0.12
-STU0305,Manish Singh,BCA,5,87,8.42,8.35,99,85,1,85,0,-0.07
-STU0306,Meera Singh,MBA,2,90,8.32,8.66,93,82,0,87,0,0.34
-STU0307,Myra Gupta,MCA,2,81,8.25,8.39,90,85,0,71,0,0.14
-STU0308,Sneha Malhotra,BCA,1,84,8.25,8.43,86,93,0,78,0,0.18
-STU0309,Atharva Iyer,BCA,8,91,8.41,8.43,100,78,0,91,0,0.02
-STU0310,Krishna Singh,B.Tech Computer Science,5,92,7.86,8.29,90,87,0,86,0,0.43
-STU0311,Reyansh Malhotra,MBA,1,86,8.61,8.92,83,93,0,73,0,0.31
-STU0312,Simran Singh,MBA,7,92,8.76,8.69,89,79,0,83,0,-0.07
-STU0313,Atharva Kulkarni,MCA,8,85,8.59,9.0,98,82,0,83,0,0.41
-STU0314,Riya Nair,B.Tech Electronics,5,78,7.8,8.14,100,78,0,80,0,0.34
-STU0315,Tanvi Nair,MBA,4,86,8.34,8.33,94,83,0,84,0,-0.01
-STU0316,Rahul Iyer,BCA,8,89,8.2,8.26,91,85,0,82,0,0.06
-STU0317,Aadhya Joshi,MBA,7,85,9.0,9.26,90,90,1,82,0,0.26
-STU0318,Dhruv Kulkarni,MCA,5,92,8.38,8.51,94,76,0,77,0,0.13
-STU0319,Rahul Das,MBA,2,81,8.27,8.77,100,89,0,88,0,0.5
-STU0320,Vikram Mehta,BCA,2,77,7.93,7.92,88,84,0,81,0,-0.01
-STU0321,Saanvi Chatterjee,MBA,3,77,8.57,8.51,93,98,0,78,0,-0.06
-STU0322,Sai Nair,B.Tech Electronics,6,76,8.06,8.43,100,78,0,88,0,0.37
-STU0323,Pooja Verma,B.Tech Electronics,6,84,8.15,8.83,84,87,0,88,0,0.68
-STU0324,Sai Das,MCA,1,92,8.25,8.46,90,87,0,82,0,0.21
-STU0325,Reyansh Gupta,MCA,3,90,8.02,8.25,91,92,0,84,0,0.23
-STU0326,Rahul Singh,B.Tech Mechanical,8,78,8.83,8.8,88,82,0,94,0,-0.03
-STU0327,Aarav Patel,B.Tech Computer Science,5,76,9.77,10.0,93,85,0,86,0,0.23
-STU0328,Ishaan Kapoor,B.Tech Mechanical,7,89,8.52,8.78,92,84,0,83,0,0.26
-STU0329,Aadhya Nair,BCA,2,86,8.77,9.04,80,89,0,86,0,0.27
-STU0330,Pooja Kulkarni,B.Tech Electronics,2,86,8.01,8.38,96,81,0,87,0,0.37
-STU0331,Kavya Kulkarni,MBA,1,82,7.51,7.53,96,91,0,88,0,0.02
-STU0332,Amit Nair,B.Tech Mechanical,3,90,8.46,8.48,94,90,0,90,0,0.02
-STU0333,Aarav Kulkarni,BCA,4,92,8.55,8.77,97,85,0,78,0,0.22
-STU0334,Atharva Patel,MBA,6,86,7.83,7.84,91,81,0,82,0,0.01
-STU0335,Vikram Kapoor,MBA,1,77,8.31,8.46,87,89,0,91,0,0.15
-STU0336,Rahul Verma,B.Tech Mechanical,7,78,7.82,7.82,87,90,1,83,0,0.0
-STU0337,Diya Sharma,BCA,2,85,7.2,7.48,85,86,0,86,0,0.28
-STU0338,Reyansh Chopra,B.Tech Mechanical,6,93,7.55,7.25,92,96,0,93,0,-0.3
-STU0339,Navya Kapoor,BCA,3,88,7.95,8.26,87,88,0,88,0,0.31
-STU0340,Zoya Mishra,B.Tech Mechanical,3,92,9.58,9.81,89,85,0,72,0,0.23
-STU0341,Arjun Chatterjee,B.Tech Computer Science,5,83,8.0,8.05,92,81,0,92,0,0.05
-STU0342,Dhruv Verma,BCA,5,87,8.2,8.28,92,90,0,78,0,0.08
-STU0343,Neha Mishra,BCA,1,83,8.05,7.93,87,83,0,91,0,-0.12
-STU0344,Dhruv Rao,BCA,1,88,8.3,8.62,91,88,0,84,0,0.32
-STU0345,Isha Reddy,B.Tech Computer Science,6,88,7.91,7.61,91,94,0,91,0,-0.3
-STU0346,Meera Chatterjee,B.Tech Electronics,6,91,8.82,8.99,92,82,1,82,0,0.17
-STU0347,Kavya Mishra,BCA,5,90,8.8,8.92,89,86,0,89,0,0.12
-STU0348,Sneha Patel,B.Tech Electronics,3,79,7.2,7.24,85,82,0,83,0,0.04
-STU0349,Fatima Mehta,B.Tech Computer Science,6,84,8.93,9.15,93,89,0,77,0,0.22
-STU0350,Pari Chatterjee,MBA,7,92,8.16,8.44,86,76,0,90,0,0.28
-STU0351,Tanvi Das,B.Tech Electronics,1,88,7.75,7.73,97,78,0,96,0,-0.02
-STU0352,Navya Kulkarni,B.Tech Electronics,5,82,8.52,8.6,95,82,0,83,0,0.08
-STU0353,Vihaan Patel,B.Tech Mechanical,7,87,7.7,8.0,89,84,0,78,0,0.3
-STU0354,Shaurya Sharma,MCA,8,76,8.1,8.73,95,85,0,83,0,0.63
-STU0355,Arjun Nair,B.Tech Mechanical,6,87,8.47,8.38,97,90,0,90,0,-0.09
-STU0356,Amit Verma,MBA,3,89,8.21,8.49,94,83,0,80,0,0.28
-STU0357,Riya Das,B.Tech Electronics,2,87,8.97,8.87,84,86,0,85,0,-0.1
-STU0358,Vikram Das,B.Tech Electronics,6,87,8.32,8.43,99,76,0,79,0,0.11
-STU0359,Ananya Mehta,B.Tech Computer Science,3,86,7.38,7.49,100,86,0,86,0,0.11
-STU0360,Myra Kapoor,B.Tech Computer Science,5,80,7.89,7.96,90,93,0,88,0,0.07
-STU0361,Tanvi Iyer,MBA,5,81,8.32,8.57,97,95,0,77,0,0.25
-STU0362,Kavya Iyer,B.Tech Computer Science,3,82,7.57,7.67,94,91,0,84,0,0.1
-STU0363,Tanvi Kumar,B.Tech Mechanical,8,85,8.28,8.26,100,76,1,86,0,-0.02
-STU0364,Fatima Das,B.Tech Mechanical,2,97,8.2,8.31,90,84,0,94,0,0.11
-STU0365,Aadhya Rao,MCA,3,76,8.97,8.84,90,83,0,89,0,-0.13
-STU0366,Deepak Nair,B.Tech Computer Science,4,79,8.43,8.98,85,87,0,80,0,0.55
-STU0367,Ananya Mishra,B.Tech Computer Science,6,89,8.21,8.23,94,96,0,83,0,0.02
-STU0368,Riya Chatterjee,MBA,3,90,7.55,7.51,94,94,0,87,0,-0.04
-STU0369,Sai Patel,BCA,7,85,8.2,8.1,95,91,1,81,0,-0.1
-STU0370,Rahul Malhotra,B.Tech Electronics,7,84,8.33,8.39,91,98,0,83,0,0.06
-STU0371,Arjun Singh,BCA,2,85,7.88,8.18,91,82,0,94,0,0.3
-STU0372,Vikram Das,MCA,3,94,7.9,7.68,97,81,0,90,0,-0.22
-STU0373,Krishna Bose,MBA,1,77,8.65,8.56,95,86,0,78,0,-0.09
-STU0374,Vikram Singh,BCA,3,84,8.54,8.71,94,97,0,74,0,0.17
-STU0375,Rohan Das,MBA,5,95,8.25,8.22,85,84,0,91,0,-0.03
-STU0376,Diya Iyer,B.Tech Mechanical,5,86,8.96,8.82,91,78,0,87,0,-0.14
-STU0377,Pari Kulkarni,MBA,2,91,7.99,7.69,92,88,0,87,0,-0.3
-STU0378,Shaurya Chopra,MBA,3,93,7.66,7.95,97,75,0,87,0,0.29
-STU0379,Simran Kulkarni,BCA,1,84,8.16,8.38,89,81,0,85,0,0.22
-STU0380,Vivaan Patel,B.Tech Computer Science,5,81,7.66,7.95,86,89,0,88,0,0.29
-STU0381,Amit Bose,MBA,1,78,7.86,8.25,87,83,0,88,0,0.39
-STU0382,Neha Rao,B.Tech Mechanical,5,90,8.07,8.1,99,96,0,91,0,0.03
-STU0383,Meera Rao,B.Tech Electronics,2,87,7.8,7.78,94,88,0,94,0,-0.02
-STU0384,Shaurya Chatterjee,B.Tech Electronics,8,90,7.45,7.81,87,83,0,86,0,0.36
-STU0385,Isha Kulkarni,MCA,6,96,9.75,10.0,91,89,0,91,0,0.25
-STU0386,Fatima Das,B.Tech Electronics,3,85,9.1,9.3,94,89,0,87,0,0.2
-STU0387,Deepak Kapoor,B.Tech Computer Science,6,91,7.89,7.93,86,88,0,90,0,0.04
-STU0388,Ayaan Reddy,B.Tech Electronics,4,89,9.04,9.19,95,79,0,82,0,0.15
-STU0389,Vihaan Rao,B.Tech Electronics,7,90,8.62,8.71,91,76,0,82,0,0.09
-STU0390,Shaurya Gupta,MBA,6,91,8.49,8.74,92,86,0,80,0,0.25
-STU0391,Shaurya Mishra,MBA,8,90,8.41,8.66,89,73,0,92,0,0.25
-STU0392,Pari Mishra,B.Tech Computer Science,2,84,7.77,8.06,90,92,1,89,0,0.29
-STU0393,Deepak Chatterjee,MCA,4,90,7.52,7.91,93,83,0,86,0,0.39
-STU0394,Vihaan Verma,BCA,8,78,8.4,8.34,85,76,0,92,0,-0.06
-STU0395,Rahul Rao,MBA,1,83,8.97,9.01,83,79,0,93,0,0.04
-STU0396,Sneha Singh,BCA,6,86,7.93,8.11,94,92,0,95,0,0.18
-STU0397,Riya Verma,B.Tech Electronics,1,85,7.54,7.61,93,80,0,78,0,0.07
-STU0398,Dhruv Das,MBA,5,88,8.18,8.34,88,84,0,78,0,0.16
-STU0399,Deepak Chatterjee,MBA,5,91,8.72,8.5,87,77,0,80,0,-0.22
-STU0400,Simran Kulkarni,B.Tech Computer Science,3,86,7.48,7.45,86,87,1,85,0,-0.03
-STU0401,Meera Das,BCA,6,83,8.29,8.33,90,96,0,94,0,0.04
-STU0402,Dhruv Kulkarni,MBA,7,80,8.61,8.92,86,90,0,95,0,0.31
-STU0403,Aditya Verma,MCA,6,81,7.74,8.09,93,89,0,87,0,0.35
-STU0404,Vikram Chatterjee,MCA,3,88,7.54,7.9,97,84,0,84,0,0.36
-STU0405,Simran Gupta,MCA,7,79,8.46,8.72,91,92,1,82,0,0.26
-STU0406,Pari Chopra,BCA,8,89,7.69,7.84,91,87,0,82,0,0.15
-STU0407,Pari Mishra,B.Tech Computer Science,6,86,8.61,8.67,83,96,0,94,0,0.06
-STU0408,Ayaan Bose,MBA,5,80,8.54,8.59,93,87,0,83,0,0.05
-STU0409,Vivaan Kulkarni,B.Tech Electronics,5,83,7.85,7.82,87,85,1,79,0,-0.03
-STU0410,Manish Chopra,MCA,1,90,8.94,8.97,93,88,0,88,0,0.03
-STU0411,Shaurya Malhotra,B.Tech Mechanical,7,87,8.57,8.82,85,91,0,91,0,0.25
-STU0412,Ananya Verma,MBA,2,83,8.22,8.51,90,92,0,98,0,0.29
-STU0413,Tanvi Gupta,B.Tech Electronics,3,83,7.51,7.72,95,84,0,95,0,0.21
-STU0414,Kabir Bose,MBA,8,80,8.55,8.58,100,97,0,79,0,0.03
-STU0415,Vihaan Singh,MBA,4,84,8.63,8.7,91,86,0,71,0,0.07
-STU0416,Rahul Malhotra,B.Tech Electronics,6,86,7.86,7.91,99,78,1,90,0,0.05
-STU0417,Zoya Kapoor,BCA,6,85,8.06,8.37,93,89,0,91,0,0.31
-STU0418,Diya Kulkarni,B.Tech Electronics,4,85,7.89,7.82,87,99,1,93,0,-0.07
-STU0419,Saanvi Kapoor,BCA,4,80,7.54,7.79,94,89,1,83,0,0.25
-STU0420,Pari Rao,B.Tech Mechanical,4,86,8.36,8.53,80,84,0,79,0,0.17
-STU0421,Kavya Gupta,B.Tech Electronics,6,87,9.69,9.91,90,91,0,88,0,0.22
-STU0422,Saanvi Rao,B.Tech Computer Science,7,89,8.5,9.06,86,88,0,78,0,0.56
-STU0423,Meera Das,MCA,5,89,7.74,7.81,90,91,0,91,0,0.07
-STU0424,Sai Das,B.Tech Electronics,5,80,8.23,8.24,85,84,0,82,0,0.01
-STU0425,Kabir Iyer,MBA,5,99,8.42,8.29,89,92,0,98,0,-0.13
-STU0426,Saanvi Singh,B.Tech Computer Science,4,79,7.26,7.78,93,80,0,88,0,0.52
-STU0427,Vikram Nair,B.Tech Mechanical,4,76,8.2,8.42,96,79,0,85,0,0.22
-STU0428,Pooja Gupta,B.Tech Mechanical,8,82,8.33,8.3,89,80,0,89,0,-0.03
-STU0429,Krishna Sharma,MBA,3,91,8.08,8.24,84,84,0,84,0,0.16
-STU0430,Rahul Mishra,B.Tech Mechanical,4,99,7.64,8.08,96,87,0,97,0,0.44
-STU0431,Aadhya Gupta,BCA,1,88,8.39,8.53,98,92,0,80,0,0.14
-STU0432,Sai Chopra,MCA,1,80,8.1,8.09,91,93,0,81,0,-0.01
-STU0433,Atharva Bose,MCA,1,86,8.23,8.55,80,82,1,86,0,0.32
-STU0434,Meera Mishra,MCA,5,93,7.95,7.72,95,82,0,76,0,-0.23
-STU0435,Aarav Rao,MBA,2,83,8.11,8.14,80,91,0,93,0,0.03
-STU0436,Isha Rao,B.Tech Electronics,8,90,7.63,7.74,91,89,0,89,0,0.11
-STU0437,Krishna Malhotra,B.Tech Electronics,5,83,8.24,8.48,99,90,0,90,0,0.24
-STU0438,Ayaan Gupta,MCA,8,87,8.91,9.14,87,94,0,89,0,0.23
-STU0439,Atharva Sharma,B.Tech Mechanical,6,84,7.96,8.17,94,87,0,87,0,0.21
-STU0440,Amit Iyer,MCA,7,95,8.74,8.93,96,79,0,87,0,0.19
-STU0441,Deepak Gupta,B.Tech Computer Science,7,96,8.09,8.07,88,79,0,79,0,-0.02
-STU0442,Atharva Singh,B.Tech Electronics,6,85,7.5,7.65,96,80,0,95,0,0.15
-STU0443,Aarav Reddy,B.Tech Electronics,4,89,8.72,8.74,96,79,0,91,0,0.02
-STU0444,Saanvi Gupta,BCA,1,87,8.48,8.39,87,89,0,78,0,-0.09
-STU0445,Riya Nair,B.Tech Computer Science,2,89,7.52,7.84,85,89,0,89,0,0.32
-STU0446,Shaurya Joshi,B.Tech Mechanical,5,83,8.49,8.69,89,79,0,71,0,0.2
-STU0447,Aadhya Das,MBA,4,88,7.42,7.59,90,90,0,82,0,0.17
-STU0448,Krishna Mishra,MCA,8,85,8.57,8.79,93,88,0,74,0,0.22
-STU0449,Shreya Das,B.Tech Electronics,8,90,8.51,8.46,90,85,0,84,0,-0.05
-STU0450,Kabir Nair,B.Tech Mechanical,2,88,8.92,9.29,85,89,0,94,0,0.37
-STU0451,Vikram Das,B.Tech Computer Science,2,88,8.75,9.3,97,87,0,92,0,0.55
-STU0452,Priya Malhotra,MCA,3,87,8.21,8.29,99,81,0,95,0,0.08
-STU0453,Vikram Chatterjee,B.Tech Computer Science,4,89,7.5,7.72,81,89,0,91,0,0.22
-STU0454,Kavya Patel,MBA,8,84,8.26,8.8,89,79,0,95,0,0.54
-STU0455,Zoya Singh,MBA,7,96,8.2,8.55,98,81,0,81,0,0.35
-STU0456,Vihaan Kapoor,B.Tech Electronics,5,93,9.04,9.3,87,97,0,81,0,0.26
-STU0457,Meera Reddy,B.Tech Computer Science,4,85,8.37,8.83,96,88,0,88,0,0.46
-STU0458,Aditya Bose,BCA,2,87,8.48,8.18,90,87,0,76,0,-0.3
-STU0459,Vihaan Patel,B.Tech Electronics,1,88,8.1,8.6,99,83,0,83,0,0.5
-STU0460,Atharva Singh,B.Tech Mechanical,7,86,7.97,8.16,88,79,0,89,0,0.19
-STU0461,Myra Chatterjee,B.Tech Electronics,7,90,7.8,8.13,88,87,0,90,0,0.33
-STU0462,Neha Singh,B.Tech Mechanical,6,86,8.43,8.48,91,84,0,79,0,0.05
-STU0463,Neha Joshi,MBA,3,86,7.43,7.48,90,84,0,83,0,0.05
-STU0464,Rohan Sharma,B.Tech Computer Science,5,86,8.44,8.76,88,78,0,77,0,0.32
-STU0465,Neha Bose,MBA,7,84,8.02,8.02,85,83,0,86,0,0.0
-STU0466,Ananya Chatterjee,BCA,3,89,7.92,7.99,87,85,0,79,0,0.07
-STU0467,Ayaan Verma,B.Tech Mechanical,7,89,7.31,7.39,93,87,0,98,0,0.08
-STU0468,Vivaan Nair,MCA,2,88,7.7,7.83,83,85,0,79,0,0.13
-STU0469,Aditya Chatterjee,MBA,1,91,7.93,8.06,88,96,0,82,0,0.13
-STU0470,Aditya Joshi,B.Tech Electronics,4,96,8.61,8.86,93,88,0,71,0,0.25
-STU0471,Vihaan Singh,MBA,5,85,8.62,8.76,84,85,0,96,0,0.14
-STU0472,Amit Gupta,MBA,6,93,8.17,8.51,90,75,0,78,0,0.34
-STU0473,Ishaan Malhotra,MCA,7,94,8.06,8.16,90,97,0,96,0,0.1
-STU0474,Vihaan Kapoor,MBA,3,98,8.12,8.33,84,94,0,76,0,0.21
-STU0475,Sneha Kapoor,B.Tech Electronics,1,88,7.65,7.68,87,82,1,81,0,0.03
-STU0476,Myra Malhotra,BCA,7,84,8.62,8.55,93,93,0,81,0,-0.07
-STU0477,Pari Joshi,MCA,8,83,8.08,8.47,92,82,0,88,0,0.39
-STU0478,Rohan Rao,B.Tech Mechanical,3,81,8.54,8.77,90,80,0,78,0,0.23
-STU0479,Vihaan Kapoor,B.Tech Electronics,7,89,8.81,8.83,94,73,0,80,0,0.02
-STU0480,Krishna Joshi,MCA,5,86,7.75,7.71,88,87,0,83,0,-0.04
-STU0481,Sai Chatterjee,BCA,2,76,7.2,7.23,94,72,0,81,0,0.03
-STU0482,Dhruv Verma,BCA,7,84,8.89,8.96,93,86,0,70,0,0.07
-STU0483,Shreya Verma,B.Tech Computer Science,4,90,8.31,8.56,100,73,0,97,0,0.25
-STU0484,Manish Kapoor,MCA,8,85,8.34,8.48,89,82,0,87,0,0.14
-STU0485,Isha Rao,B.Tech Computer Science,4,79,8.58,8.65,86,83,0,93,0,0.07
-STU0486,Ayaan Mishra,MCA,4,84,8.38,8.38,95,90,0,97,0,0.0
-STU0487,Ananya Kapoor,BCA,5,86,8.53,8.7,98,81,0,90,0,0.17
-STU0488,Neha Das,BCA,5,86,8.17,8.34,93,85,0,86,0,0.17
-STU0489,Kavya Chatterjee,B.Tech Computer Science,8,94,8.69,9.01,89,80,0,91,0,0.32
-STU0490,Fatima Iyer,BCA,6,91,8.94,8.97,90,76,0,82,0,0.03
-STU0491,Amit Nair,B.Tech Mechanical,3,91,7.97,8.25,91,87,0,76,0,0.28
-STU0492,Priya Chopra,MBA,7,87,7.2,7.31,83,93,0,90,0,0.11
-STU0493,Dhruv Gupta,MCA,7,89,8.96,8.92,100,91,0,83,0,-0.04
-STU0494,Ananya Mishra,MBA,6,92,7.65,7.64,88,82,0,77,0,-0.01
-STU0495,Kavya Mishra,B.Tech Electronics,3,93,8.07,8.29,89,75,0,86,0,0.22
-STU0496,Navya Kumar,MCA,8,77,8.17,8.05,100,91,0,85,0,-0.12
-STU0497,Neha Verma,MBA,1,93,7.78,8.04,92,87,0,93,0,0.26
-STU0498,Arjun Verma,B.Tech Computer Science,7,90,8.34,8.16,87,85,0,85,0,-0.18
-STU0499,Rohan Patel,B.Tech Mechanical,3,81,9.41,9.86,95,86,0,83,0,0.45
-STU0500,Deepak Chatterjee,BCA,1,82,8.24,8.44,85,88,0,83,0,0.2
-STU0501,Simran Mishra,B.Tech Mechanical,8,77,7.77,7.84,100,89,0,75,0,0.07
-STU0502,Neha Kapoor,B.Tech Electronics,1,89,7.43,7.8,89,85,0,94,0,0.37
-STU0503,Saanvi Kapoor,BCA,1,80,7.5,7.53,97,76,0,70,0,0.03
-STU0504,Sneha Kumar,B.Tech Computer Science,2,84,8.48,8.87,89,83,0,93,0,0.39
-STU0505,Ananya Iyer,MBA,5,77,8.01,8.2,94,82,0,85,0,0.19
-STU0506,Saanvi Joshi,B.Tech Computer Science,6,76,7.87,8.11,87,86,1,88,0,0.24
-STU0507,Zoya Chopra,MCA,4,85,8.29,8.25,90,89,0,86,0,-0.04
-STU0508,Sai Verma,B.Tech Computer Science,7,84,8.31,8.6,81,92,0,82,0,0.29
-STU0509,Priya Mishra,B.Tech Computer Science,1,89,8.8,8.68,88,84,0,79,0,-0.12
-STU0510,Sai Mishra,B.Tech Electronics,6,95,7.77,7.81,93,78,0,82,0,0.04
-STU0511,Reyansh Malhotra,B.Tech Computer Science,4,88,8.03,8.16,89,76,0,87,0,0.13
-STU0512,Amit Mishra,BCA,1,95,8.21,8.41,95,78,0,96,0,0.2
-STU0513,Saanvi Kapoor,MBA,1,88,9.02,9.02,100,90,0,88,0,0.0
-STU0514,Fatima Sharma,MCA,3,88,8.08,8.47,92,74,0,77,0,0.39
-STU0515,Meera Patel,BCA,3,86,8.35,8.49,98,74,0,86,0,0.14
-STU0516,Amit Joshi,B.Tech Mechanical,6,77,8.58,8.71,94,80,0,93,0,0.13
-STU0517,Krishna Patel,MBA,6,92,8.49,8.61,94,81,0,90,0,0.12
-STU0518,Sneha Nair,B.Tech Computer Science,6,95,8.74,8.74,93,78,0,89,0,0.0
-STU0519,Simran Kulkarni,B.Tech Electronics,6,89,7.27,7.19,90,84,0,76,0,-0.08
-STU0520,Saanvi Chatterjee,B.Tech Electronics,4,88,8.33,8.44,88,92,0,96,0,0.11
-STU0521,Myra Bose,MCA,7,84,7.89,8.14,90,85,0,90,0,0.25
-STU0522,Simran Rao,MCA,2,77,8.86,9.02,89,85,0,84,0,0.16
-STU0523,Ishaan Joshi,B.Tech Mechanical,3,78,8.95,9.11,94,91,0,77,0,0.16
-STU0524,Fatima Das,B.Tech Computer Science,2,89,8.07,8.39,81,85,0,80,0,0.32
-STU0525,Pari Chatterjee,BCA,5,89,8.44,8.45,88,85,0,78,0,0.01
-STU0526,Sai Kumar,B.Tech Electronics,8,91,8.02,7.72,90,79,0,73,0,-0.3
-STU0527,Deepak Bose,B.Tech Computer Science,1,80,8.25,8.67,93,82,0,88,0,0.42
-STU0528,Priya Patel,MBA,6,84,7.85,7.77,83,83,0,86,0,-0.08
-STU0529,Aarav Rao,B.Tech Electronics,7,86,7.99,7.95,95,78,0,90,0,-0.04
-STU0530,Priya Nair,MBA,3,81,7.82,7.68,89,91,0,88,0,-0.14
-STU0531,Shaurya Singh,BCA,5,91,8.46,8.39,90,81,0,94,0,-0.07
-STU0532,Ishaan Patel,MCA,7,81,8.65,8.98,100,83,0,89,0,0.33
-STU0533,Pari Mishra,B.Tech Computer Science,6,98,7.89,7.73,82,90,0,71,0,-0.16
-STU0534,Ananya Mishra,MBA,4,85,8.42,8.61,94,87,0,93,0,0.19
-STU0535,Krishna Rao,B.Tech Computer Science,7,82,7.86,7.86,96,91,0,88,0,0.0
-STU0536,Simran Joshi,BCA,8,92,7.61,8.09,99,90,0,97,0,0.48
-STU0537,Shreya Singh,BCA,6,78,7.94,7.94,95,79,0,90,0,0.0
-STU0538,Dhruv Mishra,BCA,3,93,8.55,8.76,87,80,1,93,0,0.21
-STU0539,Fatima Rao,B.Tech Mechanical,8,90,8.18,8.25,81,79,1,98,0,0.07
-STU0540,Ananya Gupta,B.Tech Electronics,5,80,8.29,8.64,85,87,0,91,0,0.35
-STU0541,Meera Das,B.Tech Computer Science,4,87,9.63,9.45,97,84,0,90,0,-0.18
-STU0542,Neha Kumar,B.Tech Mechanical,1,89,7.83,8.03,82,89,1,87,0,0.2
-STU0543,Zoya Iyer,B.Tech Electronics,5,90,8.73,8.95,92,80,0,80,0,0.22
-STU0544,Arjun Bose,B.Tech Mechanical,8,92,8.92,9.02,92,80,0,93,0,0.1
-STU0545,Pari Nair,BCA,3,90,9.17,9.14,90,87,0,89,0,-0.03
-STU0546,Myra Patel,B.Tech Electronics,8,85,7.76,8.09,95,80,0,94,0,0.33
-STU0547,Neha Malhotra,B.Tech Mechanical,7,92,8.27,8.44,94,80,0,85,0,0.17
-STU0548,Riya Kapoor,MBA,2,76,8.64,8.48,99,84,0,83,0,-0.16
-STU0549,Ananya Das,MCA,1,83,8.06,8.49,80,93,0,87,0,0.43
-STU0550,Meera Gupta,B.Tech Electronics,2,80,7.66,8.15,87,79,0,92,0,0.49
-STU0551,Diya Nair,MBA,4,88,7.73,7.92,86,92,0,92,0,0.19
-STU0552,Meera Chatterjee,B.Tech Mechanical,3,89,8.38,8.88,91,78,0,88,0,0.5
-STU0553,Vivaan Mishra,B.Tech Computer Science,5,97,7.69,7.77,94,85,0,78,0,0.08
-STU0554,Sai Mehta,B.Tech Mechanical,3,92,9.36,9.55,87,76,0,86,0,0.19
-STU0555,Isha Chatterjee,MCA,8,92,8.44,8.59,89,79,0,90,0,0.15
-STU0556,Reyansh Chatterjee,B.Tech Mechanical,8,91,7.43,7.9,94,94,0,75,0,0.47
-STU0557,Pari Verma,B.Tech Mechanical,2,80,8.13,8.38,100,90,0,83,0,0.25
-STU0558,Isha Mehta,B.Tech Mechanical,3,81,8.82,8.78,100,84,0,96,0,-0.04
-STU0559,Ananya Malhotra,MCA,3,90,8.13,8.18,90,88,0,85,0,0.05
-STU0560,Sneha Chatterjee,MCA,7,84,8.12,8.29,81,88,0,78,0,0.17
-STU0561,Atharva Bose,B.Tech Electronics,1,81,7.36,7.15,85,81,0,98,0,-0.21
-STU0562,Dhruv Chatterjee,MBA,7,84,8.29,8.52,92,85,0,76,0,0.23
-STU0563,Kabir Iyer,BCA,2,94,9.1,8.91,86,84,0,78,0,-0.19
-STU0564,Neha Kumar,BCA,6,89,7.84,8.42,97,87,0,92,0,0.58
-STU0565,Ayaan Reddy,B.Tech Mechanical,8,92,7.92,7.91,92,91,0,85,0,-0.01
-STU0566,Fatima Kulkarni,B.Tech Electronics,7,79,7.8,7.94,91,97,0,75,0,0.14
-STU0567,Navya Das,B.Tech Electronics,3,89,8.94,9.54,89,88,0,88,0,0.6
-STU0568,Pari Kulkarni,MBA,2,87,8.15,8.39,80,90,0,85,0,0.24
-STU0569,Fatima Mehta,MCA,5,85,9.22,9.24,89,97,0,79,0,0.02
-STU0570,Riya Singh,MBA,7,84,8.13,8.45,93,78,0,81,0,0.32
-STU0571,Krishna Chopra,B.Tech Electronics,7,83,8.16,8.4,94,75,0,92,0,0.24
-STU0572,Neha Kumar,MBA,3,88,8.89,9.13,97,88,0,94,0,0.24
-STU0573,Krishna Kumar,BCA,8,89,8.15,8.75,96,89,0,76,0,0.6
-STU0574,Navya Sharma,B.Tech Electronics,3,80,8.35,8.53,88,86,0,96,0,0.18
-STU0575,Myra Kapoor,MBA,8,90,7.63,7.76,87,83,0,82,0,0.13
-STU0576,Kavya Bose,B.Tech Mechanical,8,84,7.57,7.69,89,72,0,98,0,0.12
-STU0577,Sai Chopra,B.Tech Computer Science,4,92,8.01,8.16,86,96,0,98,0,0.15
-STU0578,Saanvi Nair,MBA,5,87,8.71,8.9,85,83,0,85,0,0.19
-STU0579,Zoya Chopra,B.Tech Mechanical,8,84,8.09,8.22,91,86,0,77,0,0.13
-STU0580,Ayaan Chopra,B.Tech Computer Science,5,83,7.56,7.91,81,92,0,94,0,0.35
-STU0581,Riya Kapoor,B.Tech Computer Science,8,85,7.2,7.28,91,79,0,81,0,0.08
-STU0582,Sneha Mehta,B.Tech Mechanical,4,94,8.53,8.5,84,84,0,83,0,-0.03
-STU0583,Aditya Chatterjee,BCA,6,89,7.93,8.18,100,90,0,84,0,0.25
-STU0584,Sai Chatterjee,B.Tech Computer Science,4,86,8.02,8.41,88,86,0,85,0,0.39
-STU0585,Manish Das,B.Tech Mechanical,7,84,7.51,7.72,91,89,0,81,0,0.21
-STU0586,Krishna Iyer,MCA,1,93,7.76,8.25,83,88,0,88,0,0.49
-STU0587,Neha Reddy,MBA,3,83,8.41,8.82,80,89,0,70,0,0.41
-STU0588,Aadhya Rao,MBA,5,82,9.01,9.04,86,84,1,98,0,0.03
-STU0589,Deepak Mehta,MCA,7,77,7.67,8.12,100,85,0,76,0,0.45
-STU0590,Saanvi Singh,B.Tech Mechanical,3,97,9.0,9.29,87,85,0,83,0,0.29
-STU0591,Fatima Nair,B.Tech Mechanical,7,88,8.93,9.26,86,94,0,87,0,0.33
-STU0592,Amit Reddy,B.Tech Mechanical,7,90,8.93,8.86,91,82,0,74,0,-0.07
-STU0593,Arjun Patel,B.Tech Electronics,5,88,9.46,9.24,91,89,0,85,0,-0.22
-STU0594,Riya Chatterjee,B.Tech Electronics,6,86,7.55,7.75,88,72,0,93,0,0.2
-STU0595,Sai Chatterjee,B.Tech Mechanical,6,91,8.23,8.43,97,87,0,91,0,0.2
-STU0596,Neha Joshi,MCA,7,85,8.86,9.07,92,78,0,87,0,0.21
-STU0597,Kavya Reddy,BCA,5,82,7.88,7.87,86,98,0,94,0,-0.01
-STU0598,Amit Singh,MBA,8,96,7.59,7.75,85,81,0,78,0,0.16
-STU0599,Vihaan Verma,B.Tech Computer Science,8,93,8.0,8.36,95,99,0,74,0,0.36
-STU0600,Shaurya Chatterjee,B.Tech Electronics,1,93,8.77,8.73,97,88,1,83,0,-0.04
-STU0601,Sneha Iyer,B.Tech Mechanical,3,82,7.84,8.4,92,90,0,79,0,0.56
-STU0602,Pari Kumar,BCA,2,83,8.74,8.62,89,86,0,85,0,-0.12
-STU0603,Diya Patel,BCA,3,86,8.4,8.69,95,80,0,83,0,0.29
-STU0604,Pari Nair,B.Tech Electronics,2,92,8.65,8.53,93,74,0,85,0,-0.12
-STU0605,Aarav Iyer,B.Tech Electronics,2,96,7.73,7.71,95,76,0,80,0,-0.02
-STU0606,Rohan Malhotra,B.Tech Mechanical,8,89,7.88,7.98,95,88,0,86,0,0.1
-STU0607,Isha Mehta,B.Tech Electronics,3,85,8.39,8.52,94,83,0,83,0,0.13
-STU0608,Rohan Joshi,B.Tech Computer Science,2,82,8.18,8.17,86,87,0,86,0,-0.01
-STU0609,Riya Rao,MCA,7,90,7.98,8.21,94,88,0,79,0,0.23
-STU0610,Krishna Singh,B.Tech Computer Science,1,87,8.38,8.53,81,86,0,98,0,0.15
-STU0611,Shaurya Chatterjee,BCA,4,85,7.84,8.06,93,93,0,76,0,0.22
-STU0612,Ishaan Bose,MBA,8,90,8.5,8.62,93,92,0,91,0,0.12
-STU0613,Sai Mehta,MCA,2,81,8.61,8.75,92,86,0,83,0,0.14
-STU0614,Myra Das,B.Tech Electronics,6,92,8.16,8.09,90,87,0,93,0,-0.07
-STU0615,Ananya Reddy,B.Tech Mechanical,2,90,7.77,8.42,93,93,0,83,0,0.65
-STU0616,Shreya Kulkarni,B.Tech Mechanical,5,89,8.62,9.01,97,91,0,82,0,0.39
-STU0617,Vivaan Rao,MCA,4,84,8.37,8.71,90,92,0,95,0,0.34
-STU0618,Aadhya Verma,MCA,8,82,7.78,7.9,93,82,0,94,0,0.12
-STU0619,Ananya Mishra,B.Tech Mechanical,2,89,8.22,8.08,85,87,0,70,0,-0.14
-STU0620,Aarav Das,BCA,3,92,8.12,8.92,100,84,0,84,0,0.8
-STU0621,Amit Bose,BCA,3,91,9.05,8.87,83,82,0,89,0,-0.18
-STU0622,Arjun Sharma,MBA,2,89,8.73,8.64,80,91,0,79,0,-0.09
-STU0623,Kabir Verma,B.Tech Computer Science,7,76,8.27,8.58,91,83,0,83,0,0.31
-STU0624,Deepak Bose,B.Tech Electronics,7,85,7.53,7.54,94,87,0,86,0,0.01
-STU0625,Neha Kapoor,MBA,3,82,8.11,7.82,92,94,0,74,0,-0.29
-STU0626,Pari Patel,MBA,4,84,8.36,8.76,89,81,1,71,0,0.4
-STU0627,Ishaan Kapoor,BCA,7,87,9.22,9.43,91,87,0,84,0,0.21
-STU0628,Arjun Rao,B.Tech Mechanical,7,82,8.61,8.81,92,80,0,94,0,0.2
-STU0629,Ananya Verma,MCA,2,90,7.92,8.27,89,81,0,79,0,0.35
-STU0630,Ayaan Chatterjee,MBA,1,78,8.44,8.22,85,73,0,84,0,-0.22
-STU0631,Atharva Mehta,B.Tech Computer Science,3,86,8.04,7.98,86,88,0,81,0,-0.06
-STU0632,Shaurya Mishra,BCA,5,88,7.76,7.95,98,89,0,82,0,0.19
-STU0633,Krishna Reddy,B.Tech Mechanical,2,88,8.08,8.23,90,85,0,86,0,0.15
-STU0634,Vivaan Gupta,B.Tech Electronics,5,82,7.69,7.56,83,78,0,86,0,-0.13
-STU0635,Diya Chopra,B.Tech Mechanical,2,82,8.46,8.62,82,89,0,90,0,0.16
-STU0636,Deepak Das,B.Tech Computer Science,8,82,8.41,8.39,92,78,0,72,0,-0.02
-STU0637,Shaurya Das,MCA,5,85,8.14,8.21,86,83,0,86,0,0.07
-STU0638,Amit Mehta,MCA,1,86,8.29,8.31,97,78,0,88,0,0.02
-STU0639,Aarav Nair,B.Tech Computer Science,8,92,8.44,8.55,89,92,0,75,0,0.11
-STU0640,Ishaan Kumar,B.Tech Computer Science,7,82,8.0,8.4,93,80,0,82,0,0.4
-STU0641,Ananya Bose,B.Tech Mechanical,6,83,7.85,8.2,85,95,0,90,0,0.35
-STU0642,Arjun Chopra,BCA,2,92,7.97,8.09,84,82,0,88,0,0.12
-STU0643,Vihaan Kumar,MCA,1,93,7.65,7.73,91,77,1,89,0,0.08
-STU0644,Arjun Chatterjee,BCA,5,83,8.1,8.16,88,85,0,83,0,0.06
-STU0645,Priya Chatterjee,B.Tech Computer Science,6,85,7.84,8.05,100,86,0,91,0,0.21
-STU0646,Amit Rao,B.Tech Mechanical,4,80,8.28,8.21,84,81,0,93,0,-0.07
-STU0647,Manish Mishra,MCA,4,91,8.32,8.16,91,87,0,86,0,-0.16
-STU0648,Pooja Sharma,MCA,6,77,7.75,7.89,94,72,0,83,0,0.14
-STU0649,Aarav Gupta,B.Tech Computer Science,7,87,8.62,8.91,94,81,0,71,0,0.29
-STU0650,Pari Mehta,MCA,4,85,8.7,9.13,95,88,0,87,0,0.43
-STU0651,Vihaan Singh,B.Tech Mechanical,5,84,8.13,8.61,87,95,0,82,0,0.48
-STU0652,Rohan Malhotra,B.Tech Electronics,6,93,7.5,7.77,88,77,0,86,0,0.27
-STU0653,Sai Chopra,B.Tech Computer Science,3,92,7.78,7.63,91,85,0,88,0,-0.15
-STU0654,Meera Patel,MBA,1,91,8.17,8.69,93,83,0,73,0,0.52
-STU0655,Krishna Nair,BCA,5,85,8.03,8.37,94,78,0,86,0,0.34
-STU0656,Meera Gupta,BCA,8,90,8.96,9.29,95,86,0,87,0,0.33
-STU0657,Arjun Iyer,MCA,2,93,7.53,7.61,88,88,0,93,0,0.08
-STU0658,Shaurya Chatterjee,B.Tech Electronics,6,84,7.2,7.27,96,89,0,87,0,0.07
-STU0659,Neha Das,MCA,8,85,7.56,7.81,87,99,0,88,0,0.25
-STU0660,Diya Mehta,B.Tech Computer Science,3,84,7.89,8.02,90,92,0,86,0,0.13
-STU0661,Pari Kulkarni,B.Tech Computer Science,4,83,9.15,9.31,95,82,0,87,0,0.16
-STU0662,Fatima Singh,B.Tech Computer Science,4,88,7.26,7.81,98,83,1,77,0,0.55
-STU0663,Meera Malhotra,B.Tech Computer Science,5,88,8.24,8.46,92,89,0,95,0,0.22
-STU0664,Atharva Sharma,B.Tech Electronics,8,89,7.68,8.1,100,99,0,77,0,0.42
-STU0665,Priya Nair,B.Tech Computer Science,8,88,7.2,7.46,89,97,0,79,0,0.26
-STU0666,Krishna Mehta,B.Tech Computer Science,1,78,7.96,7.71,95,73,0,85,0,-0.25
-STU0667,Rohan Singh,MCA,7,76,8.04,8.52,93,80,0,84,0,0.48
-STU0668,Sai Chopra,MBA,5,87,8.44,8.32,94,72,0,80,0,-0.12
-STU0669,Arjun Sharma,B.Tech Computer Science,4,84,8.52,8.67,84,80,0,86,0,0.15
-STU0670,Tanvi Singh,B.Tech Computer Science,6,86,7.91,7.96,95,82,0,84,0,0.05
-STU0671,Zoya Verma,MCA,7,97,7.49,7.27,95,81,0,82,0,-0.22
-STU0672,Meera Mishra,B.Tech Computer Science,7,83,8.07,8.54,96,91,0,75,0,0.47
-STU0673,Atharva Das,MCA,3,81,7.2,7.19,96,89,0,83,0,-0.01
-STU0674,Tanvi Singh,B.Tech Computer Science,4,86,7.86,8.05,95,76,0,87,0,0.19
-STU0675,Kavya Bose,MBA,8,91,7.99,8.28,100,85,0,87,0,0.29
-STU0676,Saanvi Joshi,MCA,7,83,8.29,8.53,92,79,0,86,0,0.24
-STU0677,Vikram Nair,B.Tech Mechanical,1,94,8.42,8.76,90,90,1,86,0,0.34
-STU0678,Navya Mishra,MBA,8,82,8.36,8.31,88,87,0,87,0,-0.05
-STU0679,Amit Malhotra,BCA,7,81,8.73,8.99,88,76,0,83,0,0.26
-STU0680,Vivaan Gupta,MBA,4,84,8.26,8.34,81,83,0,82,0,0.08
-STU0681,Saanvi Verma,B.Tech Electronics,6,90,7.85,8.34,82,93,0,83,0,0.49
-STU0682,Rohan Kumar,B.Tech Computer Science,4,91,8.24,8.62,90,79,0,94,0,0.38
-STU0683,Saanvi Kapoor,B.Tech Mechanical,1,86,8.31,8.71,86,89,0,80,0,0.4
-STU0684,Rohan Chopra,B.Tech Electronics,6,86,8.24,8.09,88,94,0,91,0,-0.15
-STU0685,Atharva Kumar,MCA,6,86,8.32,8.41,98,84,0,86,0,0.09
-STU0686,Navya Chopra,B.Tech Computer Science,6,92,7.81,8.27,84,95,1,82,0,0.46
-STU0687,Amit Singh,MBA,4,85,7.25,7.31,86,82,0,84,0,0.06
-STU0688,Kavya Kapoor,BCA,3,91,8.3,8.51,86,80,0,97,0,0.21
-STU0689,Sai Verma,MCA,4,83,9.03,9.13,92,92,0,93,0,0.1
-STU0690,Rahul Sharma,BCA,4,86,8.01,8.15,93,91,0,85,0,0.14
-STU0691,Isha Kumar,BCA,1,90,9.02,9.25,93,76,0,70,0,0.23
-STU0692,Manish Singh,B.Tech Computer Science,6,88,8.15,8.2,93,85,1,92,0,0.05
-STU0693,Riya Joshi,MBA,2,87,7.83,8.18,90,89,0,81,0,0.35
-STU0694,Fatima Singh,MCA,7,83,8.24,8.39,94,84,0,72,0,0.15
-STU0695,Kavya Gupta,MCA,6,84,8.6,8.69,90,91,0,80,0,0.09
-STU0696,Manish Kumar,B.Tech Electronics,5,79,8.12,8.17,87,84,0,88,0,0.05
-STU0697,Aadhya Singh,MCA,1,86,8.35,8.86,90,87,1,81,0,0.51
-STU0698,Amit Joshi,MBA,1,82,7.91,7.96,93,99,0,79,0,0.05
-STU0699,Fatima Kulkarni,MCA,2,84,8.17,8.4,93,93,0,70,0,0.23
-STU0700,Ishaan Gupta,B.Tech Mechanical,2,76,7.95,8.32,84,72,0,88,0,0.37
-STU0701,Fatima Kumar,B.Tech Mechanical,2,88,7.65,7.6,87,86,0,80,0,-0.05
-STU0702,Isha Chatterjee,B.Tech Computer Science,5,89,7.2,7.18,86,84,0,81,0,-0.02
-STU0703,Arjun Das,BCA,2,90,7.27,7.43,94,97,0,81,0,0.16
-STU0704,Vihaan Joshi,B.Tech Electronics,7,88,7.3,7.0,96,85,1,93,0,-0.3
-STU0705,Pooja Mishra,B.Tech Electronics,6,80,8.46,8.98,94,87,0,85,0,0.52
-STU0706,Reyansh Mishra,MBA,4,79,8.88,8.91,94,76,0,76,0,0.03
-STU0707,Arjun Verma,BCA,1,94,8.03,8.47,91,74,0,91,0,0.44
-STU0708,Reyansh Patel,BCA,3,84,8.55,8.71,84,86,0,98,0,0.16
-STU0709,Shaurya Patel,MBA,2,89,8.17,8.54,93,87,0,77,0,0.37
-STU0710,Simran Mishra,B.Tech Mechanical,1,88,8.72,8.7,99,85,0,78,0,-0.02
-STU0711,Shaurya Kulkarni,B.Tech Electronics,3,91,8.06,8.36,90,85,0,88,0,0.3
-STU0712,Isha Iyer,MCA,7,88,7.2,7.13,96,85,0,81,0,-0.07
-STU0713,Neha Reddy,B.Tech Mechanical,5,80,7.66,7.41,91,82,0,78,0,-0.25
-STU0714,Reyansh Verma,B.Tech Electronics,8,86,8.38,8.95,84,92,0,91,0,0.57
-STU0715,Riya Sharma,B.Tech Electronics,2,83,8.3,8.36,92,95,0,89,0,0.06
-STU0716,Shreya Mishra,MCA,2,89,7.98,7.83,90,93,0,74,0,-0.15
-STU0717,Shaurya Rao,B.Tech Computer Science,8,81,8.26,8.21,88,83,0,75,0,-0.05
-STU0718,Pari Joshi,B.Tech Electronics,8,82,8.55,8.44,84,82,0,90,0,-0.11
-STU0719,Diya Patel,B.Tech Mechanical,7,86,7.97,8.13,83,88,0,87,0,0.16
-STU0720,Myra Das,MCA,8,84,8.7,8.62,97,86,0,82,0,-0.08
-STU0721,Tanvi Chatterjee,BCA,4,86,8.15,8.54,86,81,0,92,0,0.39
-STU0722,Amit Verma,MCA,2,84,8.65,9.14,89,90,0,76,0,0.49
-STU0723,Navya Kapoor,B.Tech Electronics,4,90,8.3,8.54,88,76,0,88,0,0.24
-STU0724,Myra Malhotra,B.Tech Electronics,8,76,8.04,8.38,92,97,0,92,0,0.34
-STU0725,Ananya Mishra,BCA,2,83,8.21,8.35,84,80,0,81,0,0.14
-STU0726,Aditya Malhotra,MBA,3,76,8.22,8.32,83,88,0,90,0,0.1
-STU0727,Tanvi Kumar,MCA,4,88,8.04,8.31,95,87,0,79,0,0.27
-STU0728,Krishna Verma,B.Tech Electronics,2,88,8.8,8.83,100,82,1,85,0,0.03
-STU0729,Sneha Iyer,B.Tech Mechanical,3,83,8.31,8.11,89,79,0,85,0,-0.2
-STU0730,Diya Gupta,B.Tech Mechanical,2,91,8.52,8.22,100,87,0,79,0,-0.3
-STU0731,Priya Joshi,MBA,6,87,8.29,8.31,92,82,0,82,0,0.02
-STU0732,Vikram Chatterjee,B.Tech Computer Science,7,83,7.48,7.66,94,89,0,90,0,0.18
-STU0733,Ishaan Singh,MBA,2,88,7.93,8.25,85,80,0,78,0,0.32
-STU0734,Amit Mehta,BCA,6,92,8.67,8.92,97,80,0,87,0,0.25
-STU0735,Diya Joshi,B.Tech Mechanical,8,86,8.62,8.75,90,89,0,91,0,0.13
-STU0736,Rahul Verma,MCA,5,83,8.17,8.11,80,87,0,89,0,-0.06
-STU0737,Simran Kulkarni,B.Tech Mechanical,7,88,7.23,7.31,80,94,0,77,0,0.08
-STU0738,Isha Nair,B.Tech Computer Science,8,93,8.67,8.64,86,88,0,79,0,-0.03
-STU0739,Riya Sharma,BCA,5,87,7.96,7.75,80,87,0,81,0,-0.21
-STU0740,Kavya Mehta,MCA,3,84,8.55,8.93,90,83,0,88,0,0.38
-STU0741,Tanvi Gupta,BCA,7,80,8.31,8.57,95,74,0,79,0,0.26
-STU0742,Sai Iyer,B.Tech Electronics,4,82,8.25,8.5,99,83,0,81,0,0.25
-STU0743,Pooja Mishra,MBA,6,92,8.35,8.75,93,79,0,75,0,0.4
-STU0744,Deepak Kumar,B.Tech Computer Science,5,79,8.53,8.92,100,91,0,93,0,0.39
-STU0745,Meera Singh,MBA,1,84,7.62,7.94,94,86,0,87,0,0.32
-STU0746,Dhruv Verma,MCA,1,88,8.84,9.25,94,91,0,88,0,0.41
-STU0747,Riya Iyer,BCA,6,84,8.58,8.45,97,78,0,87,0,-0.13
-STU0748,Deepak Joshi,B.Tech Mechanical,2,82,8.48,8.62,84,88,0,80,0,0.14
-STU0749,Ananya Das,B.Tech Electronics,8,91,8.2,8.43,87,82,0,81,0,0.23
-STU0750,Rahul Chopra,MBA,6,91,9.04,9.03,97,72,0,76,0,-0.01
-STU0751,Diya Patel,BCA,1,82,7.52,7.35,94,84,0,87,0,-0.17
-STU0752,Shaurya Chopra,MCA,4,90,8.33,8.61,91,78,0,92,0,0.28
-STU0753,Kabir Reddy,B.Tech Mechanical,7,84,7.73,7.84,87,83,0,87,0,0.11
-STU0754,Aarav Mishra,MCA,3,88,7.75,7.8,97,88,0,98,0,0.05
-STU0755,Aarav Nair,BCA,5,92,8.77,8.64,95,85,0,81,0,-0.13
-STU0756,Saanvi Bose,B.Tech Electronics,6,87,8.67,8.92,87,90,0,80,0,0.25
-STU0757,Kabir Chatterjee,BCA,7,88,8.05,8.16,95,79,0,98,0,0.11
-STU0758,Aarav Malhotra,B.Tech Mechanical,6,77,7.9,8.12,94,85,0,84,0,0.22
-STU0759,Shreya Kulkarni,BCA,5,89,8.08,8.51,96,91,0,78,0,0.43
-STU0760,Rahul Patel,BCA,5,86,8.05,8.0,93,82,0,89,0,-0.05
-STU0761,Saanvi Reddy,B.Tech Mechanical,5,81,9.06,9.03,93,90,0,81,0,-0.03
-STU0762,Vikram Nair,B.Tech Computer Science,7,91,7.59,8.03,92,82,0,82,0,0.44
-STU0763,Krishna Sharma,B.Tech Mechanical,8,91,7.91,7.91,90,78,1,97,0,0.0
-STU0764,Diya Bose,B.Tech Electronics,7,84,8.62,8.81,87,85,0,90,0,0.19
-STU0765,Manish Chopra,MCA,6,86,8.8,9.15,96,83,0,77,0,0.35
-STU0766,Rohan Kapoor,B.Tech Mechanical,8,83,8.3,8.56,81,85,0,86,0,0.26
-STU0767,Navya Malhotra,BCA,3,85,8.85,9.08,98,84,0,91,0,0.23
-STU0768,Priya Kumar,BCA,2,95,8.86,8.79,90,83,0,88,0,-0.07
-STU0769,Diya Kapoor,MCA,6,90,7.78,7.94,81,94,0,81,0,0.16
-STU0770,Rohan Das,MCA,5,87,8.05,8.43,80,85,0,84,0,0.38
-STU0771,Isha Das,BCA,5,84,9.06,9.03,95,88,0,93,0,-0.03
-STU0772,Ayaan Mishra,B.Tech Computer Science,2,83,7.83,8.2,94,76,0,81,0,0.37
-STU0773,Dhruv Malhotra,B.Tech Computer Science,7,88,8.62,8.63,80,89,0,76,0,0.01
-STU0774,Pooja Verma,MCA,3,76,7.2,7.51,92,84,1,94,0,0.31
-STU0775,Isha Bose,MBA,8,90,9.01,8.88,91,76,0,83,0,-0.13
-STU0776,Atharva Patel,B.Tech Electronics,6,85,8.51,8.67,95,90,0,98,0,0.16
-STU0777,Atharva Gupta,B.Tech Mechanical,1,85,7.73,7.93,87,94,0,83,0,0.2
-STU0778,Saanvi Iyer,MCA,3,84,7.96,8.25,91,82,0,96,0,0.29
-STU0779,Sai Singh,MBA,7,82,8.22,8.5,83,88,0,77,0,0.28
-STU0780,Meera Bose,B.Tech Electronics,7,91,7.72,8.01,97,91,0,86,0,0.29
-STU0781,Neha Iyer,B.Tech Mechanical,6,85,7.91,8.35,88,79,1,89,0,0.44
-STU0782,Fatima Malhotra,MCA,1,83,7.72,7.58,89,85,0,86,0,-0.14
-STU0783,Ananya Nair,B.Tech Mechanical,6,91,8.46,8.57,91,89,0,93,0,0.11
-STU0784,Reyansh Joshi,MBA,5,87,7.97,7.92,84,89,0,89,0,-0.05
-STU0785,Aditya Rao,BCA,8,89,8.14,8.57,89,91,0,84,0,0.43
-STU0786,Shreya Malhotra,BCA,7,83,8.5,8.73,93,86,0,84,0,0.23
-STU0787,Krishna Gupta,B.Tech Electronics,6,98,8.79,9.08,92,92,0,88,0,0.29
-STU0788,Shaurya Joshi,B.Tech Computer Science,4,87,8.05,8.18,80,87,0,81,0,0.13
-STU0789,Krishna Iyer,B.Tech Mechanical,1,94,8.21,8.12,91,79,0,88,0,-0.09
-STU0790,Shaurya Mehta,BCA,1,88,8.68,8.67,92,77,0,89,0,-0.01
-STU0791,Diya Kapoor,MBA,1,89,8.45,8.6,94,95,0,83,0,0.15
-STU0792,Vihaan Mehta,B.Tech Mechanical,1,87,7.66,7.64,92,92,0,83,0,-0.02
-STU0793,Ayaan Bose,B.Tech Electronics,7,85,8.0,8.04,93,77,0,93,0,0.04
-STU0794,Diya Mishra,B.Tech Mechanical,3,83,8.56,8.46,95,90,0,87,0,-0.1
-STU0795,Aarav Rao,B.Tech Electronics,2,82,8.32,8.23,90,92,0,90,0,-0.09
-STU0796,Saanvi Kulkarni,MBA,3,87,7.71,7.99,92,72,0,90,0,0.28
-STU0797,Reyansh Malhotra,B.Tech Mechanical,2,86,8.8,8.73,80,87,0,87,0,-0.07
-STU0798,Reyansh Mishra,MCA,4,78,7.71,8.41,90,90,0,80,0,0.7
-STU0799,Vikram Iyer,BCA,7,76,8.11,8.21,90,85,0,86,0,0.1
-STU0800,Aditya Kapoor,B.Tech Electronics,4,86,7.57,7.82,82,73,0,90,0,0.25
-STU0801,Rahul Gupta,MCA,1,89,8.17,8.04,88,84,0,73,0,-0.13
-STU0802,Sai Mehta,MBA,8,83,8.53,8.97,89,90,0,71,0,0.44
-STU0803,Sai Malhotra,B.Tech Computer Science,2,90,7.8,8.01,90,93,0,78,0,0.21
-STU0804,Rohan Chatterjee,BCA,5,90,8.06,8.18,91,80,0,84,0,0.12
-STU0805,Reyansh Kumar,B.Tech Computer Science,5,86,8.32,8.49,95,91,0,77,0,0.17
-STU0806,Fatima Bose,B.Tech Mechanical,2,91,7.61,7.88,95,74,0,85,0,0.27
-STU0807,Aditya Sharma,MCA,3,84,7.82,8.24,88,81,0,85,0,0.42
-STU0808,Tanvi Kulkarni,BCA,2,90,8.13,8.51,94,72,0,81,0,0.38
-STU0809,Isha Kumar,B.Tech Computer Science,7,84,8.44,8.14,100,89,0,86,0,-0.3
-STU0810,Zoya Reddy,B.Tech Electronics,8,92,9.37,9.69,96,86,0,84,0,0.32
-STU0811,Shaurya Mehta,MCA,1,84,7.79,7.8,85,85,1,73,0,0.01
-STU0812,Shaurya Mehta,B.Tech Electronics,8,87,8.18,8.36,89,99,0,94,0,0.18
-STU0813,Tanvi Kumar,MBA,7,80,8.32,8.35,86,77,0,88,0,0.03
-STU0814,Simran Sharma,B.Tech Mechanical,3,83,8.68,9.03,98,80,0,88,0,0.35
-STU0815,Kavya Mehta,B.Tech Electronics,8,90,7.96,7.96,100,87,0,89,0,0.0
-STU0816,Diya Gupta,B.Tech Computer Science,4,82,7.59,7.63,91,79,1,84,0,0.04
-STU0817,Isha Malhotra,MBA,2,78,7.64,7.92,95,83,0,77,0,0.28
-STU0818,Ananya Mishra,BCA,7,81,8.01,8.29,96,83,0,76,0,0.28
-STU0819,Priya Kulkarni,B.Tech Computer Science,1,88,7.79,7.84,98,90,0,86,0,0.05
-STU0820,Shaurya Malhotra,B.Tech Electronics,8,80,8.31,8.67,90,94,0,94,0,0.36
-STU0821,Arjun Mishra,BCA,4,95,8.35,8.62,99,88,0,81,0,0.27
-STU0822,Saanvi Verma,MBA,4,84,8.32,8.21,91,92,0,70,0,-0.11
-STU0823,Myra Joshi,MCA,2,94,8.76,8.82,94,86,0,93,0,0.06
-STU0824,Amit Chatterjee,B.Tech Computer Science,8,91,7.5,7.77,90,86,0,79,0,0.27
-STU0825,Ayaan Mishra,B.Tech Mechanical,1,95,8.72,8.72,85,83,0,88,0,0.0
-STU0826,Pooja Verma,MBA,1,88,8.83,9.14,96,87,0,75,0,0.31
-STU0827,Shreya Kulkarni,B.Tech Mechanical,5,86,8.73,8.87,94,84,0,77,0,0.14
-STU0828,Priya Iyer,B.Tech Mechanical,8,86,8.35,8.37,90,80,1,92,0,0.02
-STU0829,Riya Verma,MCA,8,85,8.93,9.39,91,79,0,70,0,0.46
-STU0830,Simran Kulkarni,B.Tech Electronics,6,79,7.51,7.94,92,88,0,70,0,0.43
-STU0831,Ayaan Mehta,B.Tech Mechanical,4,81,8.64,8.85,91,89,0,96,0,0.21
-STU0832,Navya Rao,MBA,6,85,8.23,8.42,100,73,0,89,0,0.19
-STU0833,Aditya Kumar,B.Tech Electronics,3,86,8.48,8.5,91,90,0,98,0,0.02
-STU0834,Pooja Mehta,BCA,4,91,7.78,7.85,89,75,0,82,0,0.07
-STU0835,Meera Iyer,B.Tech Electronics,4,90,7.56,7.92,94,81,0,84,0,0.36
-STU0836,Reyansh Bose,B.Tech Computer Science,2,94,8.57,8.72,90,86,0,81,0,0.15
-STU0837,Tanvi Chatterjee,B.Tech Mechanical,3,76,9.22,9.4,93,85,1,79,0,0.18
-STU0838,Aarav Malhotra,B.Tech Mechanical,1,86,7.4,8.01,85,79,0,81,0,0.61
-STU0839,Sneha Chopra,B.Tech Electronics,3,93,8.21,8.11,98,90,0,88,0,-0.1
-STU0840,Atharva Singh,B.Tech Computer Science,7,90,9.4,9.99,88,95,0,87,0,0.59
-STU0841,Shreya Gupta,MBA,7,89,7.35,7.47,87,90,0,92,0,0.12
-STU0842,Shreya Nair,BCA,7,76,8.19,8.56,91,90,1,87,0,0.37
-STU0843,Aadhya Chatterjee,MCA,3,88,8.06,7.97,86,90,0,85,0,-0.09
-STU0844,Deepak Rao,B.Tech Mechanical,6,86,7.99,8.08,97,83,0,75,0,0.09
-STU0845,Priya Iyer,MCA,4,90,8.1,8.26,100,85,0,87,0,0.16
-STU0846,Aadhya Das,B.Tech Mechanical,3,81,8.09,8.36,84,87,1,85,0,0.27
-STU0847,Atharva Malhotra,MBA,6,87,8.72,8.94,99,80,0,85,0,0.22
-STU0848,Navya Kapoor,B.Tech Electronics,7,87,7.67,8.01,100,85,0,88,0,0.34
-STU0849,Neha Rao,B.Tech Electronics,1,87,7.84,7.63,88,77,0,96,0,-0.21
-STU0850,Vivaan Joshi,MCA,1,86,8.03,8.36,86,81,0,85,0,0.33
-STU0851,Dhruv Reddy,MCA,5,92,8.45,8.65,92,88,0,86,0,0.2
-STU0852,Ishaan Verma,B.Tech Mechanical,5,81,8.22,8.16,92,83,0,98,0,-0.06
-STU0853,Neha Verma,BCA,8,86,7.5,7.62,94,96,0,80,0,0.12
-STU0854,Priya Nair,B.Tech Mechanical,7,79,8.61,8.48,89,84,0,84,0,-0.13
-STU0855,Aadhya Verma,B.Tech Electronics,7,90,7.86,7.96,91,86,0,85,0,0.1
-STU0856,Fatima Kapoor,B.Tech Computer Science,1,89,8.62,8.85,94,76,0,85,0,0.23
-STU0857,Dhruv Kulkarni,B.Tech Electronics,4,89,8.56,8.57,88,82,0,88,0,0.01
-STU0858,Riya Chopra,MBA,4,92,8.0,8.33,92,85,0,83,0,0.33
-STU0859,Dhruv Rao,B.Tech Electronics,3,90,8.36,8.97,87,89,1,81,0,0.61
-STU0860,Arjun Kumar,MCA,2,82,8.19,8.37,100,84,0,77,0,0.18
-STU0861,Sneha Reddy,MBA,5,88,7.2,7.33,92,90,0,91,0,0.13
-STU0862,Manish Reddy,B.Tech Computer Science,6,84,8.12,8.12,86,87,0,76,0,0.0
-STU0863,Ishaan Verma,MCA,6,84,7.7,7.96,100,78,0,72,0,0.26
-STU0864,Simran Rao,B.Tech Electronics,6,86,8.21,8.4,89,84,0,87,0,0.19
-STU0865,Fatima Malhotra,MCA,3,92,7.22,7.3,93,80,0,97,0,0.08
-STU0866,Deepak Kumar,B.Tech Electronics,7,83,8.18,8.44,89,74,0,81,0,0.26
-STU0867,Rohan Iyer,B.Tech Mechanical,6,92,8.03,8.01,96,84,0,81,0,-0.02
-STU0868,Aadhya Iyer,MBA,8,87,8.59,9.22,96,92,1,81,0,0.63
-STU0869,Aarav Mehta,B.Tech Mechanical,6,81,8.23,8.4,86,84,0,87,0,0.17
-STU0870,Simran Kulkarni,MCA,1,88,8.45,8.66,89,82,0,76,0,0.21
-STU0871,Fatima Joshi,B.Tech Computer Science,7,95,8.21,8.32,87,99,0,77,0,0.11
-STU0872,Aadhya Sharma,MBA,6,84,8.41,8.68,96,96,0,88,0,0.27
-STU0873,Deepak Chatterjee,B.Tech Electronics,1,81,8.07,8.28,100,77,0,93,0,0.21
-STU0874,Dhruv Gupta,MBA,2,87,8.62,8.75,87,90,1,89,0,0.13
-STU0875,Shaurya Kapoor,MBA,1,91,8.19,8.22,84,90,0,87,0,0.03
-STU0876,Kabir Iyer,B.Tech Mechanical,7,82,7.93,7.99,84,81,0,77,0,0.06
-STU0877,Kabir Kapoor,B.Tech Mechanical,7,84,7.83,7.65,100,93,0,79,0,-0.18
-STU0878,Arjun Singh,B.Tech Computer Science,8,88,8.41,8.8,87,92,0,81,0,0.39
-STU0879,Aditya Patel,B.Tech Computer Science,1,80,8.56,8.97,100,78,0,89,0,0.41
-STU0880,Diya Kapoor,B.Tech Computer Science,4,84,8.59,8.45,85,81,0,85,0,-0.14
-STU0881,Pooja Joshi,B.Tech Electronics,7,83,8.53,8.89,94,95,0,87,0,0.36
-STU0882,Vivaan Joshi,B.Tech Mechanical,2,80,8.88,8.91,96,95,0,88,0,0.03
-STU0883,Simran Patel,B.Tech Mechanical,1,79,7.74,8.15,91,86,0,90,0,0.41
-STU0884,Arjun Das,MBA,2,90,8.34,8.45,90,91,0,88,0,0.11
-STU0885,Pari Kulkarni,B.Tech Computer Science,5,85,8.74,8.86,87,81,0,78,0,0.12
-STU0886,Tanvi Joshi,B.Tech Electronics,1,85,8.82,8.81,92,82,0,83,0,-0.01
-STU0887,Neha Nair,MCA,7,79,8.09,8.2,94,87,0,76,0,0.11
-STU0888,Neha Rao,B.Tech Mechanical,3,92,8.31,8.5,91,82,0,86,0,0.19
-STU0889,Riya Sharma,MBA,3,89,7.33,7.37,90,87,0,93,0,0.04
-STU0890,Aarav Chopra,MBA,7,83,7.95,8.0,87,83,0,90,0,0.05
-STU0891,Sai Rao,MCA,6,81,8.41,8.22,89,84,0,96,0,-0.19
-STU0892,Deepak Singh,MCA,3,85,7.2,7.0,92,89,0,87,0,-0.2
-STU0893,Diya Iyer,B.Tech Computer Science,3,87,8.78,8.82,96,76,0,78,0,0.04
-STU0894,Amit Verma,MBA,8,77,8.06,8.2,92,86,0,78,0,0.14
-STU0895,Arjun Rao,B.Tech Mechanical,2,86,7.45,7.87,90,83,0,96,0,0.42
-STU0896,Dhruv Chopra,B.Tech Electronics,6,80,7.64,7.57,91,88,0,90,0,-0.07
-STU0897,Ananya Mehta,BCA,2,99,7.2,7.47,89,82,0,80,0,0.27
-STU0898,Fatima Mishra,B.Tech Electronics,6,82,9.04,9.36,92,94,0,74,0,0.32
-STU0899,Pari Chopra,MCA,6,80,7.2,7.21,92,86,0,86,0,0.01
-STU0900,Sneha Kumar,B.Tech Computer Science,6,79,8.6,8.8,95,74,0,87,0,0.2
-STU0901,Rohan Bose,BCA,6,81,8.0,8.26,92,80,0,85,0,0.26
-STU0902,Isha Mishra,B.Tech Electronics,8,79,8.78,8.89,97,82,0,81,0,0.11
-STU0903,Pari Mishra,MBA,2,83,8.64,8.65,95,83,0,71,0,0.01
-STU0904,Shreya Patel,BCA,3,84,7.61,7.77,86,91,0,84,0,0.16
-STU0905,Dhruv Reddy,B.Tech Mechanical,2,86,8.53,8.87,91,81,0,72,0,0.34
-STU0906,Vivaan Malhotra,B.Tech Mechanical,1,83,7.89,8.06,90,90,0,80,0,0.17
-STU0907,Manish Joshi,MBA,4,86,8.79,9.01,91,82,0,80,0,0.22
-STU0908,Priya Reddy,MBA,8,82,7.93,8.23,90,77,0,97,0,0.3
-STU0909,Ishaan Das,B.Tech Electronics,4,88,7.5,7.56,92,96,0,77,0,0.06
-STU0910,Manish Rao,MCA,8,91,8.9,8.92,90,79,0,83,0,0.02
-STU0911,Sai Joshi,BCA,1,86,8.53,8.9,88,74,0,84,0,0.37
-STU0912,Simran Kumar,MBA,3,88,8.32,8.4,92,95,0,87,0,0.08
-STU0913,Atharva Chopra,MBA,3,85,7.95,8.07,100,84,0,84,0,0.12
-STU0914,Rahul Das,B.Tech Computer Science,4,84,8.75,9.29,94,86,0,85,0,0.54
-STU0915,Rohan Patel,BCA,6,76,8.57,8.75,94,81,0,82,0,0.18
-STU0916,Kabir Malhotra,BCA,7,84,8.71,8.78,100,88,0,76,0,0.07
-STU0917,Zoya Verma,B.Tech Computer Science,6,86,7.87,7.58,99,90,0,88,0,-0.29
-STU0918,Vikram Reddy,B.Tech Mechanical,5,87,7.51,7.56,96,79,0,70,0,0.05
-STU0919,Amit Kumar,B.Tech Electronics,7,85,8.13,8.31,95,89,0,86,0,0.18
-STU0920,Arjun Malhotra,BCA,7,92,7.44,7.69,95,78,1,74,0,0.25
-STU0921,Rohan Malhotra,B.Tech Electronics,6,83,7.87,8.17,88,80,0,80,0,0.3
-STU0922,Navya Mishra,B.Tech Electronics,1,92,8.21,8.32,91,93,0,79,0,0.11
-STU0923,Krishna Chatterjee,MCA,4,93,8.31,8.43,100,79,0,82,0,0.12
-STU0924,Saanvi Iyer,MCA,3,80,8.68,9.17,100,93,0,83,0,0.49
-STU0925,Shreya Mehta,B.Tech Mechanical,4,85,7.36,7.92,94,83,0,94,0,0.56
-STU0926,Isha Mehta,B.Tech Electronics,8,82,8.4,8.52,95,85,0,74,0,0.12
-STU0927,Manish Kumar,B.Tech Mechanical,7,87,8.72,8.86,95,79,0,84,0,0.14
-STU0928,Aditya Singh,MBA,3,83,8.57,8.73,95,92,0,89,0,0.16
-STU0929,Deepak Verma,MBA,3,88,7.7,7.85,89,83,0,82,0,0.15
-STU0930,Diya Kumar,MBA,7,82,7.22,7.24,92,77,0,85,0,0.02
-STU0931,Amit Sharma,B.Tech Mechanical,5,96,8.71,9.19,93,93,1,79,0,0.48
-STU0932,Kabir Chatterjee,MBA,8,83,7.2,7.59,99,82,0,83,0,0.39
-STU0933,Shaurya Nair,B.Tech Electronics,3,83,8.39,8.76,83,88,0,83,0,0.37
-STU0934,Atharva Kulkarni,B.Tech Mechanical,5,87,8.43,8.54,91,84,0,91,0,0.11
-STU0935,Isha Chatterjee,MBA,2,89,8.31,8.21,90,91,0,85,0,-0.1
-STU0936,Myra Singh,B.Tech Computer Science,1,90,9.08,9.44,92,82,0,70,0,0.36
-STU0937,Deepak Bose,MCA,2,86,8.04,8.27,91,84,0,72,0,0.23
-STU0938,Simran Kulkarni,B.Tech Computer Science,2,82,8.44,8.93,91,87,0,91,0,0.49
-STU0939,Krishna Kulkarni,MBA,1,82,8.38,8.38,96,86,0,87,0,0.0
-STU0940,Sneha Malhotra,B.Tech Electronics,6,83,8.55,9.12,86,83,0,86,0,0.57
-STU0941,Vikram Bose,MCA,8,90,7.92,7.62,98,90,0,72,0,-0.3
-STU0942,Myra Das,MBA,2,83,8.98,9.42,96,84,0,85,0,0.44
-STU0943,Diya Mishra,MCA,2,86,8.76,8.73,87,92,0,84,0,-0.03
-STU0944,Neha Bose,BCA,4,93,7.86,8.0,87,86,0,74,0,0.14
-STU0945,Aarav Chopra,MBA,2,84,7.48,7.77,95,75,0,94,0,0.29
-STU0946,Myra Iyer,B.Tech Mechanical,6,99,8.22,8.24,100,78,0,85,0,0.02
-STU0947,Reyansh Singh,B.Tech Electronics,5,87,8.87,9.09,89,80,0,82,0,0.22
-STU0948,Neha Bose,MBA,6,81,8.22,8.26,84,93,0,81,0,0.04
-STU0949,Meera Iyer,B.Tech Electronics,8,80,8.12,8.28,83,87,0,77,0,0.16
-STU0950,Priya Kapoor,B.Tech Electronics,5,95,8.46,8.53,88,85,1,89,0,0.07
-STU0951,Amit Das,B.Tech Mechanical,7,86,8.09,8.25,88,83,0,70,0,0.16
-STU0952,Ayaan Nair,B.Tech Electronics,3,91,8.35,8.35,100,86,0,77,0,0.0
-STU0953,Deepak Joshi,BCA,1,91,8.4,8.63,89,88,0,83,0,0.23
-STU0954,Aarav Patel,MCA,8,72,6.54,6.03,78,63,2,60,1,-0.51
-STU0955,Diya Nair,BCA,2,68,6.81,5.91,66,68,0,64,0,-0.9
-STU0956,Meera Kulkarni,B.Tech Mechanical,5,69,7.32,7.18,66,64,0,63,0,-0.14
-STU0957,Atharva Mishra,B.Tech Electronics,1,72,7.86,7.3,68,70,1,58,0,-0.56
-STU0958,Vikram Rao,MCA,1,70,6.71,5.87,70,65,1,66,0,-0.84
-STU0959,Aditya Das,MCA,1,69,6.91,6.5,60,76,1,55,1,-0.41
-STU0960,Saanvi Joshi,BCA,7,69,6.88,6.62,66,64,2,70,0,-0.26
-STU0961,Vikram Sharma,B.Tech Mechanical,2,70,7.51,6.86,59,68,0,62,0,-0.65
-STU0962,Priya Chopra,BCA,6,72,7.27,6.92,58,78,1,63,1,-0.35
-STU0963,Dhruv Chatterjee,B.Tech Electronics,1,72,6.97,6.65,60,70,1,62,1,-0.32
-STU0964,Deepak Mehta,MBA,2,70,7.58,6.87,63,70,1,75,0,-0.71
-STU0965,Ayaan Malhotra,BCA,5,69,7.54,7.11,78,57,2,65,0,-0.43
-STU0966,Amit Mishra,MCA,6,63,6.4,6.07,68,66,2,64,0,-0.33
-STU0967,Manish Sharma,B.Tech Electronics,2,77,7.2,6.93,64,69,1,63,1,-0.27
-STU0968,Rohan Nair,BCA,7,68,8.03,7.8,68,54,1,62,0,-0.23
-STU0969,Aarav Reddy,MCA,5,77,7.21,7.09,76,69,0,59,0,-0.12
-STU0970,Isha Patel,MBA,3,62,7.57,6.97,69,60,2,63,0,-0.6
-STU0971,Kabir Chopra,BCA,3,70,7.41,6.73,75,64,1,53,0,-0.68
-STU0972,Dhruv Nair,B.Tech Mechanical,4,69,7.31,6.95,76,66,1,64,1,-0.36
-STU0973,Dhruv Nair,MBA,6,65,7.63,7.28,65,56,1,75,0,-0.35
-STU0974,Ayaan Patel,B.Tech Mechanical,8,65,7.06,6.75,60,59,0,52,0,-0.31
-STU0975,Neha Verma,B.Tech Electronics,6,72,7.08,7.18,62,62,1,61,0,0.1
-STU0976,Amit Reddy,B.Tech Electronics,3,70,7.11,6.86,62,59,1,52,0,-0.25
-STU0977,Amit Singh,B.Tech Computer Science,7,62,7.09,6.61,64,75,2,73,0,-0.48
-STU0978,Aditya Malhotra,BCA,7,68,6.58,6.04,64,64,1,60,0,-0.54
-STU0979,Ayaan Malhotra,B.Tech Electronics,6,67,7.15,6.59,69,70,0,58,1,-0.56
-STU0980,Kabir Joshi,MBA,2,75,6.91,6.11,70,63,1,67,0,-0.8
-STU0981,Diya Kumar,MBA,5,62,7.86,7.63,58,59,1,75,0,-0.23
-STU0982,Simran Gupta,BCA,3,67,6.97,6.07,65,66,2,70,0,-0.9
-STU0983,Pooja Das,BCA,7,64,6.69,6.4,74,58,1,72,0,-0.29
-STU0984,Amit Singh,MBA,4,70,7.74,7.32,55,67,0,72,0,-0.42
-STU0985,Ananya Kapoor,B.Tech Electronics,7,66,7.14,6.7,55,78,1,58,1,-0.44
-STU0986,Ishaan Mishra,B.Tech Computer Science,3,72,7.27,7.18,70,66,2,58,0,-0.09
-STU0987,Vikram Kapoor,B.Tech Mechanical,6,73,6.55,6.31,61,75,2,66,0,-0.24
-STU0988,Priya Chopra,B.Tech Computer Science,7,72,7.33,6.49,62,72,0,66,0,-0.84
-STU0989,Vihaan Iyer,BCA,8,74,7.46,6.82,63,68,0,52,0,-0.64
-STU0990,Isha Reddy,BCA,6,76,7.48,7.39,58,75,1,75,0,-0.09
-STU0991,Pooja Mehta,BCA,4,64,7.61,7.21,58,70,1,70,0,-0.4
-STU0992,Aadhya Das,BCA,8,67,7.77,6.95,59,68,2,65,0,-0.82
-STU0993,Myra Kulkarni,BCA,8,67,7.62,7.35,73,67,1,69,0,-0.27
-STU0994,Isha Bose,B.Tech Mechanical,7,68,8.12,7.52,78,68,0,55,1,-0.6
-STU0995,Isha Nair,BCA,6,75,7.35,7.16,75,70,1,60,0,-0.19
-STU0996,Shreya Joshi,BCA,8,73,7.3,7.07,55,70,1,60,0,-0.23
-STU0997,Vikram Chatterjee,B.Tech Electronics,3,76,7.55,7.21,70,62,1,75,0,-0.34
-STU0998,Krishna Nair,B.Tech Mechanical,5,77,7.46,7.46,64,63,0,65,1,0.0
-STU0999,Meera Mehta,B.Tech Computer Science,2,71,7.14,6.87,69,62,2,68,0,-0.27
-STU1000,Vivaan Joshi,MBA,2,73,7.37,7.26,60,70,0,56,0,-0.11
-STU1001,Ishaan Patel,B.Tech Mechanical,7,65,7.05,6.41,64,66,1,70,1,-0.64
-STU1002,Aadhya Chatterjee,B.Tech Mechanical,3,68,6.67,6.56,62,67,1,68,0,-0.11
-STU1003,Shaurya Sharma,B.Tech Computer Science,6,70,7.74,7.46,62,78,1,66,0,-0.28
-STU1004,Zoya Kapoor,BCA,8,69,7.69,7.35,70,78,1,63,0,-0.34
-STU1005,Neha Kumar,MBA,8,68,7.35,7.22,58,56,2,60,0,-0.13
-STU1006,Neha Rao,BCA,8,63,7.13,6.86,62,59,1,65,0,-0.27
-STU1007,Tanvi Rao,BCA,7,73,6.62,6.43,72,73,1,73,1,-0.19
-STU1008,Aarav Sharma,MBA,3,77,7.16,6.79,65,68,1,75,0,-0.37
-STU1009,Neha Sharma,B.Tech Mechanical,8,64,6.96,6.9,74,65,2,70,0,-0.06
-STU1010,Sneha Rao,MBA,4,71,7.9,7.52,74,78,0,69,0,-0.38
-STU1011,Dhruv Bose,MBA,7,70,7.59,7.1,78,69,2,63,1,-0.49
-STU1012,Myra Joshi,MCA,5,66,7.74,7.56,65,71,0,54,0,-0.18
-STU1013,Ananya Malhotra,MBA,5,70,7.48,7.51,63,60,1,58,0,0.03
-STU1014,Neha Reddy,B.Tech Electronics,4,64,7.83,7.8,69,75,0,65,1,-0.03
-STU1015,Aadhya Mehta,B.Tech Mechanical,8,69,7.17,6.69,58,69,2,64,0,-0.48
-STU1016,Simran Mishra,MCA,6,72,7.34,6.9,62,68,0,70,1,-0.44
-STU1017,Neha Sharma,MCA,2,65,7.33,6.99,63,64,1,66,0,-0.34
-STU1018,Tanvi Sharma,MCA,2,65,7.44,6.82,74,78,1,58,1,-0.62
-STU1019,Kabir Gupta,B.Tech Electronics,5,72,7.01,6.87,60,70,2,58,0,-0.14
-STU1020,Zoya Verma,BCA,2,69,6.89,6.7,62,71,1,62,1,-0.19
-STU1021,Meera Patel,MBA,8,69,7.36,6.77,69,77,1,59,1,-0.59
-STU1022,Diya Joshi,B.Tech Computer Science,2,74,7.9,7.3,59,69,1,61,0,-0.6
-STU1023,Tanvi Nair,B.Tech Mechanical,1,77,7.31,6.71,61,74,1,61,0,-0.6
-STU1024,Kavya Sharma,MCA,3,58,7.1,6.2,50,61,2,55,1,-0.9
-STU1025,Pari Gupta,MCA,1,72,7.21,6.83,65,59,0,66,0,-0.38
-STU1026,Pari Iyer,BCA,1,77,6.95,6.36,62,72,1,68,0,-0.59
-STU1027,Ananya Bose,BCA,1,69,6.93,6.55,58,68,1,71,0,-0.38
-STU1028,Manish Mehta,B.Tech Electronics,4,64,6.69,6.68,64,74,0,63,0,-0.01
-STU1029,Manish Mishra,B.Tech Mechanical,3,69,7.48,6.86,68,65,1,55,0,-0.62
-STU1030,Ananya Kumar,B.Tech Electronics,2,71,7.19,6.75,60,77,1,71,0,-0.44
-STU1031,Vihaan Verma,BCA,3,73,7.18,6.35,78,67,0,59,1,-0.83
-STU1032,Rohan Gupta,MBA,6,71,7.77,7.36,75,74,2,57,0,-0.41
-STU1033,Vivaan Joshi,BCA,3,67,7.68,6.78,67,59,1,61,0,-0.9
-STU1034,Kavya Chatterjee,MBA,5,68,7.16,6.62,61,78,2,75,1,-0.54
-STU1035,Atharva Kapoor,BCA,6,65,7.93,7.43,68,67,2,60,0,-0.5
-STU1036,Shreya Kapoor,MCA,2,73,7.35,6.83,60,62,1,53,0,-0.52
-STU1037,Diya Kapoor,BCA,8,70,6.82,6.35,76,75,0,64,0,-0.47
-STU1038,Deepak Joshi,B.Tech Mechanical,3,69,8.05,7.78,66,59,0,67,0,-0.27
-STU1039,Riya Kulkarni,MCA,6,73,7.05,6.72,65,66,0,52,0,-0.33
-STU1040,Neha Joshi,MCA,8,69,7.69,7.13,68,63,1,67,0,-0.56
-STU1041,Fatima Bose,B.Tech Mechanical,6,69,6.92,6.85,73,64,0,68,1,-0.07
-STU1042,Arjun Verma,MCA,3,72,7.56,6.74,74,64,0,62,1,-0.82
-STU1043,Kavya Iyer,B.Tech Computer Science,1,77,7.42,6.92,55,76,2,55,0,-0.5
-STU1044,Vikram Kulkarni,B.Tech Mechanical,5,65,7.17,7.12,72,67,0,67,0,-0.05
-STU1045,Shreya Patel,B.Tech Computer Science,4,67,7.36,6.98,73,73,2,68,0,-0.38
-STU1046,Sai Chatterjee,B.Tech Mechanical,1,68,7.6,7.18,61,65,1,65,0,-0.42
-STU1047,Pooja Das,B.Tech Mechanical,1,73,7.23,6.53,68,68,1,66,0,-0.7
-STU1048,Arjun Rao,B.Tech Computer Science,4,73,7.71,7.16,64,61,0,69,1,-0.55
-STU1049,Rohan Kapoor,B.Tech Electronics,4,75,7.17,6.71,76,71,1,68,0,-0.46
-STU1050,Ananya Chopra,B.Tech Mechanical,3,65,7.57,6.94,61,65,2,60,0,-0.63
-STU1051,Amit Das,B.Tech Mechanical,8,69,6.72,6.56,74,56,2,71,0,-0.16
-STU1052,Shaurya Kumar,MBA,7,66,7.64,7.22,68,66,1,73,0,-0.42
-STU1053,Neha Kulkarni,B.Tech Electronics,6,65,7.54,7.42,72,78,1,61,0,-0.12
-STU1054,Fatima Das,B.Tech Electronics,7,73,7.26,7.17,67,65,1,74,0,-0.09
-STU1055,Amit Kapoor,MCA,7,68,6.73,6.2,71,76,1,65,0,-0.53
-STU1056,Tanvi Chatterjee,B.Tech Electronics,1,75,6.76,6.25,66,67,0,65,0,-0.51
-STU1057,Shreya Sharma,MBA,3,72,7.12,6.75,67,62,1,64,1,-0.37
-STU1058,Rohan Iyer,BCA,1,69,7.23,6.84,68,65,1,73,0,-0.39
-STU1059,Deepak Kapoor,MBA,3,65,7.01,7.11,61,59,0,70,1,0.1
-STU1060,Navya Singh,MCA,5,62,7.21,7.31,58,56,1,54,0,0.1
-STU1061,Ananya Nair,BCA,5,73,7.75,7.22,72,76,0,75,0,-0.53
-STU1062,Amit Iyer,B.Tech Mechanical,2,69,6.4,5.8,65,66,1,63,0,-0.6
-STU1063,Atharva Mishra,B.Tech Mechanical,2,74,7.81,7.37,74,70,1,65,1,-0.44
-STU1064,Amit Joshi,B.Tech Computer Science,1,73,7.33,7.43,59,64,1,64,0,0.1
-STU1065,Sneha Bose,B.Tech Computer Science,4,71,7.81,7.4,59,73,0,70,0,-0.41
-STU1066,Myra Verma,BCA,1,62,7.3,6.5,64,62,1,70,0,-0.8
-STU1067,Ishaan Gupta,MBA,4,70,6.79,6.61,59,69,1,59,1,-0.18
-STU1068,Meera Chatterjee,MBA,2,68,7.5,7.23,76,67,1,67,0,-0.27
-STU1069,Meera Singh,MCA,6,68,7.37,7.08,67,57,0,67,0,-0.29
-STU1070,Vihaan Kapoor,B.Tech Electronics,5,71,7.03,6.31,76,70,0,63,0,-0.72
-STU1071,Sneha Singh,MCA,8,65,6.97,6.9,68,64,1,68,0,-0.07
-STU1072,Amit Iyer,MBA,4,66,7.9,7.8,65,64,1,52,1,-0.1
-STU1073,Sneha Gupta,B.Tech Mechanical,2,64,6.76,6.39,66,59,0,63,0,-0.37
-STU1074,Sneha Das,BCA,4,72,7.51,6.64,67,59,1,71,0,-0.87
-STU1075,Vivaan Rao,MCA,6,73,6.94,6.35,65,54,2,67,0,-0.59
-STU1076,Tanvi Verma,MCA,4,68,7.69,7.02,64,58,1,57,1,-0.67
-STU1077,Sai Mehta,B.Tech Mechanical,1,65,7.7,7.13,68,65,1,56,0,-0.57
-STU1078,Ishaan Rao,B.Tech Computer Science,6,69,7.54,6.84,72,62,0,61,0,-0.7
-STU1079,Rahul Sharma,BCA,4,72,7.03,6.64,66,68,1,52,1,-0.39
-STU1080,Vikram Reddy,MBA,8,62,7.55,7.41,62,66,1,67,0,-0.14
-STU1081,Vivaan Joshi,MBA,1,72,6.49,5.87,66,72,1,75,1,-0.62
-STU1082,Aadhya Iyer,B.Tech Mechanical,5,69,6.74,6.44,75,68,0,58,0,-0.3
-STU1083,Aarav Patel,B.Tech Electronics,5,73,7.57,6.91,70,73,1,73,0,-0.66
-STU1084,Vivaan Rao,B.Tech Mechanical,7,69,7.16,7.07,60,70,1,55,0,-0.09
-STU1085,Deepak Mehta,BCA,8,74,7.2,7.12,70,60,0,74,1,-0.08
-STU1086,Deepak Chatterjee,MBA,1,76,7.65,7.06,66,68,0,60,1,-0.59
-STU1087,Vikram Rao,BCA,8,76,7.36,6.46,70,65,2,64,0,-0.9
-STU1088,Vivaan Das,B.Tech Mechanical,6,68,7.62,7.5,69,65,1,64,0,-0.12
-STU1089,Ananya Malhotra,BCA,1,70,6.98,6.72,70,77,1,73,0,-0.26
-STU1090,Vivaan Kapoor,BCA,4,67,7.63,6.99,72,64,1,57,0,-0.64
-STU1091,Meera Singh,B.Tech Computer Science,7,71,6.4,5.8,66,68,1,62,0,-0.6
-STU1092,Amit Singh,B.Tech Electronics,5,63,6.97,6.67,71,67,1,73,0,-0.3
-STU1093,Krishna Iyer,B.Tech Mechanical,3,71,7.0,6.53,59,67,1,72,0,-0.47
-STU1094,Pari Malhotra,MCA,7,72,7.86,7.38,76,66,1,75,0,-0.48
-STU1095,Amit Kumar,BCA,2,69,7.58,7.55,66,69,0,74,1,-0.03
-STU1096,Ishaan Sharma,BCA,7,69,6.77,6.87,65,68,2,73,0,0.1
-STU1097,Saanvi Singh,MCA,2,67,6.9,6.56,57,66,1,66,1,-0.34
-STU1098,Simran Kulkarni,BCA,4,68,6.68,6.68,68,76,1,63,1,0.0
-STU1099,Vivaan Das,B.Tech Computer Science,8,66,7.41,6.96,60,76,1,60,0,-0.45
-STU1100,Shreya Mishra,B.Tech Mechanical,6,62,7.83,7.3,64,57,1,75,0,-0.53
-STU1101,Kavya Mishra,MCA,3,64,7.32,7.15,70,67,1,53,1,-0.17
-STU1102,Pooja Sharma,BCA,7,66,7.38,6.78,69,72,1,71,0,-0.6
-STU1103,Dhruv Iyer,B.Tech Computer Science,3,65,8.18,7.8,67,74,2,75,0,-0.38
-STU1104,Kavya Gupta,B.Tech Electronics,4,64,7.21,6.31,69,70,2,64,0,-0.9
-STU1105,Aditya Kulkarni,B.Tech Mechanical,7,67,6.48,6.17,76,64,1,68,0,-0.31
-STU1106,Amit Kulkarni,MBA,1,63,7.48,6.98,63,63,0,62,0,-0.5
-STU1107,Aditya Nair,MBA,7,71,6.78,6.28,67,61,0,75,0,-0.5
-STU1108,Vikram Verma,MCA,5,66,7.03,6.39,78,71,2,58,0,-0.64
-STU1109,Pari Rao,B.Tech Electronics,3,74,7.38,7.04,65,63,2,67,0,-0.34
-STU1110,Vihaan Malhotra,MCA,8,67,8.03,7.31,77,67,2,67,1,-0.72
-STU1111,Deepak Mehta,MCA,3,73,7.05,6.87,55,63,2,58,0,-0.18
-STU1112,Tanvi Sharma,MCA,8,64,7.21,6.91,72,69,1,60,0,-0.3
-STU1113,Sai Reddy,BCA,3,71,7.35,7.18,72,68,0,58,1,-0.17
-STU1114,Tanvi Das,B.Tech Computer Science,7,67,7.08,6.6,69,72,1,64,0,-0.48
-STU1115,Myra Verma,MCA,6,70,7.36,6.83,62,57,1,60,1,-0.53
-STU1116,Ishaan Kumar,B.Tech Mechanical,1,71,7.02,6.56,70,71,2,57,0,-0.46
-STU1117,Tanvi Rao,B.Tech Mechanical,3,73,7.75,7.07,63,75,0,63,0,-0.68
-STU1118,Dhruv Sharma,MBA,5,62,6.74,6.28,61,65,0,65,0,-0.46
-STU1119,Kavya Kapoor,B.Tech Computer Science,8,75,7.18,7.05,76,76,1,66,1,-0.13
-STU1120,Rahul Chatterjee,B.Tech Electronics,8,62,7.48,7.34,67,78,0,71,0,-0.14
-STU1121,Aarav Nair,MBA,5,72,7.73,7.41,55,65,1,73,1,-0.32
-STU1122,Ishaan Verma,B.Tech Mechanical,6,66,7.21,6.55,78,78,0,58,1,-0.66
-STU1123,Aditya Chopra,MBA,5,70,7.03,6.78,71,72,1,67,0,-0.25
-STU1124,Vihaan Mehta,B.Tech Electronics,3,77,6.89,6.06,65,58,1,54,0,-0.83
-STU1125,Simran Kulkarni,MBA,3,65,6.93,6.29,71,64,2,63,0,-0.64
-STU1126,Riya Verma,B.Tech Computer Science,5,73,6.99,6.52,70,56,1,52,0,-0.47
-STU1127,Myra Patel,B.Tech Electronics,2,71,7.5,7.6,68,72,1,63,0,0.1
-STU1128,Ayaan Reddy,BCA,7,71,7.97,7.07,70,78,1,66,0,-0.9
-STU1129,Simran Verma,B.Tech Computer Science,2,76,7.05,6.64,68,54,2,56,0,-0.41
-STU1130,Shreya Rao,B.Tech Electronics,6,65,7.63,7.45,69,72,1,63,0,-0.18
-STU1131,Simran Das,MCA,8,74,7.3,6.91,66,72,2,62,0,-0.39
-STU1132,Atharva Kulkarni,MCA,5,73,6.85,6.18,72,67,1,61,1,-0.67
-STU1133,Vivaan Chatterjee,B.Tech Mechanical,2,73,7.06,6.61,76,77,1,75,0,-0.45
-STU1134,Pooja Bose,B.Tech Computer Science,6,68,7.79,7.15,62,54,1,75,0,-0.64
-STU1135,Kabir Sharma,B.Tech Mechanical,4,66,7.25,6.62,72,65,1,55,0,-0.63
-STU1136,Arjun Rao,BCA,6,71,6.73,6.12,55,59,0,66,1,-0.61
-STU1137,Isha Gupta,B.Tech Electronics,1,62,6.71,6.31,64,78,1,75,1,-0.4
-STU1138,Isha Mishra,B.Tech Electronics,1,66,7.52,7.31,64,59,1,64,0,-0.21
-STU1139,Zoya Kapoor,BCA,8,69,7.13,6.84,63,61,2,65,0,-0.29
-STU1140,Vihaan Malhotra,BCA,6,71,6.83,6.66,57,64,0,63,1,-0.17
-STU1141,Isha Das,B.Tech Computer Science,3,67,7.07,7.14,62,78,1,68,0,0.07
-STU1142,Isha Joshi,B.Tech Mechanical,3,70,7.49,7.59,62,61,2,59,1,0.1
-STU1143,Ayaan Rao,B.Tech Mechanical,6,70,6.61,6.22,78,68,0,62,0,-0.39
-STU1144,Sai Mishra,MCA,6,67,7.66,7.05,78,78,2,66,0,-0.61
-STU1145,Pari Iyer,MBA,5,69,7.71,7.58,63,64,1,55,1,-0.13
-STU1146,Aditya Iyer,B.Tech Computer Science,8,71,7.57,6.83,65,59,0,58,0,-0.74
-STU1147,Deepak Singh,MCA,6,72,7.01,6.53,58,69,2,64,0,-0.48
-STU1148,Vikram Rao,BCA,3,67,7.22,6.87,63,59,0,75,0,-0.35
-STU1149,Vikram Singh,MCA,1,67,7.26,7.11,78,60,2,68,0,-0.15
-STU1150,Vikram Mehta,B.Tech Computer Science,5,67,7.08,6.5,61,67,0,54,0,-0.58
-STU1151,Shreya Patel,BCA,8,73,7.32,7.03,65,65,0,67,1,-0.29
-STU1152,Pari Sharma,MBA,5,65,7.16,6.55,62,55,1,74,0,-0.61
-STU1153,Dhruv Rao,BCA,6,67,7.77,7.64,60,61,2,75,0,-0.13
-STU1154,Saanvi Singh,MCA,5,77,7.29,6.95,64,70,0,59,1,-0.34
-STU1155,Simran Kapoor,MBA,2,62,6.77,6.38,61,67,1,57,0,-0.39
-STU1156,Priya Gupta,BCA,3,66,7.64,7.3,67,73,1,68,0,-0.34
-STU1157,Shaurya Patel,BCA,6,75,7.12,6.61,60,65,2,71,1,-0.51
-STU1158,Vivaan Mishra,B.Tech Mechanical,1,75,7.68,6.83,74,56,0,71,0,-0.85
-STU1159,Sai Bose,B.Tech Electronics,3,68,7.58,6.85,75,59,2,60,0,-0.73
-STU1160,Pari Gupta,MCA,2,66,6.6,6.22,78,78,2,65,0,-0.38
-STU1161,Sai Chatterjee,B.Tech Computer Science,8,74,7.39,7.11,65,69,1,68,0,-0.28
-STU1162,Zoya Mishra,MCA,4,67,7.27,6.86,72,61,1,64,0,-0.41
-STU1163,Simran Reddy,BCA,7,77,7.77,7.71,68,69,1,72,0,-0.06
-STU1164,Isha Gupta,B.Tech Electronics,8,76,6.52,5.8,75,66,0,60,1,-0.72
-STU1165,Ayaan Das,B.Tech Electronics,8,64,7.08,6.33,78,67,1,64,0,-0.75
-STU1166,Navya Kulkarni,MBA,3,72,7.68,7.52,74,64,0,62,0,-0.16
-STU1167,Reyansh Gupta,MBA,7,59,6.74,5.84,52,62,1,39,1,-0.9
-STU1168,Arjun Rao,MBA,5,54,7.26,6.37,50,61,2,60,1,-0.89
-STU1169,Meera Chopra,B.Tech Electronics,3,63,7.72,6.4,50,63,2,57,1,-1.32
-STU1170,Simran Nair,MBA,3,64,6.0,5.05,58,63,1,60,1,-0.95
-STU1171,Rahul Joshi,B.Tech Computer Science,4,61,7.2,6.38,42,51,1,54,1,-0.82
-STU1172,Kabir Chopra,B.Tech Electronics,8,54,7.13,6.08,46,64,2,60,1,-1.05
-STU1173,Sneha Chopra,BCA,6,45,6.53,5.06,44,62,2,49,1,-1.47
-STU1174,Ananya Kumar,B.Tech Mechanical,7,45,7.28,5.9,55,64,2,42,1,-1.38
-STU1175,Arjun Chopra,B.Tech Electronics,2,61,7.16,6.3,37,56,2,51,1,-0.86
-STU1176,Manish Kulkarni,B.Tech Electronics,4,60,7.8,6.4,61,48,1,56,1,-1.4
-STU1177,Priya Mehta,B.Tech Electronics,3,64,6.0,5.4,43,49,2,60,1,-0.6
-STU1178,Pari Joshi,B.Tech Computer Science,6,62,7.7,6.4,50,52,3,60,1,-1.3
-STU1179,Reyansh Kulkarni,B.Tech Electronics,4,57,7.62,6.4,45,56,2,37,1,-1.22
-STU1180,Kavya Verma,B.Tech Computer Science,3,47,7.03,6.4,51,68,2,45,1,-0.63
-STU1181,Krishna Chopra,B.Tech Mechanical,8,59,6.14,5.74,49,52,1,42,1,-0.4
-STU1182,Aarav Singh,B.Tech Mechanical,3,47,7.44,6.4,57,59,2,38,1,-1.04
-STU1183,Tanvi Kapoor,BCA,5,49,7.08,6.4,43,64,2,48,1,-0.68
-STU1184,Simran Chopra,B.Tech Electronics,3,51,7.16,6.38,54,55,2,49,1,-0.78
-STU1185,Kabir Gupta,BCA,6,52,6.98,6.4,36,58,2,56,1,-0.58
-STU1186,Pari Bose,B.Tech Mechanical,4,51,7.03,6.31,37,53,2,47,1,-0.72
-STU1187,Sai Chopra,B.Tech Computer Science,6,51,7.68,6.18,52,58,1,40,1,-1.5
-STU1188,Deepak Joshi,MCA,8,52,7.77,6.3,52,62,2,56,1,-1.47
-STU1189,Aadhya Verma,BCA,6,49,7.33,6.33,35,65,2,46,1,-1.0
-STU1190,Vihaan Sharma,B.Tech Mechanical,6,53,6.48,5.28,62,57,2,46,1,-1.2
-STU1191,Navya Mehta,BCA,8,61,7.02,6.0,48,56,2,56,1,-1.02
-STU1192,Vivaan Nair,B.Tech Electronics,7,51,7.53,6.4,52,53,2,48,1,-1.13
-STU1193,Manish Joshi,B.Tech Mechanical,4,59,6.53,5.64,54,45,2,60,1,-0.89
-STU1194,Myra Joshi,B.Tech Electronics,5,64,6.71,6.31,47,56,3,58,1,-0.4
-STU1195,Neha Iyer,B.Tech Mechanical,3,64,6.26,5.39,50,62,2,46,1,-0.87
-STU1196,Rahul Singh,MCA,6,60,6.63,6.23,54,56,2,37,1,-0.4
-STU1197,Myra Das,B.Tech Electronics,3,47,6.8,5.9,53,54,2,60,1,-0.9
-STU1198,Aadhya Singh,MCA,2,45,6.17,5.77,62,51,2,51,1,-0.4
-STU1199,Arjun Sharma,MCA,7,54,6.97,6.11,54,51,3,60,1,-0.86
-STU1200,Kavya Bose,MCA,2,62,7.32,6.4,49,59,1,54,1,-0.92
-STU1201,Krishna Bose,B.Tech Electronics,8,49,6.5,5.77,46,52,2,47,1,-0.73
-STU1202,Shreya Bose,MBA,3,56,7.69,6.4,49,52,2,50,1,-1.29
-STU1203,Zoya Malhotra,B.Tech Electronics,6,61,7.48,6.4,62,57,2,56,1,-1.08
-STU1204,Tanvi Joshi,BCA,3,59,6.98,6.08,44,64,2,56,1,-0.9
-STU1205,Atharva Bose,MBA,2,54,6.67,5.99,50,59,2,46,1,-0.68
-STU1206,Amit Mishra,B.Tech Mechanical,3,57,6.86,5.92,54,56,2,58,1,-0.94
-STU1207,Deepak Reddy,B.Tech Electronics,6,48,6.97,6.05,55,53,1,60,1,-0.92
-STU1208,Amit Das,B.Tech Computer Science,2,54,6.53,5.36,58,64,2,59,1,-1.17
-STU1209,Amit Mishra,B.Tech Mechanical,4,60,6.99,5.49,45,54,1,45,1,-1.5
-STU1210,Ayaan Chopra,B.Tech Electronics,7,47,7.35,6.4,44,51,1,46,1,-0.95
-STU1211,Sai Singh,B.Tech Mechanical,7,52,7.17,6.38,30,64,2,60,1,-0.79
-STU1212,Vikram Reddy,B.Tech Electronics,6,54,6.95,5.87,46,51,2,44,1,-1.08
-STU1213,Sai Malhotra,MBA,2,48,7.77,6.4,58,60,1,39,1,-1.37
-STU1214,Ananya Mishra,B.Tech Mechanical,7,54,6.61,5.73,51,62,2,60,1,-0.88
-STU1215,Arjun Kapoor,MBA,4,46,6.76,6.36,55,68,3,60,1,-0.4
-STU1216,Simran Verma,BCA,6,53,6.77,6.17,49,68,1,52,1,-0.6
-STU1217,Aarav Mishra,B.Tech Electronics,6,60,6.55,5.54,42,53,2,42,1,-1.01
-STU1218,Rahul Chopra,B.Tech Mechanical,4,60,6.0,5.46,41,52,2,56,1,-0.54
-STU1219,Pooja Das,BCA,4,47,7.8,6.4,54,64,2,48,1,-1.4
-STU1220,Shaurya Verma,B.Tech Mechanical,6,52,7.76,6.4,60,61,3,43,1,-1.36
-STU1221,Pari Chopra,BCA,2,52,6.05,5.27,62,60,1,56,1,-0.78
-STU1222,Rahul Chopra,MCA,6,57,7.45,6.4,47,61,1,55,1,-1.05
-STU1223,Vihaan Rao,B.Tech Mechanical,6,57,7.42,6.4,50,50,2,49,1,-1.02
-STU1224,Vivaan Rao,B.Tech Electronics,2,64,7.27,6.4,54,66,1,54,1,-0.87
-STU1225,Krishna Malhotra,B.Tech Computer Science,8,54,6.91,5.82,61,55,1,56,1,-1.09
-STU1226,Saanvi Reddy,MCA,6,59,6.14,5.4,34,56,2,40,1,-0.74
-STU1227,Saanvi Reddy,BCA,2,59,6.54,5.64,48,55,2,51,1,-0.9
-STU1228,Ayaan Kulkarni,MCA,6,58,6.12,5.0,46,49,2,48,1,-1.12
-STU1229,Ishaan Chatterjee,BCA,8,55,6.29,5.51,43,55,2,54,1,-0.78
-STU1230,Atharva Reddy,B.Tech Mechanical,3,55,6.65,5.8,37,62,2,52,1,-0.85
-STU1231,Kavya Kumar,MBA,8,44,7.75,6.4,46,65,2,50,1,-1.35
-STU1232,Aditya Gupta,B.Tech Computer Science,3,58,6.54,5.38,42,64,2,45,1,-1.16
-STU1233,Shreya Singh,B.Tech Electronics,8,51,6.33,5.28,49,50,2,43,1,-1.05
-STU1234,Pooja Joshi,MCA,7,48,7.18,6.37,47,53,2,42,1,-0.81
-STU1235,Tanvi Kumar,MCA,6,47,7.64,6.4,62,44,2,53,1,-1.24
-STU1236,Navya Verma,B.Tech Mechanical,4,59,7.17,6.18,54,62,2,41,1,-0.99
-STU1237,Ayaan Verma,MCA,5,56,7.4,6.4,44,54,2,52,1,-1.0
-STU1238,Meera Mishra,BCA,5,57,6.46,5.45,30,61,2,51,1,-1.01
-STU1239,Neha Nair,B.Tech Electronics,7,64,7.06,6.35,50,53,1,36,1,-0.71
-STU1240,Myra Mishra,BCA,3,45,7.39,6.4,41,53,2,52,1,-0.99
-STU1241,Vikram Bose,B.Tech Computer Science,4,47,7.23,6.4,48,43,2,56,1,-0.83
-STU1242,Tanvi Joshi,B.Tech Mechanical,4,58,7.08,6.04,51,63,1,51,1,-1.04
-STU1243,Vikram Verma,B.Tech Computer Science,6,61,6.8,5.53,35,65,1,56,1,-1.27
-STU1244,Navya Bose,MBA,7,47,7.19,5.97,40,45,1,49,1,-1.22
-STU1245,Saanvi Gupta,BCA,4,58,6.98,6.28,59,64,1,55,1,-0.7
-STU1246,Reyansh Reddy,B.Tech Mechanical,6,64,7.02,6.4,52,59,2,48,1,-0.62
-STU1247,Meera Chatterjee,B.Tech Mechanical,7,45,6.42,5.73,51,65,2,51,1,-0.69
-STU1248,Ananya Chopra,MCA,6,54,6.74,6.15,43,53,2,45,1,-0.59
-STU1249,Isha Kumar,BCA,6,52,6.39,5.78,45,51,2,52,1,-0.61
-STU1250,Aarav Sharma,B.Tech Computer Science,2,46,6.68,5.77,33,50,2,46,1,-0.91
+student_id,name,course,semester,attendance,previous_gpa,current_gpa,assignment_rate,internal_marks,backlogs,engagement,gpa_trend
+STU0001,Vikram Bose,B.Tech Mechanical,3,86,7.71,7.58,87,79,0,76,-0.13
+STU0002,Simran Bose,MBA,5,62,6.92,5.68,61,68,2,50,-1.24
+STU0003,Diya Das,B.Tech Mechanical,6,66,7.55,6.95,61,57,0,57,-0.6
+STU0004,Myra Kapoor,B.Tech Computer Science,3,92,8.73,8.86,87,71,1,70,0.13
+STU0005,Shaurya Singh,B.Tech Mechanical,4,72,7.47,6.83,66,72,1,63,-0.64
+STU0006,Krishna Verma,B.Tech Mechanical,2,90,8.18,7.96,81,80,0,86,-0.22
+STU0007,Sneha Kulkarni,MCA,6,78,7.53,7.83,83,82,0,72,0.3
+STU0008,Myra Verma,B.Tech Electronics,2,73,8.94,9.05,76,80,3,76,0.11
+STU0009,Rohan Chopra,B.Tech Electronics,7,93,8.94,8.76,93,81,0,84,-0.18
+STU0010,Aditya Joshi,B.Tech Computer Science,2,88,8.07,8.12,85,83,0,85,0.05
+STU0011,Saanvi Chopra,B.Tech Electronics,6,66,7.12,6.51,61,72,2,63,-0.61
+STU0012,Fatima Das,B.Tech Electronics,3,78,8.11,7.89,79,81,0,91,-0.22
+STU0013,Tanvi Malhotra,MCA,8,75,7.22,7.21,71,73,0,75,-0.01
+STU0014,Fatima Chatterjee,BCA,3,81,8.3,8.72,94,85,1,91,0.42
+STU0015,Deepak Gupta,B.Tech Electronics,8,68,7.84,7.18,68,71,0,60,-0.66
+STU0016,Tanvi Nair,B.Tech Mechanical,7,85,7.12,7.35,77,73,0,73,0.23
+STU0017,Rohan Sharma,B.Tech Computer Science,4,85,8.18,8.05,88,80,0,88,-0.13
+STU0018,Pooja Kumar,B.Tech Mechanical,4,81,8.04,8.0,88,86,1,72,-0.04
+STU0019,Deepak Kulkarni,MBA,3,86,8.17,8.15,88,79,0,84,-0.02
+STU0020,Priya Kumar,B.Tech Mechanical,4,71,8.34,7.84,73,72,3,74,-0.5
+STU0021,Pooja Mishra,B.Tech Computer Science,4,88,7.81,7.09,86,87,0,79,-0.72
+STU0022,Fatima Gupta,B.Tech Electronics,2,81,7.71,7.87,88,80,1,77,0.16
+STU0023,Saanvi Iyer,BCA,3,69,7.02,6.42,54,65,2,63,-0.6
+STU0024,Navya Kulkarni,B.Tech Mechanical,8,81,7.55,7.08,76,77,1,68,-0.47
+STU0025,Krishna Sharma,MBA,8,77,7.27,7.51,63,74,1,72,0.24
+STU0026,Aditya Das,B.Tech Electronics,1,79,7.75,7.4,91,82,0,69,-0.35
+STU0027,Shaurya Rao,B.Tech Computer Science,6,88,7.7,8.04,93,85,0,87,0.34
+STU0028,Shreya Verma,B.Tech Mechanical,2,86,6.79,6.86,80,72,3,72,0.07
+STU0029,Reyansh Singh,BCA,6,54,6.68,5.58,55,56,4,58,-1.1
+STU0030,Aadhya Bose,B.Tech Computer Science,5,80,7.42,7.26,95,73,0,91,-0.16
+STU0031,Ayaan Patel,B.Tech Mechanical,8,72,7.5,7.07,78,64,4,71,-0.43
+STU0032,Vihaan Malhotra,B.Tech Mechanical,6,85,7.48,7.3,79,84,1,60,-0.18
+STU0033,Vivaan Joshi,BCA,7,97,8.09,8.46,99,79,0,79,0.37
+STU0034,Riya Patel,B.Tech Electronics,7,80,7.6,7.38,67,70,0,71,-0.22
+STU0035,Navya Kumar,B.Tech Electronics,6,91,8.75,9.11,92,82,2,72,0.36
+STU0036,Fatima Patel,MCA,4,67,6.88,6.22,58,69,6,68,-0.66
+STU0037,Pooja Mishra,MBA,3,71,7.51,6.93,71,61,2,84,-0.58
+STU0038,Aarav Gupta,B.Tech Mechanical,3,70,7.3,7.25,71,76,1,77,-0.05
+STU0039,Meera Sharma,B.Tech Mechanical,3,81,9.19,8.87,75,86,0,81,-0.32
+STU0040,Tanvi Gupta,MBA,3,75,8.42,8.05,63,73,2,65,-0.37
+STU0041,Dhruv Rao,BCA,3,80,8.48,8.47,87,89,0,81,-0.01
+STU0042,Sneha Joshi,B.Tech Mechanical,5,83,8.34,8.26,91,70,1,75,-0.08
+STU0043,Kavya Sharma,B.Tech Mechanical,3,76,7.92,7.37,68,67,1,55,-0.55
+STU0044,Kavya Sharma,B.Tech Computer Science,3,91,7.8,7.95,92,82,0,91,0.15
+STU0045,Pooja Iyer,BCA,6,78,7.6,7.72,82,68,1,73,0.12
+STU0046,Aditya Bose,B.Tech Electronics,3,68,8.22,8.09,73,70,3,70,-0.13
+STU0047,Navya Bose,B.Tech Electronics,1,81,7.53,7.57,75,78,1,75,0.04
+STU0048,Ananya Kumar,MBA,1,85,8.32,8.56,86,73,2,82,0.24
+STU0049,Myra Singh,B.Tech Electronics,7,54,7.55,6.69,59,56,1,66,-0.86
+STU0050,Deepak Bose,B.Tech Computer Science,8,57,7.61,7.11,80,63,2,73,-0.5
+STU0051,Simran Sharma,B.Tech Computer Science,6,91,8.03,8.22,99,77,1,98,0.19
+STU0052,Riya Das,MBA,1,84,8.31,8.68,91,89,0,73,0.37
+STU0053,Neha Reddy,MBA,5,81,7.67,6.9,76,68,3,81,-0.77
+STU0054,Manish Singh,B.Tech Electronics,3,86,7.95,8.28,83,92,0,71,0.33
+STU0055,Neha Gupta,BCA,3,78,7.46,7.19,76,67,1,74,-0.27
+STU0056,Manish Singh,MCA,8,79,6.99,6.69,70,77,0,66,-0.3
+STU0057,Shaurya Das,MCA,7,79,8.01,7.51,73,89,0,79,-0.5
+STU0058,Navya Patel,MBA,6,95,7.31,7.48,84,88,1,82,0.17
+STU0059,Pooja Reddy,B.Tech Electronics,5,90,8.8,8.68,86,82,0,88,-0.12
+STU0060,Reyansh Gupta,B.Tech Computer Science,5,74,7.62,7.07,65,72,4,58,-0.55
+STU0061,Sneha Sharma,BCA,8,50,6.86,5.9,49,57,1,57,-0.96
+STU0062,Amit Joshi,MBA,6,82,7.95,7.93,77,84,0,76,-0.02
+STU0063,Shaurya Mishra,B.Tech Electronics,5,83,8.47,8.24,90,77,1,76,-0.23
+STU0064,Vikram Kulkarni,B.Tech Mechanical,1,88,7.82,7.73,86,77,1,80,-0.09
+STU0065,Kavya Singh,B.Tech Electronics,8,62,7.41,7.0,60,67,3,82,-0.41
+STU0066,Reyansh Singh,BCA,7,54,6.68,5.47,26,53,4,50,-1.21
+STU0067,Priya Iyer,B.Tech Mechanical,3,89,7.4,7.49,90,84,0,74,0.09
+STU0068,Kabir Kapoor,B.Tech Electronics,3,74,7.63,7.59,85,85,0,83,-0.04
+STU0069,Krishna Reddy,B.Tech Computer Science,8,68,7.7,6.82,63,66,3,57,-0.88
+STU0070,Atharva Iyer,BCA,8,77,7.51,6.85,55,72,1,64,-0.66
+STU0071,Riya Chatterjee,B.Tech Electronics,4,76,8.15,7.95,81,82,0,87,-0.2
+STU0072,Shaurya Sharma,BCA,2,87,7.96,7.98,87,85,0,84,0.02
+STU0073,Meera Gupta,BCA,7,78,7.55,7.58,88,76,0,89,0.03
+STU0074,Pooja Rao,B.Tech Mechanical,6,80,7.6,7.28,79,77,1,81,-0.32
+STU0075,Kavya Joshi,BCA,8,65,7.29,7.04,62,62,2,63,-0.25
+STU0076,Rahul Chatterjee,MCA,5,63,7.9,6.97,53,65,5,51,-0.93
+STU0077,Pari Iyer,B.Tech Computer Science,5,89,7.32,7.39,84,79,0,88,0.07
+STU0078,Riya Joshi,BCA,2,80,7.91,8.21,86,88,0,93,0.3
+STU0079,Navya Gupta,MBA,5,80,7.47,7.42,88,77,0,89,-0.05
+STU0080,Kabir Patel,MCA,3,79,8.13,8.17,73,77,0,79,0.04
+STU0081,Saanvi Kapoor,BCA,2,90,8.17,8.42,92,70,0,73,0.25
+STU0082,Tanvi Mishra,B.Tech Electronics,7,66,7.45,6.48,48,59,0,56,-0.97
+STU0083,Zoya Chopra,B.Tech Mechanical,3,88,7.66,7.61,87,94,4,74,-0.05
+STU0084,Ishaan Chatterjee,MBA,2,94,8.53,8.81,91,83,0,88,0.28
+STU0085,Aditya Singh,MCA,8,60,7.62,7.29,67,66,1,57,-0.33
+STU0086,Vivaan Reddy,B.Tech Computer Science,8,53,6.72,5.83,60,69,6,59,-0.89
+STU0087,Sai Nair,MBA,4,68,7.86,7.24,71,77,0,58,-0.62
+STU0088,Sai Sharma,MCA,3,91,8.08,8.62,100,99,1,89,0.54
+STU0089,Pari Reddy,BCA,2,69,7.25,6.68,72,76,2,72,-0.57
+STU0090,Diya Iyer,B.Tech Computer Science,6,88,8.02,7.94,94,93,0,79,-0.08
+STU0091,Diya Sharma,MBA,5,87,7.98,7.92,81,83,0,78,-0.06
+STU0092,Pari Malhotra,B.Tech Computer Science,5,75,8.44,7.67,79,82,2,76,-0.77
+STU0093,Sai Patel,BCA,7,70,7.88,7.74,72,74,1,72,-0.14
+STU0094,Kavya Gupta,BCA,4,55,6.63,5.65,37,59,3,48,-0.98
+STU0095,Shaurya Mishra,B.Tech Computer Science,6,81,7.83,7.94,89,75,1,90,0.11
+STU0096,Dhruv Joshi,MBA,6,84,7.71,7.18,80,63,0,80,-0.53
+STU0097,Navya Mehta,B.Tech Electronics,7,77,8.44,8.26,66,83,0,73,-0.18
+STU0098,Rahul Joshi,B.Tech Electronics,6,53,6.93,5.57,37,66,4,44,-1.36
+STU0099,Krishna Mishra,MCA,1,83,6.98,6.58,85,75,0,92,-0.4
+STU0100,Myra Kapoor,B.Tech Computer Science,5,74,7.72,7.86,81,72,0,65,0.14
+STU0101,Deepak Iyer,B.Tech Computer Science,8,86,7.21,7.39,85,72,0,81,0.18
+STU0102,Manish Sharma,B.Tech Electronics,5,50,7.5,6.36,47,55,4,29,-1.14
+STU0103,Kabir Joshi,MBA,5,89,7.99,8.18,93,92,0,92,0.19
+STU0104,Isha Singh,MBA,5,87,8.18,8.76,94,81,2,84,0.58
+STU0105,Ayaan Mishra,MBA,5,89,8.17,8.24,74,78,2,87,0.07
+STU0106,Priya Bose,BCA,4,77,8.23,7.84,92,70,1,75,-0.39
+STU0107,Isha Mishra,B.Tech Computer Science,8,75,8.61,8.11,72,78,1,78,-0.5
+STU0108,Ishaan Kulkarni,MCA,1,60,6.77,5.84,50,55,2,48,-0.93
+STU0109,Arjun Das,MBA,7,83,8.79,8.69,72,67,0,73,-0.1
+STU0110,Kabir Chopra,MBA,2,89,7.97,7.98,88,88,1,87,0.01
+STU0111,Ishaan Joshi,B.Tech Electronics,2,70,6.92,6.49,64,73,1,65,-0.43
+STU0112,Reyansh Mehta,B.Tech Computer Science,5,90,7.83,7.91,89,94,0,75,0.08
+STU0113,Diya Mishra,MBA,6,93,8.54,8.7,100,87,0,98,0.16
+STU0114,Atharva Bose,MBA,8,86,8.61,8.71,100,79,0,91,0.1
+STU0115,Navya Kulkarni,MCA,3,73,8.56,8.47,85,86,2,78,-0.09
+STU0116,Dhruv Singh,MBA,1,60,6.54,5.91,55,67,5,51,-0.63
+STU0117,Amit Iyer,B.Tech Electronics,3,72,7.53,6.36,73,78,1,61,-1.17
+STU0118,Krishna Malhotra,B.Tech Mechanical,5,93,8.14,8.1,85,82,1,84,-0.04
+STU0119,Deepak Verma,B.Tech Electronics,3,87,8.27,8.62,88,71,1,95,0.35
+STU0120,Neha Joshi,B.Tech Computer Science,3,85,7.93,8.06,94,81,0,98,0.13
+STU0121,Atharva Gupta,B.Tech Electronics,8,95,8.44,7.91,89,84,0,95,-0.53
+STU0122,Ishaan Mehta,B.Tech Computer Science,5,88,7.5,7.21,90,94,0,78,-0.29
+STU0123,Sai Mehta,MCA,6,64,7.39,6.8,69,74,2,53,-0.59
+STU0124,Riya Malhotra,B.Tech Mechanical,6,90,8.78,8.81,85,86,1,77,0.03
+STU0125,Pari Sharma,B.Tech Mechanical,4,74,7.36,7.24,89,69,1,80,-0.12
+STU0126,Saanvi Chatterjee,BCA,6,68,7.47,7.08,71,84,1,73,-0.39
+STU0127,Vikram Chatterjee,MCA,8,64,7.05,6.26,55,64,1,51,-0.79
+STU0128,Rohan Joshi,BCA,6,63,7.07,6.61,66,60,3,67,-0.46
+STU0129,Aditya Reddy,MCA,3,73,7.92,8.02,77,70,0,74,0.1
+STU0130,Isha Sharma,B.Tech Electronics,7,66,7.35,7.08,62,68,2,52,-0.27
+STU0131,Aarav Malhotra,BCA,2,72,6.21,6.01,73,79,1,69,-0.2
+STU0132,Krishna Patel,B.Tech Computer Science,1,93,8.41,8.73,95,92,0,94,0.32
+STU0133,Riya Kumar,B.Tech Electronics,4,83,7.83,7.96,79,78,0,63,0.13
+STU0134,Simran Chopra,B.Tech Electronics,5,78,8.51,8.4,76,80,1,78,-0.11
+STU0135,Deepak Iyer,MBA,4,78,7.59,7.22,75,78,2,76,-0.37
+STU0136,Priya Kumar,B.Tech Mechanical,3,78,7.84,7.64,82,78,0,84,-0.2
+STU0137,Ishaan Kulkarni,MBA,3,82,8.03,7.64,86,86,2,79,-0.39
+STU0138,Pooja Verma,MBA,8,86,7.9,7.82,85,94,0,93,-0.08
+STU0139,Priya Mehta,MCA,3,96,8.21,7.9,95,80,1,84,-0.31
+STU0140,Sneha Reddy,BCA,7,90,7.63,8.02,86,88,0,84,0.39
+STU0141,Aarav Mishra,BCA,3,72,6.54,6.53,71,76,0,73,-0.01
+STU0142,Sneha Kapoor,B.Tech Mechanical,1,74,7.94,7.84,71,93,2,84,-0.1
+STU0143,Myra Mishra,BCA,1,74,8.01,7.93,75,81,0,71,-0.08
+STU0144,Amit Kulkarni,MBA,2,87,8.23,8.71,98,91,1,83,0.48
+STU0145,Navya Sharma,B.Tech Electronics,7,77,8.6,8.49,78,67,0,84,-0.11
+STU0146,Kabir Joshi,B.Tech Computer Science,4,83,8.31,8.11,83,92,0,94,-0.2
+STU0147,Arjun Patel,B.Tech Mechanical,6,90,7.48,7.58,82,83,0,86,0.1
+STU0148,Ananya Chopra,MBA,8,65,6.93,6.04,49,63,3,56,-0.89
+STU0149,Dhruv Chopra,MCA,1,91,8.06,8.01,94,90,1,88,-0.05
+STU0150,Deepak Iyer,B.Tech Computer Science,1,77,8.1,7.84,88,71,4,81,-0.26
+STU0151,Ishaan Malhotra,B.Tech Mechanical,8,58,7.67,6.93,51,70,1,65,-0.74
+STU0152,Rahul Joshi,MCA,5,66,7.86,7.11,66,70,2,59,-0.75
+STU0153,Simran Patel,B.Tech Computer Science,5,55,8.25,7.76,88,57,2,68,-0.49
+STU0154,Ananya Joshi,B.Tech Electronics,3,74,7.69,7.21,66,71,1,66,-0.48
+STU0155,Aditya Kulkarni,B.Tech Computer Science,7,70,7.7,6.97,61,73,3,71,-0.73
+STU0156,Navya Iyer,MCA,6,82,7.36,7.25,92,89,0,93,-0.11
+STU0157,Ishaan Sharma,B.Tech Mechanical,3,88,7.61,7.44,100,99,0,90,-0.17
+STU0158,Riya Kulkarni,B.Tech Computer Science,6,73,7.2,7.04,76,76,2,68,-0.16
+STU0159,Vivaan Reddy,MBA,1,78,8.1,8.01,78,83,0,89,-0.09
+STU0160,Pooja Reddy,B.Tech Electronics,2,79,8.18,8.37,91,80,1,76,0.19
+STU0161,Pooja Chatterjee,MCA,2,75,8.0,8.02,83,68,0,79,0.02
+STU0162,Shreya Joshi,MCA,7,81,7.65,7.16,69,72,1,67,-0.49
+STU0163,Tanvi Iyer,BCA,6,84,7.07,7.2,90,90,1,76,0.13
+STU0164,Reyansh Verma,B.Tech Electronics,1,84,7.57,7.44,81,79,0,76,-0.13
+STU0165,Arjun Malhotra,B.Tech Mechanical,8,93,8.5,8.62,95,85,0,88,0.12
+STU0166,Vivaan Rao,MCA,7,61,6.7,5.99,60,69,3,54,-0.71
+STU0167,Myra Bose,B.Tech Electronics,4,83,8.17,8.57,99,79,0,82,0.4
+STU0168,Aditya Kapoor,MBA,2,84,8.47,8.42,92,93,1,85,-0.05
+STU0169,Saanvi Sharma,B.Tech Computer Science,4,57,6.34,5.33,47,62,4,58,-1.01
+STU0170,Sai Kapoor,B.Tech Mechanical,5,88,8.16,8.06,89,74,1,80,-0.1
+STU0171,Manish Mishra,B.Tech Mechanical,6,83,7.32,7.39,85,95,0,80,0.07
+STU0172,Kabir Chopra,B.Tech Computer Science,3,90,8.31,8.43,84,93,0,81,0.12
+STU0173,Atharva Singh,MCA,1,71,7.26,6.5,56,64,0,57,-0.76
+STU0174,Rahul Iyer,MBA,5,76,7.75,7.81,84,72,0,68,0.06
+STU0175,Fatima Bose,MBA,6,84,8.85,9.14,85,80,0,88,0.29
+STU0176,Reyansh Chopra,B.Tech Computer Science,3,82,8.27,8.44,81,91,0,80,0.17
+STU0177,Reyansh Kulkarni,B.Tech Mechanical,6,83,8.62,8.75,72,72,0,70,0.13
+STU0178,Atharva Reddy,MCA,5,56,7.54,7.06,52,74,3,55,-0.48
+STU0179,Shaurya Gupta,MCA,5,67,7.55,7.57,65,71,2,64,0.02
+STU0180,Aarav Mehta,BCA,1,94,7.87,7.74,95,83,1,86,-0.13
+STU0181,Fatima Bose,MBA,3,78,8.52,8.54,79,79,1,79,0.02
+STU0182,Shreya Malhotra,MCA,3,73,8.13,8.18,76,71,1,66,0.05
+STU0183,Amit Mishra,B.Tech Electronics,7,78,8.24,8.12,83,77,0,74,-0.12
+STU0184,Kavya Iyer,B.Tech Computer Science,7,72,8.26,8.21,78,75,0,72,-0.05
+STU0185,Amit Kulkarni,B.Tech Computer Science,7,88,7.7,7.35,82,93,1,85,-0.35
+STU0186,Fatima Patel,MBA,4,90,8.85,8.48,86,81,1,86,-0.37
+STU0187,Vivaan Rao,BCA,3,82,8.62,8.54,89,81,1,87,-0.08
+STU0188,Meera Das,MBA,4,90,7.73,8.04,100,84,0,80,0.31
+STU0189,Priya Gupta,MBA,7,79,7.44,7.39,91,95,2,78,-0.05
+STU0190,Pooja Mishra,B.Tech Mechanical,5,67,8.45,8.38,82,85,2,71,-0.07
+STU0191,Priya Joshi,B.Tech Computer Science,5,92,8.35,8.58,100,81,1,77,0.23
+STU0192,Navya Verma,B.Tech Mechanical,4,79,8.3,7.77,77,85,1,72,-0.53
+STU0193,Meera Mehta,B.Tech Mechanical,6,89,8.8,8.81,100,80,1,77,0.01
+STU0194,Rohan Gupta,BCA,7,72,8.08,7.51,69,68,2,65,-0.57
+STU0195,Vihaan Bose,B.Tech Computer Science,6,75,8.19,7.99,79,68,0,82,-0.2
+STU0196,Atharva Gupta,B.Tech Computer Science,4,85,8.67,8.7,87,79,1,76,0.03
+STU0197,Rohan Nair,B.Tech Electronics,7,85,7.71,7.4,87,79,0,84,-0.31
+STU0198,Ananya Verma,B.Tech Computer Science,8,95,7.83,8.12,88,87,0,84,0.29
+STU0199,Ayaan Mishra,B.Tech Computer Science,7,86,8.81,8.44,86,83,0,90,-0.37
+STU0200,Arjun Rao,B.Tech Electronics,8,71,7.01,5.97,72,94,1,76,-1.04
+STU0201,Sai Gupta,B.Tech Electronics,3,83,7.44,6.9,78,86,2,81,-0.54
+STU0202,Meera Rao,B.Tech Mechanical,4,97,7.88,8.37,100,93,0,86,0.49
+STU0203,Rahul Kumar,B.Tech Mechanical,2,86,7.82,7.41,82,73,2,71,-0.41
+STU0204,Navya Kumar,MCA,3,86,8.94,8.82,90,82,1,85,-0.12
+STU0205,Fatima Verma,MCA,6,89,8.05,8.01,86,85,0,82,-0.04
+STU0206,Shaurya Chatterjee,MCA,6,72,8.24,7.92,63,73,3,75,-0.32
+STU0207,Kavya Kumar,MCA,1,94,8.23,8.53,84,75,0,73,0.3
+STU0208,Shaurya Kumar,BCA,7,82,8.17,8.12,81,90,0,92,-0.05
+STU0209,Atharva Kulkarni,B.Tech Mechanical,2,88,8.02,8.06,100,87,0,84,0.04
+STU0210,Pooja Nair,B.Tech Mechanical,2,57,6.9,6.05,54,49,2,48,-0.85
+STU0211,Aadhya Gupta,B.Tech Mechanical,5,68,7.78,7.52,66,63,0,67,-0.26
+STU0212,Navya Nair,BCA,2,71,7.53,7.19,86,79,1,73,-0.34
+STU0213,Shreya Kumar,B.Tech Electronics,8,91,6.65,6.52,91,77,1,78,-0.13
+STU0214,Saanvi Sharma,MBA,2,83,8.61,8.86,79,73,0,82,0.25
+STU0215,Pari Kapoor,MCA,2,73,8.17,7.64,81,76,1,79,-0.53
+STU0216,Simran Rao,BCA,7,87,8.88,9.17,91,81,0,67,0.29
+STU0217,Sai Chatterjee,B.Tech Electronics,3,84,8.83,8.73,82,68,1,89,-0.1
+STU0218,Meera Kulkarni,BCA,6,75,8.26,7.85,77,75,2,76,-0.41
+STU0219,Fatima Sharma,BCA,6,80,7.96,7.63,76,91,2,79,-0.33
+STU0220,Amit Bose,BCA,2,76,7.86,7.61,68,82,0,77,-0.25
+STU0221,Deepak Patel,B.Tech Computer Science,5,70,7.6,7.55,64,74,2,70,-0.05
+STU0222,Aadhya Rao,MBA,5,93,7.54,7.6,90,85,0,72,0.06
+STU0223,Shaurya Malhotra,B.Tech Mechanical,1,81,7.25,6.82,75,76,0,81,-0.43
+STU0224,Ayaan Verma,MBA,7,68,7.31,6.7,61,50,3,56,-0.61
+STU0225,Ishaan Kulkarni,B.Tech Mechanical,7,90,7.13,7.39,84,92,0,79,0.26
+STU0226,Arjun Das,BCA,8,83,9.33,9.42,70,81,3,72,0.09
+STU0227,Ayaan Nair,B.Tech Computer Science,1,92,8.39,8.21,93,87,1,78,-0.18
+STU0228,Navya Sharma,MCA,2,77,7.69,7.29,71,77,2,57,-0.4
+STU0229,Ishaan Das,B.Tech Mechanical,7,91,8.54,8.68,100,88,0,98,0.14
+STU0230,Aarav Rao,B.Tech Computer Science,3,70,6.97,6.3,63,62,1,54,-0.67
+STU0231,Myra Singh,B.Tech Electronics,6,86,8.16,8.38,99,85,0,89,0.22
+STU0232,Reyansh Rao,B.Tech Computer Science,3,84,9.33,9.48,80,92,2,90,0.15
+STU0233,Tanvi Sharma,MCA,2,84,7.84,8.05,94,87,1,79,0.21
+STU0234,Kabir Kulkarni,B.Tech Computer Science,5,75,8.6,8.63,65,77,2,66,0.03
+STU0235,Kabir Iyer,B.Tech Computer Science,2,73,8.35,7.85,73,77,1,81,-0.5
+STU0236,Zoya Rao,B.Tech Computer Science,2,86,7.65,7.17,74,83,0,87,-0.48
+STU0237,Ananya Mishra,B.Tech Electronics,5,60,7.39,6.17,47,64,4,45,-1.22
+STU0238,Vivaan Chatterjee,MBA,2,87,7.9,7.64,86,77,1,81,-0.26
+STU0239,Ananya Kapoor,MCA,2,65,6.68,6.46,68,63,3,64,-0.22
+STU0240,Tanvi Chopra,MBA,7,88,8.03,8.1,88,98,2,98,0.07
+STU0241,Sai Mehta,BCA,5,87,7.84,7.81,83,77,1,79,-0.03
+STU0242,Amit Nair,MBA,5,81,7.46,7.01,81,76,1,80,-0.45
+STU0243,Deepak Bose,B.Tech Electronics,2,86,8.24,8.65,79,94,1,81,0.41
+STU0244,Pari Sharma,MBA,2,82,8.86,9.03,89,79,0,88,0.17
+STU0245,Aditya Chatterjee,B.Tech Mechanical,4,83,7.94,8.12,87,76,2,74,0.18
+STU0246,Vihaan Sharma,B.Tech Mechanical,4,69,8.38,8.24,75,72,2,70,-0.14
+STU0247,Krishna Chopra,B.Tech Electronics,4,74,7.43,7.05,72,75,2,79,-0.38
+STU0248,Meera Chatterjee,B.Tech Mechanical,2,72,8.12,8.09,77,75,2,83,-0.03
+STU0249,Pooja Das,MBA,8,85,8.09,7.7,94,84,1,90,-0.39
+STU0250,Shaurya Reddy,MCA,3,91,7.14,7.05,89,85,0,90,-0.09
+STU0251,Isha Kulkarni,B.Tech Mechanical,7,69,7.61,7.09,60,59,2,48,-0.52
+STU0252,Priya Chatterjee,B.Tech Computer Science,4,74,8.13,7.9,75,74,1,69,-0.23
+STU0253,Deepak Malhotra,BCA,4,68,6.78,5.98,71,67,4,56,-0.8
+STU0254,Pooja Malhotra,B.Tech Computer Science,1,79,7.49,7.13,75,82,2,67,-0.36
+STU0255,Aditya Sharma,MBA,6,90,8.44,7.83,93,91,0,82,-0.61
+STU0256,Saanvi Verma,B.Tech Mechanical,1,83,8.12,7.98,79,70,0,71,-0.14
+STU0257,Kabir Mehta,MBA,6,89,8.81,9.12,88,88,0,79,0.31
+STU0258,Shreya Bose,B.Tech Computer Science,8,73,7.93,7.38,73,65,0,56,-0.55
+STU0259,Vivaan Joshi,MCA,3,59,6.94,6.49,61,68,2,64,-0.45
+STU0260,Zoya Iyer,BCA,8,88,8.08,8.47,90,77,0,96,0.39
+STU0261,Priya Kulkarni,B.Tech Computer Science,6,72,7.68,7.05,77,72,1,62,-0.63
+STU0262,Simran Verma,B.Tech Electronics,1,84,7.97,8.04,91,85,1,84,0.07
+STU0263,Saanvi Mishra,B.Tech Computer Science,2,88,8.16,8.19,84,80,0,74,0.03
+STU0264,Saanvi Rao,B.Tech Electronics,6,81,7.57,7.62,91,84,1,63,0.05
+STU0265,Kabir Reddy,B.Tech Electronics,6,80,7.48,7.45,89,82,0,84,-0.03
+STU0266,Sneha Sharma,B.Tech Electronics,1,93,8.96,8.81,88,96,0,82,-0.15
+STU0267,Kavya Chatterjee,B.Tech Mechanical,6,66,7.69,6.82,67,78,3,62,-0.87
+STU0268,Sai Mishra,MBA,7,84,6.05,5.94,83,79,0,81,-0.11
+STU0269,Fatima Iyer,MCA,1,88,8.62,8.7,85,95,0,83,0.08
+STU0270,Aadhya Gupta,B.Tech Electronics,8,74,8.17,7.38,61,69,2,64,-0.79
+STU0271,Krishna Joshi,MBA,5,45,7.13,6.43,42,54,2,60,-0.7
+STU0272,Meera Nair,B.Tech Mechanical,5,60,7.2,6.33,51,57,3,48,-0.87
+STU0273,Aadhya Joshi,B.Tech Electronics,1,76,7.74,7.43,76,75,0,66,-0.31
+STU0274,Fatima Reddy,B.Tech Computer Science,5,87,7.41,7.9,77,82,2,89,0.49
+STU0275,Shreya Kapoor,BCA,4,68,7.59,7.32,62,67,2,74,-0.27
+STU0276,Ananya Chatterjee,B.Tech Mechanical,3,79,9.32,9.8,96,85,0,79,0.48
+STU0277,Deepak Patel,B.Tech Computer Science,7,72,7.4,7.1,56,73,3,78,-0.3
+STU0278,Riya Mishra,B.Tech Electronics,2,93,8.42,8.53,100,87,0,94,0.11
+STU0279,Aditya Iyer,B.Tech Electronics,1,89,8.49,8.86,92,88,0,90,0.37
+STU0280,Kavya Chopra,MCA,4,87,8.13,8.1,93,80,0,81,-0.03
+STU0281,Simran Joshi,BCA,6,87,7.8,7.99,87,83,0,73,0.19
+STU0282,Vivaan Sharma,B.Tech Mechanical,2,94,7.69,8.38,93,80,0,93,0.69
+STU0283,Deepak Chatterjee,B.Tech Electronics,8,80,7.41,7.4,90,86,1,81,-0.01
+STU0284,Ayaan Patel,B.Tech Mechanical,6,84,8.47,8.17,78,77,2,86,-0.3
+STU0285,Sai Kapoor,BCA,8,84,7.79,7.92,93,84,0,81,0.13
+STU0286,Rahul Chopra,B.Tech Mechanical,4,72,7.78,7.7,69,78,1,71,-0.08
+STU0287,Arjun Bose,B.Tech Electronics,1,86,8.1,7.98,92,73,2,88,-0.12
+STU0288,Amit Gupta,B.Tech Mechanical,2,82,8.26,8.47,100,82,0,71,0.21
+STU0289,Rahul Joshi,MCA,5,81,7.89,7.84,85,78,4,64,-0.05
+STU0290,Aarav Reddy,BCA,5,69,6.95,6.74,69,62,2,55,-0.21
+STU0291,Shaurya Verma,B.Tech Computer Science,6,81,8.25,7.97,83,85,0,80,-0.28
+STU0292,Riya Chopra,MCA,7,80,7.54,7.74,83,79,2,68,0.2
+STU0293,Aditya Iyer,B.Tech Computer Science,7,84,8.61,9.0,90,76,2,76,0.39
+STU0294,Pooja Iyer,MCA,5,93,6.89,6.93,90,79,0,83,0.04
+STU0295,Arjun Mehta,MCA,1,88,8.39,8.44,100,84,0,86,0.05
+STU0296,Aarav Kulkarni,B.Tech Mechanical,5,89,7.74,7.27,89,85,0,82,-0.47
+STU0297,Pari Chopra,BCA,7,87,8.31,7.98,90,84,0,85,-0.33
+STU0298,Sneha Iyer,MBA,7,85,8.27,8.41,77,73,0,77,0.14
+STU0299,Manish Kumar,MBA,7,95,8.86,8.81,90,81,0,93,-0.05
+STU0300,Ayaan Malhotra,B.Tech Mechanical,1,64,7.84,7.32,66,62,2,61,-0.52
+STU0301,Navya Reddy,B.Tech Electronics,4,81,7.59,7.46,82,77,1,74,-0.13
+STU0302,Riya Kulkarni,B.Tech Mechanical,5,70,8.07,7.87,83,80,1,67,-0.2
+STU0303,Atharva Chopra,BCA,2,90,8.37,8.75,96,82,1,89,0.38
+STU0304,Amit Mishra,B.Tech Electronics,4,92,7.96,8.14,85,80,1,78,0.18
+STU0305,Reyansh Verma,MBA,1,86,7.91,8.26,86,87,0,70,0.35
+STU0306,Arjun Chatterjee,B.Tech Computer Science,2,92,8.09,8.07,82,79,1,88,-0.02
+STU0307,Ananya Kulkarni,B.Tech Computer Science,1,86,7.99,7.79,97,82,0,87,-0.2
+STU0308,Aarav Nair,B.Tech Computer Science,8,85,8.24,8.05,88,91,0,83,-0.19
+STU0309,Shaurya Kapoor,MBA,7,78,8.01,7.53,75,67,1,85,-0.48
+STU0310,Arjun Reddy,BCA,4,69,8.06,7.44,79,69,2,57,-0.62
+STU0311,Neha Kulkarni,MCA,1,84,8.13,8.21,92,90,1,76,0.08
+STU0312,Amit Bose,MBA,3,78,8.8,8.67,75,85,1,76,-0.13
+STU0313,Reyansh Verma,B.Tech Computer Science,4,85,7.33,7.25,79,76,1,67,-0.08
+STU0314,Diya Rao,MCA,2,72,8.16,8.39,68,74,2,67,0.23
+STU0315,Fatima Sharma,BCA,6,74,7.18,6.71,78,80,3,51,-0.47
+STU0316,Sneha Nair,B.Tech Mechanical,8,76,8.28,7.94,71,71,0,83,-0.34
+STU0317,Arjun Chopra,MBA,7,94,8.16,8.57,92,75,0,81,0.41
+STU0318,Rohan Singh,MBA,7,88,8.59,8.39,90,94,0,82,-0.2
+STU0319,Pari Kulkarni,MBA,7,68,7.98,7.23,55,71,2,48,-0.75
+STU0320,Deepak Verma,MCA,1,90,9.05,9.06,100,90,1,92,0.01
+STU0321,Sneha Bose,BCA,5,84,7.74,7.29,77,82,1,83,-0.45
+STU0322,Priya Kulkarni,B.Tech Mechanical,5,71,8.02,7.65,77,75,0,68,-0.37
+STU0323,Zoya Bose,MBA,1,77,8.29,8.17,87,70,0,69,-0.12
+STU0324,Rohan Kapoor,B.Tech Electronics,2,72,8.13,7.92,87,82,1,71,-0.21
+STU0325,Manish Kulkarni,B.Tech Computer Science,5,74,8.08,7.46,80,71,0,78,-0.62
+STU0326,Shreya Joshi,MBA,6,67,7.24,6.32,65,63,1,68,-0.92
+STU0327,Shreya Mishra,BCA,2,89,7.55,7.65,100,82,0,84,0.1
+STU0328,Ishaan Sharma,BCA,4,77,8.89,8.8,97,85,2,97,-0.09
+STU0329,Simran Reddy,MBA,1,86,8.62,8.03,84,78,0,83,-0.59
+STU0330,Neha Kumar,BCA,1,79,7.6,7.39,78,78,4,82,-0.21
+STU0331,Rohan Malhotra,B.Tech Electronics,5,82,7.94,7.67,74,85,0,84,-0.27
+STU0332,Isha Bose,B.Tech Computer Science,5,86,8.36,8.64,84,90,0,89,0.28
+STU0333,Dhruv Joshi,MCA,7,90,8.05,7.81,87,90,0,79,-0.24
+STU0334,Pari Chopra,B.Tech Electronics,8,86,7.63,7.69,84,78,0,73,0.06
+STU0335,Pari Verma,B.Tech Mechanical,2,81,8.13,7.86,85,79,0,95,-0.27
+STU0336,Zoya Kulkarni,MBA,3,86,7.39,7.33,88,81,0,84,-0.06
+STU0337,Priya Patel,BCA,7,68,7.25,6.66,53,73,1,58,-0.59
+STU0338,Simran Iyer,B.Tech Mechanical,1,70,7.3,7.04,70,79,1,67,-0.26
+STU0339,Vikram Joshi,MCA,7,80,8.11,8.34,94,85,0,73,0.23
+STU0340,Shreya Iyer,B.Tech Mechanical,8,77,6.82,6.38,72,86,1,86,-0.44
+STU0341,Myra Bose,BCA,1,84,7.43,7.52,82,78,1,74,0.09
+STU0342,Reyansh Mishra,B.Tech Computer Science,2,73,7.54,6.92,72,74,1,63,-0.62
+STU0343,Sai Malhotra,B.Tech Computer Science,6,35,7.11,5.82,48,57,6,38,-1.29
+STU0344,Sai Mehta,B.Tech Mechanical,4,81,8.2,7.91,69,76,1,79,-0.29
+STU0345,Pari Mehta,B.Tech Electronics,8,91,8.31,8.52,92,92,0,79,0.21
+STU0346,Vihaan Verma,B.Tech Computer Science,5,73,7.55,7.56,68,76,3,68,0.01
+STU0347,Atharva Rao,B.Tech Mechanical,6,79,7.9,8.02,78,68,0,82,0.12
+STU0348,Vivaan Patel,B.Tech Computer Science,2,84,8.35,8.32,91,81,0,84,-0.03
+STU0349,Myra Iyer,BCA,3,93,7.93,8.04,84,82,2,87,0.11
+STU0350,Rahul Malhotra,MBA,2,53,7.16,5.69,48,61,5,46,-1.47
+STU0351,Vivaan Chopra,B.Tech Computer Science,2,87,8.87,8.43,87,79,0,80,-0.44
+STU0352,Sneha Malhotra,B.Tech Mechanical,1,81,7.46,7.66,91,86,1,85,0.2
+STU0353,Pari Sharma,MBA,8,88,7.72,8.32,98,83,0,74,0.6
+STU0354,Priya Das,B.Tech Mechanical,1,69,8.16,7.57,80,69,1,72,-0.59
+STU0355,Vivaan Mehta,B.Tech Mechanical,5,64,8.24,7.55,59,71,1,80,-0.69
+STU0356,Krishna Nair,MBA,5,68,8.21,7.65,65,84,0,68,-0.56
+STU0357,Saanvi Reddy,MCA,1,71,7.55,6.93,53,79,0,59,-0.62
+STU0358,Neha Chopra,MCA,7,81,8.09,7.6,76,70,0,60,-0.49
+STU0359,Sneha Joshi,MCA,5,73,8.11,7.87,67,57,5,59,-0.24
+STU0360,Neha Kumar,B.Tech Computer Science,2,65,7.72,7.15,68,70,0,65,-0.57
+STU0361,Navya Joshi,B.Tech Electronics,2,78,7.68,7.47,73,78,2,75,-0.21
+STU0362,Atharva Kulkarni,B.Tech Computer Science,6,71,8.71,8.61,79,80,2,74,-0.1
+STU0363,Ishaan Verma,BCA,5,78,7.7,7.66,83,80,2,74,-0.04
+STU0364,Dhruv Malhotra,B.Tech Electronics,4,85,8.13,8.0,82,87,0,83,-0.13
+STU0365,Rohan Singh,B.Tech Electronics,4,71,8.52,8.41,81,73,1,71,-0.11
+STU0366,Neha Mehta,BCA,1,94,7.97,7.92,90,91,0,83,-0.05
+STU0367,Reyansh Kapoor,MCA,1,77,8.33,7.77,71,72,4,63,-0.56
+STU0368,Dhruv Sharma,B.Tech Computer Science,5,89,8.68,8.86,87,76,1,91,0.18
+STU0369,Saanvi Chatterjee,B.Tech Mechanical,3,71,7.98,8.14,70,62,2,56,0.16
+STU0370,Rahul Verma,BCA,3,69,7.56,6.41,69,80,1,64,-1.15
+STU0371,Atharva Joshi,B.Tech Electronics,4,89,7.43,7.35,89,82,2,83,-0.08
+STU0372,Pooja Joshi,B.Tech Electronics,5,85,7.87,7.63,75,86,1,70,-0.24
+STU0373,Kabir Kapoor,BCA,3,55,7.52,6.69,58,79,6,48,-0.83
+STU0374,Vihaan Malhotra,MBA,3,66,7.72,7.52,58,62,4,70,-0.2
+STU0375,Manish Bose,BCA,3,71,7.57,7.04,72,75,1,69,-0.53
+STU0376,Saanvi Nair,BCA,6,85,7.79,7.42,67,64,1,69,-0.37
+STU0377,Saanvi Mehta,MBA,1,83,7.71,7.32,81,82,0,75,-0.39
+STU0378,Krishna Joshi,MCA,8,92,8.17,8.21,92,79,0,82,0.04
+STU0379,Navya Rao,MBA,5,82,6.94,6.88,80,82,2,85,-0.06
+STU0380,Aadhya Verma,B.Tech Electronics,2,73,7.45,7.24,66,74,0,60,-0.21
+STU0381,Neha Kulkarni,B.Tech Computer Science,7,76,7.27,6.98,70,72,0,78,-0.29
+STU0382,Ishaan Iyer,MBA,8,96,8.29,8.58,93,87,0,92,0.29
+STU0383,Meera Sharma,MBA,1,77,6.92,6.96,85,76,1,76,0.04
+STU0384,Arjun Chopra,MCA,2,72,7.4,7.05,78,79,0,64,-0.35
+STU0385,Reyansh Das,B.Tech Mechanical,2,63,7.54,7.33,66,65,1,62,-0.21
+STU0386,Priya Chatterjee,B.Tech Computer Science,1,84,8.1,7.92,92,88,0,80,-0.18
+STU0387,Shaurya Mehta,MCA,6,99,8.6,8.5,95,91,0,83,-0.1
+STU0388,Tanvi Reddy,B.Tech Mechanical,2,60,7.99,7.42,51,66,4,54,-0.57
+STU0389,Shreya Joshi,B.Tech Mechanical,4,83,8.47,8.3,92,88,0,79,-0.17
+STU0390,Aarav Kumar,MBA,7,70,7.57,7.15,64,80,1,73,-0.42
+STU0391,Zoya Chatterjee,B.Tech Electronics,5,75,7.58,7.01,69,88,3,66,-0.57
+STU0392,Zoya Singh,MCA,6,89,8.32,8.47,87,85,0,90,0.15
+STU0393,Ishaan Singh,BCA,1,89,7.95,7.75,72,72,1,81,-0.2
+STU0394,Sneha Sharma,B.Tech Electronics,8,83,7.78,7.41,80,73,3,82,-0.37
+STU0395,Deepak Kumar,B.Tech Computer Science,1,93,8.33,8.29,100,81,0,83,-0.04
+STU0396,Pari Singh,B.Tech Electronics,6,79,7.87,7.86,73,84,2,65,-0.01
+STU0397,Saanvi Mishra,B.Tech Computer Science,6,68,7.94,7.59,79,69,1,76,-0.35
+STU0398,Ayaan Das,B.Tech Computer Science,4,76,8.67,8.52,79,86,0,76,-0.15
+STU0399,Aditya Mehta,MCA,7,92,7.41,7.54,87,74,0,96,0.13
+STU0400,Sneha Das,MCA,8,94,8.7,9.28,95,87,0,78,0.58
+STU0401,Myra Singh,B.Tech Computer Science,1,85,7.57,7.8,97,78,0,87,0.23
+STU0402,Krishna Reddy,B.Tech Mechanical,8,56,6.76,6.07,46,50,5,53,-0.69
+STU0403,Sai Kapoor,MBA,2,83,8.38,8.25,89,88,3,69,-0.13
+STU0404,Shaurya Chatterjee,B.Tech Electronics,7,77,7.98,7.84,85,73,2,74,-0.14
+STU0405,Reyansh Bose,BCA,7,79,7.34,6.96,73,76,0,79,-0.38
+STU0406,Krishna Kumar,MCA,5,89,7.8,7.8,89,88,0,79,0.0
+STU0407,Diya Patel,B.Tech Mechanical,7,88,7.86,7.65,87,73,0,88,-0.21
+STU0408,Arjun Mishra,MBA,7,76,8.39,8.0,79,84,1,62,-0.39
+STU0409,Kabir Das,MBA,5,67,7.54,7.18,64,73,4,65,-0.36
+STU0410,Meera Joshi,BCA,2,83,8.67,8.68,81,80,0,83,0.01
+STU0411,Meera Kulkarni,B.Tech Computer Science,4,90,8.24,7.88,87,87,0,78,-0.36
+STU0412,Meera Iyer,B.Tech Electronics,8,82,8.77,8.9,91,85,0,77,0.13
+STU0413,Atharva Malhotra,BCA,2,78,8.19,8.18,88,83,0,66,-0.01
+STU0414,Diya Das,MCA,8,89,8.33,8.6,92,75,1,82,0.27
+STU0415,Deepak Singh,MCA,2,71,6.79,5.81,66,72,0,67,-0.98
+STU0416,Krishna Verma,B.Tech Computer Science,6,83,8.14,7.61,79,80,0,86,-0.53
+STU0417,Aditya Joshi,B.Tech Mechanical,6,87,8.69,8.76,90,85,1,82,0.07
+STU0418,Fatima Kumar,B.Tech Computer Science,2,76,7.13,6.55,82,77,0,71,-0.58
+STU0419,Krishna Bose,MBA,4,84,7.88,8.05,89,79,0,69,0.17
+STU0420,Vihaan Chatterjee,B.Tech Mechanical,2,88,8.29,8.1,85,75,2,70,-0.19
+STU0421,Amit Rao,B.Tech Computer Science,3,66,6.94,5.98,66,68,2,67,-0.96
+STU0422,Pari Gupta,B.Tech Electronics,8,86,7.62,7.33,91,92,1,72,-0.29
+STU0423,Vihaan Joshi,B.Tech Computer Science,1,90,8.65,8.24,84,86,0,90,-0.41
+STU0424,Rohan Rao,MBA,7,88,7.81,7.66,93,76,2,69,-0.15
+STU0425,Aarav Kapoor,B.Tech Electronics,6,73,7.2,6.81,62,67,3,68,-0.39
+STU0426,Kabir Verma,B.Tech Computer Science,6,90,8.12,8.32,96,94,1,86,0.2
+STU0427,Kavya Kulkarni,MBA,3,84,7.14,7.17,91,92,2,87,0.03
+STU0428,Fatima Sharma,MBA,8,87,7.72,7.5,84,81,2,68,-0.22
+STU0429,Simran Singh,B.Tech Mechanical,3,86,8.28,8.14,93,86,1,84,-0.14
+STU0430,Ishaan Chatterjee,BCA,5,77,7.89,8.14,76,80,0,81,0.25
+STU0431,Kabir Verma,B.Tech Mechanical,1,89,8.65,8.7,89,79,2,89,0.05
+STU0432,Sneha Kumar,B.Tech Electronics,8,77,8.05,8.33,89,73,0,84,0.28
+STU0433,Neha Mehta,B.Tech Electronics,6,80,8.34,7.9,66,70,1,73,-0.44
+STU0434,Amit Chatterjee,BCA,2,91,7.56,7.22,84,80,0,84,-0.34
+STU0435,Ishaan Das,MCA,6,75,7.99,7.51,77,68,3,66,-0.48
+STU0436,Manish Verma,B.Tech Electronics,2,89,7.91,7.94,87,77,0,77,0.03
+STU0437,Deepak Rao,MBA,4,88,9.59,9.9,93,99,3,75,0.31
+STU0438,Manish Singh,B.Tech Computer Science,5,85,8.97,9.18,92,77,1,94,0.21
+STU0439,Tanvi Kulkarni,BCA,8,87,8.32,7.79,91,94,1,81,-0.53
+STU0440,Kabir Patel,B.Tech Computer Science,3,89,8.47,8.7,94,80,0,98,0.23
+STU0441,Ananya Das,BCA,1,85,8.14,8.35,82,81,0,89,0.21
+STU0442,Meera Rao,MBA,4,61,7.45,6.77,59,71,1,57,-0.68
+STU0443,Manish Das,MBA,8,55,7.66,6.76,64,63,1,52,-0.9
+STU0444,Meera Kulkarni,B.Tech Computer Science,7,86,8.48,8.47,87,78,0,83,-0.01
+STU0445,Manish Iyer,MBA,1,69,7.68,7.82,65,81,3,58,0.14
+STU0446,Atharva Chatterjee,B.Tech Computer Science,1,75,6.81,6.71,69,70,1,66,-0.1
+STU0447,Isha Reddy,B.Tech Computer Science,7,74,6.93,6.81,73,63,2,75,-0.12
+STU0448,Sneha Bose,B.Tech Mechanical,6,75,8.72,8.63,81,72,1,78,-0.09
+STU0449,Amit Nair,B.Tech Computer Science,5,64,6.93,6.47,56,72,1,56,-0.46
+STU0450,Rahul Singh,MCA,1,90,8.53,8.51,86,81,0,76,-0.02
+STU0451,Manish Verma,B.Tech Computer Science,3,82,8.74,8.98,85,79,0,77,0.24
+STU0452,Rahul Patel,B.Tech Electronics,7,78,7.79,7.61,81,80,1,78,-0.18
+STU0453,Priya Kulkarni,B.Tech Electronics,2,73,7.4,6.81,77,75,2,61,-0.59
+STU0454,Deepak Mishra,B.Tech Mechanical,2,84,8.57,8.4,81,74,0,79,-0.17
+STU0455,Pari Singh,B.Tech Mechanical,4,78,8.09,8.08,90,78,0,74,-0.01
+STU0456,Simran Gupta,MBA,6,84,8.39,8.41,87,78,1,89,0.02
+STU0457,Deepak Chatterjee,BCA,7,80,7.89,8.21,78,79,1,79,0.32
+STU0458,Tanvi Nair,B.Tech Computer Science,5,87,8.69,8.26,93,90,1,76,-0.43
+STU0459,Saanvi Reddy,B.Tech Mechanical,4,81,8.18,7.61,89,73,1,66,-0.57
+STU0460,Myra Chatterjee,B.Tech Electronics,4,58,7.09,6.53,50,58,3,51,-0.56
+STU0461,Ayaan Singh,MCA,1,57,7.22,6.4,56,59,3,58,-0.82
+STU0462,Vivaan Gupta,B.Tech Electronics,3,83,7.8,7.82,69,78,2,59,0.02
+STU0463,Pooja Singh,BCA,2,92,8.93,9.06,100,78,0,83,0.13
+STU0464,Tanvi Sharma,BCA,1,84,7.13,7.11,85,86,0,79,-0.02
+STU0465,Neha Bose,BCA,6,68,7.06,6.34,69,75,2,65,-0.72
+STU0466,Sneha Chatterjee,MBA,3,73,8.27,7.96,87,75,0,63,-0.31
+STU0467,Rohan Kulkarni,B.Tech Computer Science,5,75,7.44,6.83,74,73,1,67,-0.61
+STU0468,Zoya Mehta,B.Tech Mechanical,2,84,8.18,7.8,80,77,1,88,-0.38
+STU0469,Amit Chatterjee,B.Tech Computer Science,5,84,8.01,8.4,90,85,1,77,0.39
+STU0470,Dhruv Chopra,B.Tech Computer Science,2,83,8.1,7.85,82,76,0,78,-0.25
+STU0471,Ishaan Joshi,MBA,6,89,8.44,8.61,93,99,0,84,0.17
+STU0472,Pooja Kulkarni,B.Tech Computer Science,6,71,7.65,7.03,59,76,3,71,-0.62
+STU0473,Navya Kulkarni,MBA,3,64,6.72,5.89,70,60,1,75,-0.83
+STU0474,Atharva Malhotra,MBA,2,89,8.02,7.91,88,77,0,82,-0.11
+STU0475,Ishaan Kulkarni,BCA,7,88,7.91,8.09,89,81,0,82,0.18
+STU0476,Rahul Joshi,BCA,2,87,8.07,7.96,83,82,0,73,-0.11
+STU0477,Aditya Rao,B.Tech Mechanical,2,90,8.49,8.8,95,87,0,96,0.31
+STU0478,Sai Chopra,MBA,3,61,7.49,7.14,56,68,4,61,-0.35
+STU0479,Ananya Malhotra,B.Tech Electronics,8,89,8.56,8.42,98,87,0,93,-0.14
+STU0480,Amit Patel,B.Tech Computer Science,4,73,7.26,6.82,67,80,2,68,-0.44
+STU0481,Rahul Iyer,B.Tech Electronics,3,75,8.88,8.81,91,81,0,93,-0.07
+STU0482,Arjun Kumar,B.Tech Computer Science,5,69,7.66,7.15,74,79,4,66,-0.51
+STU0483,Isha Kapoor,MCA,3,77,8.43,8.13,72,74,3,72,-0.3
+STU0484,Sneha Singh,MBA,6,80,8.46,8.12,66,81,3,69,-0.34
+STU0485,Atharva Iyer,BCA,4,83,8.73,8.78,93,81,1,92,0.05
+STU0486,Zoya Gupta,B.Tech Mechanical,5,83,7.41,7.66,83,71,0,77,0.25
+STU0487,Aarav Verma,B.Tech Mechanical,4,76,7.57,7.05,69,65,2,66,-0.52
+STU0488,Vihaan Kulkarni,B.Tech Computer Science,4,47,7.21,6.34,40,57,6,40,-0.87
+STU0489,Fatima Rao,B.Tech Mechanical,4,78,8.13,7.88,79,74,2,68,-0.25
+STU0490,Rahul Mehta,B.Tech Mechanical,4,65,7.6,6.92,61,72,3,61,-0.68
+STU0491,Vivaan Kumar,B.Tech Computer Science,8,84,7.85,7.3,83,86,1,76,-0.55
+STU0492,Krishna Mishra,BCA,3,89,7.89,7.64,90,92,1,83,-0.25
+STU0493,Deepak Joshi,B.Tech Mechanical,7,74,7.24,6.74,71,77,1,66,-0.5
+STU0494,Amit Rao,B.Tech Computer Science,6,81,8.56,8.44,85,79,0,83,-0.12
+STU0495,Ishaan Iyer,B.Tech Computer Science,5,94,8.09,8.47,92,88,0,77,0.38
+STU0496,Sai Chopra,B.Tech Electronics,3,87,8.71,9.25,92,82,0,89,0.54
+STU0497,Myra Mishra,B.Tech Mechanical,4,94,7.99,7.92,81,92,0,81,-0.07
+STU0498,Atharva Chatterjee,MCA,7,68,6.66,6.21,68,69,0,65,-0.45
+STU0499,Kabir Reddy,MBA,2,78,8.32,8.28,77,89,1,79,-0.04
+STU0500,Pooja Kulkarni,MBA,5,90,8.24,8.96,88,99,1,87,0.72
+STU0501,Navya Chatterjee,B.Tech Computer Science,7,84,7.42,7.3,87,85,1,80,-0.12
+STU0502,Riya Reddy,MCA,6,47,6.92,5.27,30,49,4,52,-1.65
+STU0503,Manish Kulkarni,B.Tech Electronics,2,95,8.23,8.1,99,99,0,92,-0.13
+STU0504,Dhruv Kapoor,BCA,5,67,7.04,6.58,66,59,3,63,-0.46
+STU0505,Aadhya Chatterjee,MCA,2,78,8.29,8.27,95,76,0,83,-0.02
+STU0506,Fatima Mishra,MCA,8,82,7.66,7.77,94,90,0,87,0.11
+STU0507,Neha Reddy,B.Tech Electronics,3,76,7.45,6.71,84,86,4,72,-0.74
+STU0508,Tanvi Gupta,MBA,4,91,8.12,8.41,89,89,0,83,0.29
+STU0509,Kavya Mehta,BCA,7,73,7.29,6.57,61,62,6,55,-0.72
+STU0510,Zoya Das,B.Tech Mechanical,4,71,6.77,6.11,66,63,4,74,-0.66
+STU0511,Aadhya Nair,MBA,2,68,6.99,6.5,64,78,4,66,-0.49
+STU0512,Tanvi Iyer,BCA,8,85,7.42,7.24,90,85,0,96,-0.18
+STU0513,Vivaan Chopra,MBA,6,94,7.02,6.94,80,80,0,72,-0.08
+STU0514,Saanvi Mehta,BCA,5,81,7.49,7.52,77,87,0,75,0.03
+STU0515,Ishaan Malhotra,MBA,1,80,7.69,7.44,87,80,0,65,-0.25
+STU0516,Kabir Kumar,B.Tech Mechanical,4,93,8.65,9.26,75,84,2,87,0.61
+STU0517,Pari Sharma,MBA,4,84,7.67,7.45,85,77,0,86,-0.22
+STU0518,Navya Sharma,B.Tech Computer Science,3,79,7.9,7.56,77,95,3,82,-0.34
+STU0519,Vikram Reddy,B.Tech Computer Science,5,88,8.1,8.03,88,80,1,77,-0.07
+STU0520,Krishna Rao,MBA,2,85,8.4,8.95,83,76,1,86,0.55
+STU0521,Ayaan Iyer,B.Tech Mechanical,4,93,8.55,8.56,100,84,0,86,0.01
+STU0522,Sai Bose,B.Tech Electronics,7,80,7.73,7.73,76,75,1,68,0.0
+STU0523,Simran Rao,MCA,6,74,7.59,7.29,71,73,4,67,-0.3
+STU0524,Vihaan Verma,B.Tech Mechanical,3,80,7.82,7.47,73,78,2,82,-0.35
+STU0525,Vikram Iyer,BCA,2,67,6.86,6.21,70,68,2,52,-0.65
+STU0526,Atharva Patel,MCA,1,80,8.69,8.54,75,86,1,80,-0.15
+STU0527,Pooja Verma,BCA,3,64,6.85,6.23,60,67,2,67,-0.62
+STU0528,Amit Singh,MCA,1,84,7.91,7.36,86,88,0,70,-0.55
+STU0529,Aditya Chatterjee,MCA,2,58,7.29,6.57,59,51,2,51,-0.72
+STU0530,Rohan Bose,MCA,8,82,8.4,8.37,92,76,0,81,-0.03
+STU0531,Vivaan Kapoor,MBA,7,81,9.05,8.58,90,75,1,70,-0.47
+STU0532,Dhruv Mishra,B.Tech Computer Science,5,78,8.71,8.97,79,85,0,56,0.26
+STU0533,Manish Gupta,BCA,7,83,8.46,8.07,78,83,2,82,-0.39
+STU0534,Kabir Iyer,MCA,4,78,8.52,8.35,76,84,1,62,-0.17
+STU0535,Sneha Sharma,B.Tech Electronics,5,77,7.99,7.93,85,83,1,83,-0.06
+STU0536,Sai Joshi,B.Tech Mechanical,8,84,7.32,7.17,87,80,1,92,-0.15
+STU0537,Vivaan Kumar,MBA,1,81,7.63,7.5,82,70,0,75,-0.13
+STU0538,Meera Kumar,MCA,3,61,7.62,6.83,68,67,3,60,-0.79
+STU0539,Manish Kulkarni,B.Tech Electronics,1,82,8.41,8.62,86,85,0,88,0.21
+STU0540,Vivaan Mehta,B.Tech Computer Science,7,70,8.2,7.57,79,74,3,69,-0.63
+STU0541,Amit Sharma,BCA,7,61,7.24,6.91,68,68,3,62,-0.33
+STU0542,Pari Chopra,MCA,6,98,7.56,7.43,92,76,0,83,-0.13
+STU0543,Riya Iyer,B.Tech Electronics,5,93,8.31,8.31,87,99,0,89,0.0
+STU0544,Aarav Nair,BCA,4,93,7.92,7.81,82,78,1,74,-0.11
+STU0545,Isha Verma,MBA,1,93,7.16,7.56,93,96,0,79,0.4
+STU0546,Isha Reddy,B.Tech Electronics,7,79,7.87,7.6,71,70,1,67,-0.27
+STU0547,Kabir Kulkarni,B.Tech Mechanical,8,85,8.66,8.98,93,82,0,82,0.32
+STU0548,Priya Bose,B.Tech Computer Science,8,83,8.54,7.8,88,85,0,73,-0.74
+STU0549,Riya Rao,B.Tech Mechanical,3,85,7.92,7.7,87,84,0,66,-0.22
+STU0550,Aditya Iyer,MBA,2,72,6.87,6.09,79,74,3,72,-0.78
+STU0551,Aarav Nair,MBA,6,88,8.08,8.0,88,79,0,97,-0.08
+STU0552,Aadhya Joshi,MBA,1,81,7.99,8.1,86,82,0,78,0.11
+STU0553,Rohan Kumar,B.Tech Computer Science,1,84,8.05,7.59,83,80,0,74,-0.46
+STU0554,Tanvi Mehta,MCA,7,71,7.69,7.7,62,82,1,76,0.01
+STU0555,Sai Bose,B.Tech Computer Science,8,86,8.17,7.67,83,91,0,83,-0.5
+STU0556,Riya Kapoor,MBA,4,75,7.84,7.36,79,73,3,67,-0.48
+STU0557,Zoya Chopra,BCA,5,81,8.19,8.41,91,71,0,70,0.22
+STU0558,Pooja Malhotra,BCA,5,87,7.05,7.75,100,93,1,93,0.7
+STU0559,Reyansh Gupta,B.Tech Electronics,2,77,7.58,7.49,66,77,2,66,-0.09
+STU0560,Manish Mishra,BCA,2,84,8.08,7.93,90,84,1,78,-0.15
+STU0561,Diya Chopra,B.Tech Electronics,3,73,8.45,7.87,57,65,2,50,-0.58
+STU0562,Dhruv Sharma,B.Tech Mechanical,7,74,8.62,8.75,73,86,1,79,0.13
+STU0563,Kavya Reddy,MCA,4,88,8.64,8.9,81,85,0,98,0.26
+STU0564,Vivaan Singh,B.Tech Mechanical,6,90,8.13,8.36,85,87,0,77,0.23
+STU0565,Aditya Kulkarni,B.Tech Electronics,2,95,8.88,9.49,100,78,0,87,0.61
+STU0566,Vikram Chopra,BCA,8,61,7.45,7.36,79,74,2,65,-0.09
+STU0567,Ayaan Malhotra,B.Tech Mechanical,8,86,8.65,8.53,94,90,2,82,-0.12
+STU0568,Navya Kumar,BCA,4,90,8.19,8.1,84,81,0,76,-0.09
+STU0569,Pooja Kulkarni,B.Tech Computer Science,2,85,7.73,8.03,96,83,2,79,0.3
+STU0570,Aadhya Sharma,MCA,8,84,7.61,7.49,79,85,0,91,-0.12
+STU0571,Vikram Mehta,B.Tech Mechanical,7,77,8.05,7.95,85,84,4,80,-0.1
+STU0572,Ayaan Joshi,B.Tech Electronics,5,74,7.96,7.5,70,79,1,63,-0.46
+STU0573,Kavya Mishra,B.Tech Electronics,3,89,8.0,7.76,89,91,1,78,-0.24
+STU0574,Neha Kapoor,MBA,5,79,7.16,7.21,80,82,2,80,0.05
+STU0575,Sai Iyer,MCA,3,83,8.71,8.97,85,74,1,95,0.26
+STU0576,Tanvi Nair,B.Tech Computer Science,6,56,7.06,5.81,49,57,5,52,-1.25
+STU0577,Tanvi Rao,BCA,7,75,7.71,6.97,59,73,1,73,-0.74
+STU0578,Aadhya Sharma,B.Tech Mechanical,4,76,7.88,7.82,80,81,3,65,-0.06
+STU0579,Myra Kapoor,B.Tech Computer Science,1,51,7.28,6.36,50,62,4,61,-0.92
+STU0580,Deepak Iyer,MBA,5,91,8.37,8.32,93,76,0,91,-0.05
+STU0581,Sneha Mehta,B.Tech Mechanical,7,74,7.59,6.82,74,75,1,60,-0.77
+STU0582,Meera Reddy,B.Tech Computer Science,2,78,8.13,7.99,76,78,1,91,-0.14
+STU0583,Manish Chatterjee,B.Tech Computer Science,8,75,8.22,7.79,75,91,0,71,-0.43
+STU0584,Aditya Kapoor,B.Tech Mechanical,3,82,7.4,7.43,85,85,0,79,0.03
+STU0585,Tanvi Singh,B.Tech Computer Science,6,72,7.35,6.36,59,63,1,66,-0.99
+STU0586,Atharva Mehta,MBA,6,86,7.55,7.8,91,81,0,75,0.25
+STU0587,Dhruv Chopra,MBA,2,89,9.12,8.85,83,78,0,87,-0.27
+STU0588,Amit Das,MCA,1,49,7.07,5.79,40,61,4,42,-1.28
+STU0589,Rohan Nair,MCA,8,90,9.0,9.14,91,94,0,85,0.14
+STU0590,Shreya Mehta,B.Tech Electronics,6,79,8.24,8.25,89,84,0,83,0.01
+STU0591,Rahul Kulkarni,B.Tech Electronics,6,61,7.68,6.04,65,58,2,59,-1.64
+STU0592,Neha Chatterjee,B.Tech Mechanical,3,86,7.13,7.02,81,80,1,80,-0.11
+STU0593,Priya Singh,B.Tech Electronics,1,86,8.75,8.95,92,88,1,78,0.2
+STU0594,Simran Verma,B.Tech Mechanical,3,73,7.48,7.04,78,65,2,84,-0.44
+STU0595,Aarav Mehta,MCA,5,89,8.93,8.8,95,84,0,82,-0.13
+STU0596,Myra Singh,MCA,6,81,8.77,8.33,79,75,2,72,-0.44
+STU0597,Meera Patel,MCA,3,79,8.52,8.49,79,86,0,73,-0.03
+STU0598,Sneha Singh,B.Tech Electronics,2,92,8.53,8.62,92,79,0,76,0.09
+STU0599,Fatima Patel,B.Tech Computer Science,2,64,7.77,7.88,71,77,3,58,0.11
+STU0600,Shreya Nair,B.Tech Mechanical,8,80,7.58,7.33,78,83,1,81,-0.25
+STU0601,Myra Rao,MBA,6,67,7.5,6.59,67,57,2,59,-0.91
+STU0602,Riya Rao,B.Tech Mechanical,8,78,7.95,7.44,71,84,0,81,-0.51
+STU0603,Aditya Malhotra,B.Tech Mechanical,1,71,7.37,6.72,71,80,2,68,-0.65
+STU0604,Meera Kumar,B.Tech Computer Science,4,73,7.47,6.82,67,71,0,68,-0.65
+STU0605,Vihaan Kapoor,MBA,4,93,7.87,8.01,96,87,0,98,0.14
+STU0606,Kabir Chopra,B.Tech Electronics,4,65,8.36,7.74,71,73,2,73,-0.62
+STU0607,Rahul Kulkarni,MBA,4,71,7.82,7.46,68,79,4,73,-0.36
+STU0608,Pooja Mehta,B.Tech Mechanical,1,71,8.44,8.09,73,61,3,62,-0.35
+STU0609,Vivaan Singh,B.Tech Electronics,1,76,7.93,7.26,61,68,5,48,-0.67
+STU0610,Saanvi Joshi,B.Tech Computer Science,7,81,8.26,8.1,78,86,1,82,-0.16
+STU0611,Priya Patel,B.Tech Mechanical,4,82,8.05,8.18,83,70,1,92,0.13
+STU0612,Meera Verma,BCA,2,56,6.48,5.95,43,55,5,55,-0.53
+STU0613,Pari Verma,BCA,3,56,6.6,5.88,66,62,6,52,-0.72
+STU0614,Rohan Joshi,B.Tech Electronics,8,84,7.58,7.53,89,87,0,83,-0.05
+STU0615,Zoya Malhotra,B.Tech Mechanical,4,88,8.12,8.22,80,88,1,83,0.1
+STU0616,Fatima Kumar,B.Tech Electronics,8,84,8.68,8.58,85,88,0,71,-0.1
+STU0617,Amit Chopra,MCA,2,94,8.42,8.05,92,90,0,84,-0.37
+STU0618,Shreya Mishra,MBA,1,60,7.25,6.8,60,58,2,46,-0.45
+STU0619,Kavya Verma,B.Tech Electronics,5,72,7.69,6.83,74,72,0,74,-0.86
+STU0620,Navya Reddy,B.Tech Computer Science,6,68,7.91,7.0,49,51,3,51,-0.91
+STU0621,Shaurya Verma,B.Tech Electronics,8,78,8.01,7.63,75,71,3,76,-0.38
+STU0622,Krishna Chopra,MBA,4,77,7.21,6.66,82,88,1,75,-0.55
+STU0623,Amit Chatterjee,B.Tech Mechanical,2,71,7.38,7.29,62,62,1,61,-0.09
+STU0624,Arjun Bose,MCA,5,88,8.12,8.15,88,83,0,82,0.03
+STU0625,Sai Bose,B.Tech Electronics,3,94,8.31,8.3,75,91,0,96,-0.01
+STU0626,Vivaan Kumar,MBA,2,94,7.9,8.28,93,87,0,89,0.38
+STU0627,Arjun Chopra,B.Tech Electronics,1,60,7.84,7.1,60,75,4,55,-0.74
+STU0628,Navya Chopra,BCA,6,95,8.61,9.14,93,81,0,80,0.53
+STU0629,Aarav Chatterjee,MCA,6,76,7.84,7.99,87,78,0,84,0.15
+STU0630,Pari Rao,B.Tech Computer Science,2,84,7.54,7.82,98,80,0,63,0.28
+STU0631,Neha Sharma,MBA,5,89,7.8,7.77,83,77,0,62,-0.03
+STU0632,Manish Sharma,B.Tech Mechanical,8,68,7.85,7.19,78,77,2,78,-0.66
+STU0633,Rohan Patel,B.Tech Electronics,7,80,7.54,7.81,74,76,1,79,0.27
+STU0634,Fatima Das,MBA,4,79,7.47,7.57,88,84,0,81,0.1
+STU0635,Meera Mishra,MBA,1,61,7.53,6.94,69,59,1,59,-0.59
+STU0636,Rahul Chopra,BCA,6,54,7.28,6.24,53,52,2,42,-1.04
+STU0637,Saanvi Mehta,B.Tech Electronics,5,62,6.75,5.49,44,65,2,52,-1.26
+STU0638,Reyansh Kumar,MCA,8,91,7.63,6.95,83,92,1,84,-0.68
+STU0639,Myra Verma,MCA,5,88,8.54,8.72,93,91,0,95,0.18
+STU0640,Shreya Kulkarni,B.Tech Electronics,6,70,8.06,7.58,79,80,0,68,-0.48
+STU0641,Reyansh Mishra,B.Tech Electronics,5,78,6.16,5.56,66,65,0,62,-0.6
+STU0642,Riya Rao,B.Tech Mechanical,5,76,7.39,6.94,71,72,2,67,-0.45
+STU0643,Zoya Das,MCA,3,86,8.48,8.34,78,93,0,72,-0.14
+STU0644,Dhruv Das,MCA,4,90,8.19,8.24,88,80,0,76,0.05
+STU0645,Sai Kumar,B.Tech Computer Science,3,90,7.76,8.31,95,93,1,83,0.55
+STU0646,Shreya Mehta,B.Tech Mechanical,4,88,8.84,8.3,80,76,1,79,-0.54
+STU0647,Riya Kumar,MBA,8,62,7.24,6.39,45,62,1,48,-0.85
+STU0648,Aadhya Singh,MCA,3,81,8.14,8.09,86,85,0,82,-0.05
+STU0649,Navya Das,B.Tech Mechanical,4,87,8.57,8.06,82,99,0,81,-0.51
+STU0650,Myra Iyer,MBA,8,75,8.17,8.56,89,84,0,92,0.39
+STU0651,Riya Chatterjee,BCA,2,85,8.44,8.03,82,72,3,72,-0.41
+STU0652,Tanvi Das,BCA,3,62,7.52,7.09,62,64,3,71,-0.43
+STU0653,Atharva Gupta,B.Tech Electronics,4,89,7.97,8.23,98,88,0,92,0.26
+STU0654,Isha Kulkarni,B.Tech Computer Science,4,81,7.29,7.12,91,68,3,86,-0.17
+STU0655,Ananya Iyer,MCA,3,56,6.77,6.12,47,59,2,51,-0.65
+STU0656,Zoya Joshi,B.Tech Mechanical,7,72,6.85,6.46,65,74,2,71,-0.39
+STU0657,Saanvi Sharma,MCA,4,67,7.65,7.2,80,84,1,69,-0.45
+STU0658,Tanvi Chatterjee,B.Tech Computer Science,3,68,6.95,6.19,63,67,1,60,-0.76
+STU0659,Manish Gupta,B.Tech Mechanical,4,81,7.49,8.09,81,75,2,78,0.6
+STU0660,Fatima Singh,B.Tech Mechanical,8,65,7.23,7.01,74,57,1,69,-0.22
+STU0661,Aadhya Sharma,MBA,8,85,8.27,7.82,73,70,0,72,-0.45
+STU0662,Fatima Chatterjee,B.Tech Computer Science,2,82,7.88,7.72,83,86,1,87,-0.16
+STU0663,Kavya Bose,B.Tech Mechanical,1,55,6.9,5.9,60,60,4,49,-1.0
+STU0664,Deepak Bose,MCA,1,71,7.5,7.36,84,83,2,78,-0.14
+STU0665,Kavya Reddy,B.Tech Computer Science,4,81,7.96,8.28,86,88,0,81,0.32
+STU0666,Myra Joshi,B.Tech Mechanical,6,82,7.89,7.85,76,71,0,63,-0.04
+STU0667,Navya Das,MCA,1,82,7.46,7.59,75,86,0,75,0.13
+STU0668,Kavya Singh,B.Tech Electronics,5,99,8.54,8.9,94,84,0,94,0.36
+STU0669,Dhruv Gupta,B.Tech Computer Science,4,87,8.89,9.29,99,96,0,95,0.4
+STU0670,Meera Gupta,MCA,8,80,7.62,6.95,78,66,0,61,-0.67
+STU0671,Ayaan Malhotra,B.Tech Mechanical,5,84,8.92,8.91,91,70,1,73,-0.01
+STU0672,Isha Reddy,B.Tech Electronics,4,69,7.76,7.58,65,58,3,64,-0.18
+STU0673,Priya Reddy,B.Tech Mechanical,5,55,6.45,5.61,50,55,3,45,-0.84
+STU0674,Reyansh Kulkarni,MCA,2,89,8.51,8.33,84,84,2,82,-0.18
+STU0675,Ananya Kapoor,B.Tech Mechanical,4,72,7.87,7.52,72,72,5,63,-0.35
+STU0676,Fatima Singh,B.Tech Mechanical,3,73,7.49,7.44,78,73,1,79,-0.05
+STU0677,Ananya Chopra,B.Tech Mechanical,2,79,8.35,7.95,71,81,3,71,-0.4
+STU0678,Manish Patel,B.Tech Computer Science,4,55,6.71,5.33,54,40,1,56,-1.38
+STU0679,Simran Kapoor,B.Tech Computer Science,6,74,7.76,7.31,72,68,3,77,-0.45
+STU0680,Meera Mehta,B.Tech Electronics,5,89,7.73,7.73,79,74,2,83,0.0
+STU0681,Riya Reddy,B.Tech Computer Science,8,59,7.03,5.91,48,62,6,41,-1.12
+STU0682,Arjun Kulkarni,B.Tech Computer Science,3,81,8.3,7.86,81,75,0,81,-0.44
+STU0683,Myra Verma,MBA,6,87,8.38,8.24,80,79,0,74,-0.14
+STU0684,Kabir Malhotra,MBA,5,77,8.28,7.96,79,82,0,81,-0.32
+STU0685,Saanvi Rao,B.Tech Mechanical,7,80,8.49,8.06,85,83,2,81,-0.43
+STU0686,Sai Patel,B.Tech Mechanical,8,81,8.45,8.57,86,73,2,77,0.12
+STU0687,Simran Kulkarni,B.Tech Computer Science,6,95,8.35,8.95,89,77,0,73,0.6
+STU0688,Vihaan Gupta,MBA,4,83,8.45,8.51,82,84,0,76,0.06
+STU0689,Sneha Kapoor,B.Tech Computer Science,5,63,7.69,6.91,49,59,1,62,-0.78
+STU0690,Navya Kapoor,BCA,6,54,6.59,5.47,41,59,1,58,-1.12
+STU0691,Arjun Sharma,MCA,7,73,7.5,6.96,60,74,3,61,-0.54
+STU0692,Aadhya Kumar,MCA,2,75,7.89,7.69,75,71,2,68,-0.2
+STU0693,Rahul Iyer,MBA,7,73,7.11,6.71,67,67,1,48,-0.4
+STU0694,Diya Gupta,B.Tech Computer Science,7,73,7.74,7.2,80,70,4,69,-0.54
+STU0695,Shreya Verma,MBA,1,87,9.17,9.34,90,73,1,72,0.17
+STU0696,Navya Nair,B.Tech Mechanical,3,90,8.65,8.67,89,79,0,75,0.02
+STU0697,Vivaan Malhotra,B.Tech Electronics,2,63,7.3,6.51,69,66,1,58,-0.79
+STU0698,Amit Mehta,B.Tech Computer Science,5,54,7.21,5.82,40,71,5,45,-1.39
+STU0699,Rahul Chatterjee,B.Tech Electronics,2,84,7.94,7.45,78,72,0,71,-0.49
+STU0700,Tanvi Rao,B.Tech Electronics,3,79,7.37,7.38,84,80,5,69,0.01
+STU0701,Dhruv Verma,BCA,2,76,7.24,6.98,80,70,0,74,-0.26
+STU0702,Vivaan Mehta,BCA,1,89,7.77,7.72,88,79,1,77,-0.05
+STU0703,Isha Patel,BCA,4,95,8.07,8.05,90,89,0,79,-0.02
+STU0704,Sneha Joshi,B.Tech Mechanical,3,76,8.17,7.69,75,56,1,68,-0.48
+STU0705,Kabir Verma,B.Tech Computer Science,5,82,7.58,7.56,79,81,3,84,-0.02
+STU0706,Fatima Malhotra,B.Tech Electronics,2,77,7.86,7.93,72,78,1,77,0.07
+STU0707,Ananya Malhotra,MCA,3,78,8.16,8.12,81,79,0,90,-0.04
+STU0708,Atharva Verma,B.Tech Electronics,8,81,7.89,8.11,86,82,1,70,0.22
+STU0709,Meera Kapoor,B.Tech Computer Science,7,91,9.3,9.15,84,84,2,82,-0.15
+STU0710,Priya Kulkarni,B.Tech Mechanical,3,80,7.87,7.67,81,71,0,81,-0.2
+STU0711,Arjun Sharma,BCA,2,83,8.48,8.5,80,81,2,90,0.02
+STU0712,Navya Kulkarni,B.Tech Mechanical,8,82,7.87,7.92,81,80,1,96,0.05
+STU0713,Simran Kumar,B.Tech Computer Science,6,84,8.37,8.68,90,67,2,92,0.31
+STU0714,Ananya Bose,B.Tech Electronics,4,89,8.56,8.92,96,76,1,88,0.36
+STU0715,Amit Mehta,MBA,6,79,7.38,7.27,91,86,1,86,-0.11
+STU0716,Simran Malhotra,MBA,2,82,8.47,8.6,77,73,1,76,0.13
+STU0717,Aditya Malhotra,B.Tech Computer Science,4,97,8.12,8.26,89,85,0,83,0.14
+STU0718,Meera Kulkarni,B.Tech Electronics,4,79,8.12,7.89,81,84,2,75,-0.23
+STU0719,Krishna Kulkarni,B.Tech Computer Science,6,60,7.35,6.7,50,62,2,46,-0.65
+STU0720,Vivaan Verma,BCA,2,82,8.62,9.41,84,91,0,79,0.79
+STU0721,Saanvi Bose,B.Tech Computer Science,4,86,7.69,7.9,84,93,1,73,0.21
+STU0722,Reyansh Kumar,B.Tech Computer Science,7,88,8.36,8.4,92,86,0,82,0.04
+STU0723,Ananya Patel,MBA,2,86,9.05,9.04,98,99,0,88,-0.01
+STU0724,Ayaan Patel,MBA,1,71,7.87,7.32,61,78,6,71,-0.55
+STU0725,Shreya Chopra,B.Tech Mechanical,7,53,6.63,5.41,48,54,3,46,-1.22
+STU0726,Meera Bose,MBA,7,79,7.81,7.56,88,60,2,76,-0.25
+STU0727,Sai Verma,B.Tech Electronics,4,77,7.68,7.33,82,89,0,73,-0.35
+STU0728,Ananya Kulkarni,B.Tech Computer Science,1,80,8.88,9.36,85,70,1,69,0.48
+STU0729,Pari Malhotra,MBA,5,84,7.74,7.38,95,91,0,84,-0.36
+STU0730,Rohan Iyer,MCA,3,74,7.55,7.79,75,79,1,79,0.24
+STU0731,Deepak Rao,B.Tech Computer Science,5,88,8.04,7.71,84,77,1,83,-0.33
+STU0732,Zoya Chatterjee,MBA,2,84,7.8,7.63,82,68,0,69,-0.17
+STU0733,Zoya Bose,B.Tech Electronics,7,85,8.42,8.0,85,82,2,70,-0.42
+STU0734,Deepak Rao,B.Tech Computer Science,6,87,8.34,7.85,100,77,2,96,-0.49
+STU0735,Dhruv Gupta,B.Tech Electronics,6,90,8.53,8.46,84,87,0,80,-0.07
+STU0736,Dhruv Sharma,MBA,5,86,8.67,8.23,77,73,0,80,-0.44
+STU0737,Rohan Gupta,BCA,2,91,8.49,8.38,88,80,1,82,-0.11
+STU0738,Fatima Iyer,MBA,8,87,8.65,8.68,92,80,0,79,0.03
+STU0739,Zoya Kumar,B.Tech Electronics,3,80,7.24,7.38,76,81,0,77,0.14
+STU0740,Meera Kumar,BCA,3,72,7.66,7.38,67,87,0,78,-0.28
+STU0741,Simran Joshi,MCA,8,94,8.5,8.45,94,82,1,82,-0.05
+STU0742,Navya Reddy,MCA,1,84,8.76,8.79,83,76,0,98,0.03
+STU0743,Rahul Reddy,MBA,2,73,8.32,8.17,69,69,1,88,-0.15
+STU0744,Deepak Mehta,BCA,7,84,7.46,7.85,88,74,1,82,0.39
+STU0745,Deepak Kulkarni,MBA,3,68,7.71,7.18,69,60,4,55,-0.53
+STU0746,Ishaan Singh,BCA,5,84,8.38,8.8,85,79,1,75,0.42
+STU0747,Shreya Reddy,B.Tech Electronics,5,67,8.2,7.5,71,73,4,62,-0.7
+STU0748,Sneha Mehta,B.Tech Electronics,7,79,7.91,7.58,80,68,2,62,-0.33
+STU0749,Saanvi Chatterjee,BCA,5,82,7.89,8.02,94,84,1,91,0.13
+STU0750,Priya Reddy,MBA,4,84,8.51,8.7,91,87,0,84,0.19
+STU0751,Vihaan Reddy,B.Tech Mechanical,5,93,7.83,8.09,91,80,0,92,0.26
+STU0752,Meera Kapoor,B.Tech Mechanical,6,73,8.62,8.16,57,77,4,68,-0.46
+STU0753,Vikram Mishra,B.Tech Mechanical,4,90,8.44,8.67,80,90,0,81,0.23
+STU0754,Reyansh Gupta,B.Tech Computer Science,2,77,7.59,8.16,83,80,0,71,0.57
+STU0755,Riya Rao,MBA,4,90,8.99,9.4,99,86,1,84,0.41
+STU0756,Amit Kulkarni,MBA,8,67,7.67,6.72,69,66,1,68,-0.95
+STU0757,Krishna Kulkarni,BCA,1,77,8.2,8.48,87,77,1,76,0.28
+STU0758,Vikram Chatterjee,MCA,2,79,8.18,7.62,79,74,0,80,-0.56
+STU0759,Ananya Mishra,B.Tech Computer Science,8,65,7.95,7.37,52,72,2,59,-0.58
+STU0760,Riya Kapoor,B.Tech Mechanical,7,67,7.46,6.64,65,70,2,65,-0.82
+STU0761,Tanvi Kulkarni,B.Tech Mechanical,1,80,8.37,8.27,90,79,0,84,-0.1
+STU0762,Diya Verma,B.Tech Computer Science,2,86,8.35,7.96,80,80,1,76,-0.39
+STU0763,Pari Kulkarni,B.Tech Electronics,6,90,8.27,8.24,88,88,0,91,-0.03
+STU0764,Pooja Chatterjee,B.Tech Electronics,7,84,9.47,9.8,92,88,0,92,0.33
+STU0765,Meera Das,MCA,6,76,8.19,8.19,75,85,0,66,0.0
+STU0766,Aditya Reddy,B.Tech Electronics,7,82,7.55,7.24,91,83,1,77,-0.31
+STU0767,Vihaan Iyer,MBA,5,82,7.74,7.14,92,81,0,81,-0.6
+STU0768,Tanvi Malhotra,MCA,8,93,8.47,8.46,97,82,0,86,-0.01
+STU0769,Krishna Bose,MBA,5,86,8.33,7.97,87,83,0,78,-0.36
+STU0770,Ishaan Singh,B.Tech Mechanical,4,73,8.28,8.3,81,80,2,72,0.02
+STU0771,Shreya Joshi,BCA,6,92,8.19,7.78,83,76,1,76,-0.41
+STU0772,Ayaan Patel,B.Tech Computer Science,4,77,8.51,7.92,81,71,1,74,-0.59
+STU0773,Vivaan Rao,MCA,5,83,7.5,7.1,82,82,1,68,-0.4
+STU0774,Arjun Das,B.Tech Computer Science,7,59,6.44,5.58,39,52,2,46,-0.86
+STU0775,Saanvi Joshi,BCA,8,85,8.59,8.66,92,73,0,80,0.07
+STU0776,Krishna Patel,B.Tech Electronics,5,83,7.93,8.12,90,72,1,74,0.19
+STU0777,Arjun Verma,MCA,1,93,7.59,7.65,86,84,0,91,0.06
+STU0778,Aditya Kumar,B.Tech Electronics,5,79,7.85,7.85,80,87,0,80,0.0
+STU0779,Deepak Joshi,B.Tech Mechanical,3,88,8.16,8.19,81,81,0,97,0.03
+STU0780,Shaurya Chopra,MCA,2,89,7.86,7.67,100,86,0,84,-0.19
+STU0781,Rahul Mishra,B.Tech Mechanical,8,82,8.23,8.04,71,77,0,77,-0.19
+STU0782,Priya Chatterjee,MCA,4,68,7.56,6.8,83,82,3,71,-0.76
+STU0783,Shreya Iyer,B.Tech Electronics,7,57,6.71,5.28,44,65,3,49,-1.43
+STU0784,Neha Patel,B.Tech Computer Science,3,91,8.54,8.74,85,74,1,89,0.2
+STU0785,Dhruv Kapoor,MCA,5,88,9.09,9.09,98,81,0,76,0.0
+STU0786,Sai Gupta,B.Tech Mechanical,6,69,7.52,6.83,68,74,2,65,-0.69
+STU0787,Kabir Patel,B.Tech Electronics,8,89,7.65,8.14,100,99,1,79,0.49
+STU0788,Ishaan Gupta,B.Tech Electronics,2,86,7.96,8.02,87,93,2,59,0.06
+STU0789,Meera Bose,B.Tech Electronics,5,86,8.08,7.78,89,80,1,78,-0.3
+STU0790,Sai Iyer,MCA,4,89,8.2,8.22,86,79,0,83,0.02
+STU0791,Arjun Sharma,B.Tech Mechanical,4,86,8.07,8.05,83,92,0,95,-0.02
+STU0792,Ananya Joshi,BCA,7,93,8.0,7.8,83,81,0,88,-0.2
+STU0793,Rohan Sharma,B.Tech Computer Science,2,71,7.98,7.68,77,83,1,79,-0.3
+STU0794,Krishna Reddy,B.Tech Mechanical,5,58,6.75,5.9,43,67,5,49,-0.85
+STU0795,Rohan Malhotra,B.Tech Computer Science,4,58,7.37,6.72,52,60,5,50,-0.65
+STU0796,Riya Kulkarni,B.Tech Mechanical,8,86,8.4,8.13,80,92,0,84,-0.27
+STU0797,Ayaan Nair,MCA,2,89,8.31,8.12,81,73,1,71,-0.19
+STU0798,Vihaan Sharma,B.Tech Computer Science,2,76,8.06,7.74,82,87,0,74,-0.32
+STU0799,Amit Rao,MCA,1,85,7.48,7.58,91,92,1,77,0.1
+STU0800,Pooja Kumar,B.Tech Electronics,4,85,7.93,7.98,81,83,0,81,0.05
+STU0801,Aditya Kapoor,B.Tech Electronics,1,90,8.9,9.04,91,85,0,95,0.14
+STU0802,Pooja Chatterjee,B.Tech Computer Science,5,75,8.87,9.16,69,78,0,63,0.29
+STU0803,Isha Reddy,MCA,2,68,7.52,7.35,66,70,0,61,-0.17
+STU0804,Diya Mishra,MCA,4,70,7.88,7.12,72,71,1,82,-0.76
+STU0805,Ishaan Iyer,B.Tech Electronics,5,85,8.17,7.96,81,75,0,95,-0.21
+STU0806,Dhruv Gupta,B.Tech Mechanical,6,50,6.61,5.58,37,58,4,53,-1.03
+STU0807,Shreya Chopra,MCA,1,93,8.0,7.95,96,91,0,87,-0.05
+STU0808,Isha Singh,B.Tech Mechanical,2,73,7.84,7.68,88,82,0,63,-0.16
+STU0809,Manish Iyer,BCA,3,78,8.35,7.71,92,83,1,72,-0.64
+STU0810,Rohan Kapoor,B.Tech Computer Science,5,86,8.46,8.69,90,87,0,84,0.23
+STU0811,Shaurya Rao,MCA,8,69,7.45,6.55,60,72,2,64,-0.9
+STU0812,Amit Iyer,B.Tech Mechanical,2,84,7.77,7.58,88,96,3,80,-0.19
+STU0813,Myra Sharma,MBA,1,88,8.32,8.47,90,75,0,81,0.15
+STU0814,Simran Reddy,MBA,6,92,8.73,8.75,92,76,0,81,0.02
+STU0815,Pooja Gupta,BCA,8,78,8.02,7.42,93,90,2,90,-0.6
+STU0816,Saanvi Reddy,MBA,7,96,6.96,6.99,93,80,0,87,0.03
+STU0817,Aarav Kumar,MBA,5,57,7.16,5.82,61,78,6,60,-1.34
+STU0818,Ananya Nair,MBA,1,83,8.19,8.16,92,72,0,84,-0.03
+STU0819,Shaurya Joshi,B.Tech Electronics,5,83,7.48,7.5,88,78,1,70,0.02
+STU0820,Vikram Kapoor,B.Tech Electronics,4,67,7.42,7.14,62,72,1,69,-0.28
+STU0821,Shreya Joshi,B.Tech Mechanical,4,74,7.63,7.64,79,84,1,60,0.01
+STU0822,Diya Joshi,B.Tech Mechanical,4,94,8.02,8.28,86,80,0,84,0.26
+STU0823,Sai Malhotra,B.Tech Electronics,5,84,8.16,8.26,90,88,1,90,0.1
+STU0824,Isha Mehta,MCA,6,93,7.65,7.53,88,80,0,79,-0.12
+STU0825,Saanvi Iyer,BCA,2,83,7.83,7.79,80,77,0,72,-0.04
+STU0826,Kabir Verma,B.Tech Electronics,1,70,7.91,7.17,64,77,2,68,-0.74
+STU0827,Aarav Iyer,MBA,1,50,6.6,5.67,43,61,4,53,-0.93
+STU0828,Dhruv Kulkarni,MCA,4,92,8.71,8.82,92,94,0,98,0.11
+STU0829,Shaurya Iyer,B.Tech Computer Science,5,78,7.51,6.94,76,77,4,68,-0.57
+STU0830,Amit Kapoor,MBA,7,80,8.22,8.08,75,81,0,76,-0.14
+STU0831,Aditya Verma,B.Tech Mechanical,4,79,7.72,7.53,90,79,0,87,-0.19
+STU0832,Vihaan Rao,B.Tech Computer Science,5,89,7.84,7.2,82,79,1,79,-0.64
+STU0833,Navya Nair,MCA,8,76,8.57,8.38,76,77,0,79,-0.19
+STU0834,Aarav Singh,BCA,6,87,8.11,8.18,82,77,1,79,0.07
+STU0835,Myra Nair,MBA,6,87,8.02,7.82,86,85,3,77,-0.2
+STU0836,Arjun Bose,MBA,3,63,8.28,7.31,61,64,6,65,-0.97
+STU0837,Myra Rao,BCA,2,84,8.47,8.15,81,77,1,78,-0.32
+STU0838,Manish Malhotra,MCA,8,92,7.36,7.39,94,74,1,84,0.03
+STU0839,Vivaan Chopra,BCA,5,78,7.44,7.7,65,68,1,80,0.26
+STU0840,Vivaan Rao,MCA,1,60,7.45,6.09,51,59,2,53,-1.36
+STU0841,Amit Kulkarni,BCA,4,92,8.07,7.94,96,85,1,76,-0.13
+STU0842,Aarav Verma,MCA,1,79,7.63,7.54,73,84,0,76,-0.09
+STU0843,Ishaan Kumar,B.Tech Computer Science,8,74,7.64,7.55,76,79,0,69,-0.09
+STU0844,Atharva Reddy,MBA,5,71,7.2,6.14,60,66,3,62,-1.06
+STU0845,Dhruv Das,MBA,7,80,7.62,7.19,85,80,1,76,-0.43
+STU0846,Neha Gupta,MCA,4,55,8.05,6.69,45,51,3,34,-1.36
+STU0847,Kabir Das,BCA,1,87,8.21,8.38,88,90,0,74,0.17
+STU0848,Myra Kapoor,BCA,6,91,8.19,8.17,92,93,0,82,-0.02
+STU0849,Manish Kumar,B.Tech Computer Science,6,82,8.11,8.29,87,92,0,83,0.18
+STU0850,Amit Malhotra,B.Tech Electronics,2,78,7.32,7.04,68,79,1,71,-0.28
+STU0851,Sai Das,BCA,6,88,7.88,7.88,78,70,0,87,0.0
+STU0852,Reyansh Rao,B.Tech Mechanical,2,80,8.2,8.28,82,71,0,69,0.08
+STU0853,Vivaan Kumar,BCA,6,88,7.27,7.35,93,95,0,94,0.08
+STU0854,Riya Iyer,MBA,6,89,8.83,9.2,97,88,0,90,0.37
+STU0855,Aarav Nair,BCA,2,82,7.96,7.85,82,87,3,75,-0.11
+STU0856,Isha Mishra,MCA,3,76,8.59,8.34,65,67,1,76,-0.25
+STU0857,Sai Rao,BCA,2,93,9.42,9.23,92,93,0,92,-0.19
+STU0858,Ayaan Mehta,B.Tech Mechanical,6,63,8.16,7.75,58,74,3,52,-0.41
+STU0859,Arjun Mishra,MCA,2,82,7.87,8.1,77,77,1,67,0.23
+STU0860,Amit Bose,B.Tech Mechanical,6,88,8.15,8.33,89,90,0,86,0.18
+STU0861,Ananya Chopra,B.Tech Electronics,4,88,8.74,8.89,97,99,0,78,0.15
+STU0862,Pari Gupta,MBA,1,85,8.15,8.53,77,89,1,79,0.38
+STU0863,Meera Bose,MBA,8,70,7.99,7.55,70,63,2,54,-0.44
+STU0864,Pari Rao,B.Tech Electronics,6,84,8.63,8.16,77,73,0,71,-0.47
+STU0865,Dhruv Bose,B.Tech Electronics,3,82,8.38,8.27,71,63,0,76,-0.11
+STU0866,Pooja Reddy,B.Tech Computer Science,8,67,7.45,6.93,61,61,2,66,-0.52
+STU0867,Tanvi Patel,MBA,6,89,7.93,7.76,92,74,0,79,-0.17
+STU0868,Diya Kulkarni,MBA,7,72,8.36,7.98,77,75,1,70,-0.38
+STU0869,Zoya Chatterjee,B.Tech Computer Science,2,82,8.67,8.4,84,78,0,67,-0.27
+STU0870,Neha Joshi,B.Tech Electronics,1,91,7.89,7.62,86,80,0,82,-0.27
+STU0871,Pooja Rao,B.Tech Electronics,1,72,7.78,6.99,86,85,2,68,-0.79
+STU0872,Vikram Chatterjee,MCA,5,98,8.64,8.62,95,85,1,98,-0.02
+STU0873,Fatima Patel,B.Tech Computer Science,7,75,7.83,7.43,74,81,2,69,-0.4
+STU0874,Deepak Iyer,B.Tech Computer Science,8,91,8.06,8.28,98,91,0,82,0.22
+STU0875,Rohan Patel,MCA,8,88,7.29,7.7,74,84,1,84,0.41
+STU0876,Krishna Patel,MCA,5,71,7.19,6.59,76,79,3,73,-0.6
+STU0877,Vihaan Sharma,MCA,6,76,7.28,7.31,87,73,0,65,0.03
+STU0878,Atharva Mishra,B.Tech Electronics,3,78,7.59,7.17,65,68,1,71,-0.42
+STU0879,Neha Singh,BCA,1,72,7.83,7.63,65,79,3,72,-0.2
+STU0880,Diya Malhotra,B.Tech Computer Science,2,75,8.29,8.0,90,76,1,75,-0.29
+STU0881,Tanvi Chopra,B.Tech Computer Science,1,73,7.65,7.3,68,62,0,79,-0.35
+STU0882,Diya Mehta,B.Tech Electronics,6,69,7.53,7.06,72,75,2,73,-0.47
+STU0883,Sai Chatterjee,B.Tech Mechanical,5,61,7.6,6.75,61,75,1,62,-0.85
+STU0884,Vivaan Rao,MBA,7,69,7.69,7.39,71,78,1,72,-0.3
+STU0885,Rohan Chopra,MBA,2,84,7.22,6.9,73,84,1,73,-0.32
+STU0886,Simran Rao,MCA,8,97,7.64,7.38,75,78,1,80,-0.26
+STU0887,Riya Nair,MBA,6,65,7.54,7.04,67,71,3,63,-0.5
+STU0888,Kavya Kumar,B.Tech Computer Science,8,78,8.06,7.92,66,79,1,64,-0.14
+STU0889,Zoya Chopra,MCA,6,76,8.31,8.44,72,66,0,72,0.13
+STU0890,Reyansh Singh,B.Tech Computer Science,3,88,8.17,8.02,87,86,0,86,-0.15
+STU0891,Ananya Malhotra,MCA,6,89,8.43,8.71,90,78,0,74,0.28
+STU0892,Meera Mehta,BCA,5,64,7.88,7.07,61,66,1,71,-0.81
+STU0893,Rohan Joshi,B.Tech Computer Science,2,81,8.11,8.36,81,71,1,75,0.25
+STU0894,Shreya Rao,MBA,1,77,6.86,6.43,65,69,1,54,-0.43
+STU0895,Aditya Patel,MBA,6,98,7.97,8.06,90,79,0,87,0.09
+STU0896,Vivaan Patel,B.Tech Electronics,1,90,8.09,8.59,95,84,1,98,0.5
+STU0897,Diya Kumar,MCA,1,88,8.1,8.16,95,96,1,86,0.06
+STU0898,Dhruv Mishra,B.Tech Mechanical,1,68,7.11,7.07,65,67,2,55,-0.04
+STU0899,Pari Chatterjee,B.Tech Computer Science,5,67,7.2,6.73,58,64,0,59,-0.47
+STU0900,Isha Singh,B.Tech Mechanical,8,68,7.08,6.64,72,70,2,69,-0.44
+STU0901,Manish Rao,MBA,4,72,8.31,7.8,81,68,2,67,-0.51
+STU0902,Vikram Verma,MCA,2,77,7.68,7.33,68,78,0,86,-0.35
+STU0903,Vikram Chatterjee,MCA,5,78,8.63,8.23,78,67,2,66,-0.4
+STU0904,Ishaan Mishra,MBA,4,75,7.83,7.29,64,67,1,58,-0.54
+STU0905,Zoya Kapoor,MBA,5,80,8.64,8.35,81,77,3,62,-0.29
+STU0906,Krishna Kapoor,BCA,4,79,8.08,8.04,87,71,0,77,-0.04
+STU0907,Rahul Iyer,B.Tech Computer Science,5,86,8.14,7.44,78,86,1,72,-0.7
+STU0908,Rohan Kumar,BCA,3,83,7.59,7.63,89,74,0,78,0.04
+STU0909,Pari Kapoor,BCA,8,91,8.23,8.53,91,83,2,78,0.3
+STU0910,Vikram Patel,MCA,5,88,8.03,8.45,93,92,0,81,0.42
+STU0911,Sai Verma,B.Tech Mechanical,3,81,7.72,7.57,82,81,3,91,-0.15
+STU0912,Myra Iyer,BCA,1,76,8.42,8.13,85,84,1,71,-0.29
+STU0913,Rahul Mishra,MCA,6,78,7.64,7.73,77,76,0,73,0.09
+STU0914,Ayaan Bose,MBA,4,89,8.54,8.85,98,89,1,90,0.31
+STU0915,Rahul Kulkarni,B.Tech Electronics,2,89,8.79,9.48,94,87,1,93,0.69
+STU0916,Tanvi Nair,B.Tech Electronics,4,84,7.97,7.65,83,77,0,67,-0.32
+STU0917,Simran Kumar,B.Tech Electronics,4,91,8.32,8.37,100,93,0,84,0.05
+STU0918,Deepak Nair,MCA,7,76,8.13,7.79,76,73,1,84,-0.34
+STU0919,Manish Mishra,MCA,5,69,8.52,8.1,75,70,3,85,-0.42
+STU0920,Riya Singh,B.Tech Computer Science,6,70,7.64,7.52,61,75,1,58,-0.12
+STU0921,Ayaan Chopra,MCA,6,79,8.12,7.94,74,73,1,66,-0.18
+STU0922,Deepak Gupta,B.Tech Electronics,7,80,8.33,8.27,85,82,1,82,-0.06
+STU0923,Priya Mishra,BCA,1,80,8.18,8.3,75,74,2,79,0.12
+STU0924,Ananya Malhotra,MBA,4,94,8.49,8.33,81,85,0,83,-0.16
+STU0925,Kavya Rao,MBA,6,88,9.08,9.26,84,81,0,95,0.18
+STU0926,Aarav Chatterjee,B.Tech Electronics,2,84,8.24,8.56,100,83,0,74,0.32
+STU0927,Kabir Nair,B.Tech Computer Science,4,58,7.14,6.39,49,72,3,62,-0.75
+STU0928,Tanvi Malhotra,B.Tech Computer Science,4,65,6.98,6.38,77,75,1,65,-0.6
+STU0929,Vihaan Malhotra,MCA,7,82,7.81,7.65,78,73,0,81,-0.16
+STU0930,Atharva Das,MCA,8,77,7.2,7.06,72,87,3,70,-0.14
+STU0931,Neha Singh,B.Tech Computer Science,1,80,7.96,7.81,85,78,1,64,-0.15
+STU0932,Krishna Kulkarni,MBA,2,81,8.05,8.01,96,85,1,88,-0.04
+STU0933,Rohan Chopra,BCA,7,50,6.61,5.58,48,44,3,54,-1.03
+STU0934,Rohan Joshi,MBA,2,84,8.47,7.96,89,92,1,83,-0.51
+STU0935,Fatima Kulkarni,MCA,4,67,7.84,7.31,72,65,1,59,-0.53
+STU0936,Navya Gupta,B.Tech Computer Science,8,74,7.43,7.08,68,76,1,59,-0.35
+STU0937,Aadhya Nair,B.Tech Computer Science,8,72,7.51,7.02,62,74,4,64,-0.49
+STU0938,Saanvi Rao,BCA,8,91,8.45,8.24,82,71,0,84,-0.21
+STU0939,Rahul Sharma,BCA,2,82,8.64,8.37,80,89,1,84,-0.27
+STU0940,Fatima Gupta,BCA,2,84,8.04,7.92,82,79,2,68,-0.12
+STU0941,Rahul Bose,B.Tech Mechanical,2,88,7.59,7.33,89,76,1,83,-0.26
+STU0942,Saanvi Patel,B.Tech Electronics,7,82,8.09,7.62,81,83,3,72,-0.47
+STU0943,Rohan Kumar,MBA,2,71,8.06,7.29,76,69,2,70,-0.77
+STU0944,Krishna Chatterjee,B.Tech Computer Science,4,74,8.46,8.26,75,66,0,69,-0.2
+STU0945,Pari Mishra,BCA,7,58,6.13,5.48,59,58,3,54,-0.65
+STU0946,Sai Kulkarni,B.Tech Electronics,4,81,8.0,8.24,83,79,1,79,0.24
+STU0947,Aadhya Kumar,B.Tech Electronics,8,73,8.32,8.17,72,72,0,71,-0.15
+STU0948,Rohan Malhotra,B.Tech Mechanical,4,53,6.76,5.9,38,63,3,53,-0.86
+STU0949,Tanvi Mehta,BCA,4,83,8.68,8.52,84,92,0,75,-0.16
+STU0950,Simran Patel,BCA,8,63,7.03,5.91,64,67,5,54,-1.12
+STU0951,Atharva Chatterjee,B.Tech Mechanical,5,80,9.42,9.14,94,78,1,90,-0.28
+STU0952,Isha Reddy,BCA,2,80,8.18,8.54,92,94,1,87,0.36
+STU0953,Manish Mishra,B.Tech Electronics,6,86,8.31,8.31,94,79,0,91,0.0
+STU0954,Shreya Kumar,B.Tech Computer Science,7,55,7.62,7.52,63,66,2,63,-0.1
+STU0955,Neha Singh,B.Tech Computer Science,7,87,8.3,8.42,69,82,1,73,0.12
+STU0956,Deepak Gupta,B.Tech Computer Science,1,65,6.95,6.28,58,63,6,62,-0.67
+STU0957,Riya Patel,BCA,1,69,7.95,7.3,65,55,1,75,-0.65
+STU0958,Priya Kumar,B.Tech Mechanical,6,85,8.45,8.35,88,83,0,89,-0.1
+STU0959,Riya Mehta,B.Tech Computer Science,6,49,7.09,5.78,50,55,3,50,-1.31
+STU0960,Manish Iyer,B.Tech Mechanical,6,85,7.61,7.39,100,90,0,80,-0.22
+STU0961,Rahul Mishra,B.Tech Mechanical,4,93,7.84,7.82,85,86,1,69,-0.02
+STU0962,Navya Patel,B.Tech Computer Science,7,70,7.83,7.47,63,66,2,63,-0.36
+STU0963,Atharva Joshi,B.Tech Computer Science,5,63,7.21,6.41,61,57,2,64,-0.8
+STU0964,Isha Das,B.Tech Mechanical,8,68,7.11,6.5,64,68,3,56,-0.61
+STU0965,Ishaan Gupta,B.Tech Electronics,3,79,8.02,7.6,90,73,0,66,-0.42
+STU0966,Vihaan Rao,MCA,7,88,7.93,7.82,88,89,0,80,-0.11
+STU0967,Vihaan Bose,B.Tech Mechanical,2,83,7.79,8.41,85,71,0,84,0.62
+STU0968,Navya Kapoor,B.Tech Electronics,6,67,8.35,7.95,67,64,5,66,-0.4
+STU0969,Aadhya Mehta,B.Tech Electronics,6,77,8.18,7.78,71,70,1,64,-0.4
+STU0970,Ishaan Malhotra,MBA,3,91,8.16,8.1,84,79,1,98,-0.06
+STU0971,Shreya Verma,MCA,1,98,7.57,7.47,94,74,1,79,-0.1
+STU0972,Sneha Rao,BCA,8,78,8.31,8.02,80,68,2,71,-0.29
+STU0973,Shaurya Gupta,B.Tech Computer Science,1,87,7.65,7.58,81,82,0,93,-0.07
+STU0974,Manish Mehta,B.Tech Electronics,4,81,7.7,7.61,85,78,1,75,-0.09
+STU0975,Vikram Verma,B.Tech Mechanical,1,85,8.2,8.07,92,79,1,77,-0.13
+STU0976,Tanvi Verma,B.Tech Electronics,4,87,7.88,7.85,82,87,1,80,-0.03
+STU0977,Aditya Sharma,MBA,7,87,7.67,7.66,90,85,0,88,-0.01
+STU0978,Deepak Das,MCA,5,84,8.2,8.12,79,73,1,86,-0.08
+STU0979,Sneha Mehta,B.Tech Electronics,2,79,8.1,7.9,72,70,0,78,-0.2
+STU0980,Amit Malhotra,B.Tech Mechanical,4,83,8.39,8.4,87,90,1,66,0.01
+STU0981,Pari Kapoor,B.Tech Computer Science,1,97,8.22,8.62,87,76,0,84,0.4
+STU0982,Sai Kumar,MCA,5,84,7.55,7.25,75,88,2,70,-0.3
+STU0983,Vivaan Mehta,MBA,1,86,8.59,8.46,96,83,0,83,-0.13
+STU0984,Vikram Reddy,B.Tech Computer Science,3,69,6.81,6.47,72,76,0,70,-0.34
+STU0985,Meera Kapoor,MCA,1,84,7.35,7.39,87,84,1,94,0.04
+STU0986,Rahul Nair,B.Tech Mechanical,2,96,8.25,8.89,94,82,1,94,0.64
+STU0987,Kabir Patel,B.Tech Computer Science,1,90,8.18,7.97,84,90,0,75,-0.21
+STU0988,Vikram Kulkarni,BCA,8,83,7.81,7.52,80,84,1,76,-0.29
+STU0989,Fatima Rao,MCA,7,69,7.35,7.29,77,82,1,76,-0.06
+STU0990,Vikram Iyer,BCA,8,75,7.86,7.35,74,65,0,58,-0.51
+STU0991,Diya Kapoor,MCA,6,89,7.99,7.62,89,68,0,86,-0.37
+STU0992,Ananya Chopra,MCA,4,79,8.32,8.25,95,87,0,81,-0.07
+STU0993,Reyansh Rao,MBA,2,71,8.06,7.5,57,69,1,63,-0.56
+STU0994,Pari Iyer,B.Tech Computer Science,8,72,7.72,7.27,75,69,1,69,-0.45
+STU0995,Shreya Rao,B.Tech Computer Science,8,67,7.66,7.66,75,75,0,79,0.0
+STU0996,Priya Singh,MCA,4,83,8.3,8.61,90,79,0,79,0.31
+STU0997,Kabir Rao,MBA,2,60,8.16,7.06,44,61,4,57,-1.1
+STU0998,Navya Singh,BCA,4,92,7.8,7.6,91,76,0,72,-0.2
+STU0999,Dhruv Joshi,B.Tech Computer Science,4,92,8.45,8.51,92,86,0,94,0.06
+STU1000,Atharva Mishra,B.Tech Electronics,8,84,7.56,7.27,81,73,0,94,-0.29
+STU1001,Pari Kulkarni,B.Tech Electronics,1,53,7.1,5.71,59,51,3,46,-1.39
+STU1002,Ishaan Malhotra,BCA,6,69,7.24,6.76,58,66,2,55,-0.48
+STU1003,Pari Verma,B.Tech Computer Science,7,53,7.36,6.24,43,51,3,41,-1.12
+STU1004,Tanvi Singh,B.Tech Mechanical,7,93,8.28,8.35,100,97,0,90,0.07
+STU1005,Sai Gupta,B.Tech Mechanical,2,77,7.52,6.67,62,61,3,73,-0.85
+STU1006,Kavya Kumar,B.Tech Mechanical,4,77,7.94,7.6,90,77,1,82,-0.34
+STU1007,Myra Sharma,B.Tech Mechanical,3,89,8.68,8.62,98,86,0,98,-0.06
+STU1008,Ayaan Mishra,MCA,4,83,8.0,7.54,79,80,4,79,-0.46
+STU1009,Aarav Nair,BCA,1,54,6.94,6.03,42,59,2,53,-0.91
+STU1010,Fatima Verma,B.Tech Mechanical,1,71,7.53,6.97,64,79,0,66,-0.56
+STU1011,Simran Gupta,BCA,1,81,7.93,8.01,79,79,0,78,0.08
+STU1012,Kabir Kulkarni,B.Tech Mechanical,8,69,8.04,7.82,82,70,2,50,-0.22
+STU1013,Navya Bose,B.Tech Electronics,4,78,7.96,7.57,82,88,1,72,-0.39
+STU1014,Vihaan Mehta,B.Tech Mechanical,2,67,7.92,7.18,69,76,1,67,-0.74
+STU1015,Vivaan Gupta,B.Tech Computer Science,7,84,7.95,8.01,83,80,0,92,0.06
+STU1016,Vikram Chopra,MBA,4,84,7.98,8.16,86,93,0,68,0.18
+STU1017,Navya Verma,MBA,3,78,6.55,6.03,74,90,1,63,-0.52
+STU1018,Meera Joshi,MCA,1,68,7.25,6.97,54,69,2,58,-0.28
+STU1019,Riya Chatterjee,MBA,4,76,7.95,7.52,77,86,1,71,-0.43
+STU1020,Navya Chatterjee,MCA,6,89,7.2,7.3,81,78,1,74,0.1
+STU1021,Pari Mehta,B.Tech Mechanical,5,52,7.02,5.58,38,57,1,56,-1.44
+STU1022,Vihaan Chopra,B.Tech Mechanical,4,91,8.29,8.44,85,83,0,69,0.15
+STU1023,Saanvi Iyer,B.Tech Computer Science,5,84,7.46,7.21,88,81,0,81,-0.25
+STU1024,Kavya Sharma,MCA,3,52,7.1,5.6,40,58,3,45,-1.5
+STU1025,Manish Verma,BCA,8,78,7.05,7.01,70,84,0,59,-0.04
+STU1026,Krishna Rao,B.Tech Mechanical,5,88,7.39,6.84,78,68,1,69,-0.55
+STU1027,Rohan Sharma,MCA,2,81,7.97,8.14,84,83,1,76,0.17
+STU1028,Kabir Mishra,MBA,2,88,7.09,7.31,93,80,2,66,0.22
+STU1029,Shaurya Kapoor,B.Tech Computer Science,2,93,7.35,7.17,96,85,0,94,-0.18
+STU1030,Rohan Sharma,MCA,1,77,8.22,7.98,80,74,0,66,-0.24
+STU1031,Arjun Malhotra,B.Tech Mechanical,5,82,8.41,8.22,89,73,2,81,-0.19
+STU1032,Diya Kulkarni,BCA,2,91,8.78,9.06,89,74,0,81,0.28
+STU1033,Kavya Sharma,MBA,2,75,7.47,7.06,69,76,2,62,-0.41
+STU1034,Dhruv Chatterjee,B.Tech Mechanical,6,94,8.01,8.0,87,69,0,87,-0.01
+STU1035,Aditya Kulkarni,B.Tech Mechanical,3,63,7.94,7.49,58,56,3,56,-0.45
+STU1036,Reyansh Mishra,B.Tech Computer Science,7,80,8.29,8.37,88,77,1,74,0.08
+STU1037,Vikram Gupta,MCA,2,71,7.83,7.59,83,82,3,76,-0.24
+STU1038,Deepak Kapoor,MBA,3,78,8.38,8.17,85,89,1,74,-0.21
+STU1039,Zoya Chatterjee,B.Tech Mechanical,1,76,7.47,7.53,92,96,0,83,0.06
+STU1040,Ananya Kumar,B.Tech Mechanical,5,59,7.77,6.82,50,62,5,42,-0.95
+STU1041,Neha Singh,MBA,1,75,8.24,7.68,76,69,0,70,-0.56
+STU1042,Diya Gupta,B.Tech Computer Science,2,94,9.08,9.44,94,92,1,96,0.36
+STU1043,Ananya Nair,MBA,6,72,8.12,7.34,80,65,2,86,-0.78
+STU1044,Riya Iyer,MCA,8,86,7.29,7.23,91,88,1,79,-0.06
+STU1045,Simran Mehta,MBA,5,68,7.94,7.4,62,61,4,60,-0.54
+STU1046,Ananya Malhotra,B.Tech Electronics,8,80,8.36,8.22,84,64,1,80,-0.14
+STU1047,Pari Chatterjee,MCA,7,78,7.9,7.77,78,83,1,76,-0.13
+STU1048,Meera Iyer,B.Tech Mechanical,7,68,8.11,7.32,83,75,1,65,-0.79
+STU1049,Zoya Singh,B.Tech Mechanical,8,90,8.01,7.78,100,92,0,94,-0.23
+STU1050,Zoya Patel,B.Tech Electronics,1,85,8.29,8.5,92,77,0,84,0.21
+STU1051,Sneha Patel,MBA,2,76,7.57,7.03,68,74,2,77,-0.54
+STU1052,Neha Joshi,B.Tech Computer Science,4,87,8.06,7.7,88,84,0,76,-0.36
+STU1053,Vivaan Patel,MCA,5,69,6.51,5.76,64,53,2,55,-0.75
+STU1054,Ayaan Kulkarni,B.Tech Computer Science,8,84,8.21,8.58,96,86,0,82,0.37
+STU1055,Riya Kumar,MCA,1,85,8.4,8.09,84,77,0,77,-0.31
+STU1056,Atharva Sharma,BCA,2,79,7.99,7.7,86,83,1,67,-0.29
+STU1057,Krishna Kapoor,BCA,3,73,7.1,7.1,81,77,3,86,0.0
+STU1058,Riya Nair,MCA,6,86,7.75,7.66,93,78,0,75,-0.09
+STU1059,Aarav Iyer,B.Tech Electronics,8,92,8.56,8.95,92,82,0,90,0.39
+STU1060,Ananya Patel,MCA,8,67,7.07,6.86,79,75,0,64,-0.21
+STU1061,Myra Bose,BCA,6,58,6.96,5.81,50,55,5,39,-1.15
+STU1062,Simran Nair,B.Tech Mechanical,7,72,7.88,7.61,64,75,1,84,-0.27
+STU1063,Atharva Malhotra,B.Tech Electronics,4,91,7.84,7.75,92,84,1,93,-0.09
+STU1064,Rohan Joshi,B.Tech Computer Science,5,76,7.58,7.11,69,54,3,68,-0.47
+STU1065,Zoya Kapoor,MCA,2,80,7.58,7.18,71,80,3,77,-0.4
+STU1066,Dhruv Joshi,MBA,5,68,7.82,7.63,80,79,2,75,-0.19
+STU1067,Sai Mishra,MCA,3,77,6.94,6.32,65,82,3,75,-0.62
+STU1068,Vivaan Bose,B.Tech Mechanical,8,79,7.32,7.52,90,84,3,82,0.2
+STU1069,Krishna Rao,MCA,3,73,7.77,7.38,73,65,2,81,-0.39
+STU1070,Vihaan Bose,B.Tech Electronics,4,56,6.81,5.83,40,55,3,50,-0.98
+STU1071,Pari Bose,BCA,4,86,7.88,8.01,85,92,1,72,0.13
+STU1072,Kabir Sharma,B.Tech Electronics,8,76,8.14,7.97,77,77,0,79,-0.17
+STU1073,Riya Bose,MBA,8,70,7.6,7.36,56,63,2,50,-0.24
+STU1074,Pooja Kumar,B.Tech Computer Science,4,82,7.81,7.95,90,80,0,83,0.14
+STU1075,Tanvi Gupta,BCA,8,74,7.51,6.84,72,60,2,73,-0.67
+STU1076,Krishna Patel,B.Tech Electronics,7,82,7.72,7.3,84,76,0,75,-0.42
+STU1077,Kabir Sharma,MCA,7,92,8.64,8.9,81,82,1,78,0.26
+STU1078,Tanvi Sharma,BCA,8,70,8.2,8.21,81,72,0,85,0.01
+STU1079,Vivaan Mehta,B.Tech Mechanical,3,79,6.76,6.76,81,68,0,71,0.0
+STU1080,Kabir Sharma,MCA,5,90,8.4,8.42,100,85,1,78,0.02
+STU1081,Meera Patel,MCA,3,99,8.36,8.56,97,84,0,88,0.2
+STU1082,Deepak Das,B.Tech Electronics,3,70,7.77,7.52,65,69,0,66,-0.25
+STU1083,Vihaan Reddy,B.Tech Computer Science,4,87,8.35,8.02,96,84,1,92,-0.33
+STU1084,Sai Kulkarni,B.Tech Computer Science,1,79,8.08,7.87,76,82,2,79,-0.21
+STU1085,Riya Malhotra,B.Tech Mechanical,2,69,8.13,7.5,73,79,2,77,-0.63
+STU1086,Rohan Patel,MCA,7,70,7.35,7.24,59,80,3,60,-0.11
+STU1087,Ishaan Reddy,B.Tech Computer Science,2,87,9.04,9.22,94,89,0,89,0.18
+STU1088,Rahul Reddy,B.Tech Electronics,5,70,7.44,6.58,54,73,2,67,-0.86
+STU1089,Manish Nair,BCA,7,75,7.11,6.29,74,77,4,68,-0.82
+STU1090,Ishaan Rao,BCA,3,57,6.69,6.08,50,57,3,51,-0.61
+STU1091,Arjun Bose,BCA,4,85,7.72,6.92,72,89,1,71,-0.8
+STU1092,Arjun Joshi,B.Tech Computer Science,8,80,8.13,8.6,87,80,1,92,0.47
+STU1093,Ananya Nair,B.Tech Mechanical,7,85,8.2,8.06,79,84,0,94,-0.14
+STU1094,Myra Chatterjee,B.Tech Computer Science,8,83,8.02,8.04,79,68,0,74,0.02
+STU1095,Manish Kumar,BCA,6,76,7.21,6.95,86,83,2,69,-0.26
+STU1096,Deepak Malhotra,MCA,8,71,6.93,6.15,59,74,0,60,-0.78
+STU1097,Simran Kulkarni,B.Tech Electronics,4,87,8.39,8.01,76,82,2,79,-0.38
+STU1098,Kavya Kumar,B.Tech Electronics,5,58,6.65,6.18,38,49,2,49,-0.47
+STU1099,Sneha Mishra,BCA,6,85,7.79,8.14,90,76,0,86,0.35
+STU1100,Atharva Malhotra,B.Tech Electronics,8,85,8.0,7.71,79,72,3,76,-0.29
+STU1101,Tanvi Rao,MCA,3,76,8.34,7.89,71,69,2,78,-0.45
+STU1102,Neha Verma,B.Tech Computer Science,7,74,8.02,7.55,68,74,0,70,-0.47
+STU1103,Sneha Mishra,B.Tech Mechanical,5,78,7.95,8.18,90,73,1,75,0.23
+STU1104,Vivaan Reddy,B.Tech Electronics,1,90,9.05,9.32,85,82,0,84,0.27
+STU1105,Fatima Singh,B.Tech Electronics,6,87,7.64,7.41,78,71,3,80,-0.23
+STU1106,Priya Joshi,B.Tech Mechanical,8,83,8.58,8.62,91,86,1,84,0.04
+STU1107,Atharva Reddy,B.Tech Mechanical,4,71,6.77,6.48,66,65,0,85,-0.29
+STU1108,Arjun Verma,B.Tech Electronics,5,58,7.25,6.34,50,54,4,63,-0.91
+STU1109,Zoya Kulkarni,MBA,8,68,7.3,6.51,56,66,3,55,-0.79
+STU1110,Atharva Singh,B.Tech Electronics,8,75,7.1,6.62,78,80,1,69,-0.48
+STU1111,Sneha Gupta,MCA,4,77,8.16,7.41,71,71,2,79,-0.75
+STU1112,Sai Bose,B.Tech Electronics,7,57,6.76,5.59,55,61,1,57,-1.17
+STU1113,Krishna Patel,B.Tech Mechanical,6,94,8.69,9.14,87,87,0,71,0.45
+STU1114,Aadhya Chatterjee,B.Tech Mechanical,6,92,8.95,8.49,96,84,1,74,-0.46
+STU1115,Fatima Joshi,B.Tech Electronics,6,64,6.89,5.93,67,67,1,75,-0.96
+STU1116,Ishaan Rao,B.Tech Mechanical,3,56,7.69,7.27,73,79,5,76,-0.42
+STU1117,Tanvi Gupta,MCA,3,81,8.23,8.24,85,77,1,80,0.01
+STU1118,Ishaan Kulkarni,B.Tech Computer Science,1,78,7.27,6.81,76,83,1,67,-0.46
+STU1119,Aditya Chopra,BCA,7,85,7.52,7.62,93,86,0,90,0.1
+STU1120,Tanvi Patel,MCA,3,83,7.57,7.54,82,81,1,78,-0.03
+STU1121,Shaurya Nair,B.Tech Mechanical,6,53,7.92,7.01,56,57,6,43,-0.91
+STU1122,Shreya Gupta,B.Tech Computer Science,6,83,8.46,8.64,100,82,1,90,0.18
+STU1123,Shaurya Chopra,B.Tech Electronics,6,53,6.99,6.12,53,67,3,48,-0.87
+STU1124,Arjun Malhotra,MBA,7,85,7.87,7.79,77,81,0,80,-0.08
+STU1125,Vikram Nair,B.Tech Computer Science,7,86,7.94,8.17,94,82,0,89,0.23
+STU1126,Vivaan Kapoor,B.Tech Computer Science,1,90,9.41,9.37,94,80,0,87,-0.04
+STU1127,Shreya Nair,B.Tech Electronics,7,80,7.78,7.35,72,79,1,78,-0.43
+STU1128,Ayaan Kumar,B.Tech Mechanical,2,77,7.34,6.94,75,70,0,62,-0.4
+STU1129,Sai Joshi,B.Tech Computer Science,6,86,7.22,7.0,77,69,3,77,-0.22
+STU1130,Fatima Nair,B.Tech Computer Science,6,79,8.37,8.42,74,79,0,87,0.05
+STU1131,Pooja Joshi,B.Tech Mechanical,1,61,7.22,7.12,65,71,1,64,-0.1
+STU1132,Aarav Reddy,B.Tech Electronics,3,98,7.42,7.73,93,86,0,90,0.31
+STU1133,Neha Mishra,MBA,8,82,7.59,7.21,74,76,1,69,-0.38
+STU1134,Neha Kulkarni,MCA,2,77,7.58,7.71,80,88,1,83,0.13
+STU1135,Aditya Kumar,MCA,2,87,9.12,9.14,91,90,0,75,0.02
+STU1136,Aadhya Gupta,BCA,1,67,7.76,6.59,71,63,4,60,-1.17
+STU1137,Kavya Chatterjee,MCA,2,95,7.74,7.67,92,93,0,84,-0.07
+STU1138,Tanvi Mehta,BCA,6,78,8.3,8.04,80,75,0,74,-0.26
+STU1139,Sneha Mishra,B.Tech Mechanical,7,70,7.19,6.57,65,68,1,58,-0.62
+STU1140,Rahul Das,MBA,5,90,9.08,9.3,78,75,0,85,0.22
+STU1141,Vihaan Patel,B.Tech Mechanical,3,63,7.48,6.88,68,60,1,59,-0.6
+STU1142,Zoya Kapoor,BCA,7,78,7.89,8.06,81,81,0,87,0.17
+STU1143,Vikram Reddy,MBA,3,80,8.39,8.44,86,86,2,79,0.05
+STU1144,Riya Mehta,BCA,3,89,7.74,7.47,93,86,1,71,-0.27
+STU1145,Riya Mehta,B.Tech Electronics,5,73,6.75,6.3,67,68,3,57,-0.45
+STU1146,Kavya Mishra,MBA,2,84,8.06,8.27,81,84,0,88,0.21
+STU1147,Aditya Chopra,MBA,3,91,7.1,7.09,89,84,1,80,-0.01
+STU1148,Kavya Nair,B.Tech Mechanical,7,87,7.84,8.07,95,94,1,85,0.23
+STU1149,Aadhya Verma,B.Tech Computer Science,5,74,8.87,8.83,70,76,0,73,-0.04
+STU1150,Manish Patel,MBA,8,84,7.51,7.29,82,71,1,73,-0.22
+STU1151,Amit Bose,MBA,7,77,8.4,8.19,84,75,1,79,-0.21
+STU1152,Amit Nair,MBA,3,66,7.24,6.51,57,59,2,54,-0.73
+STU1153,Priya Reddy,B.Tech Computer Science,7,81,8.14,8.09,73,80,3,82,-0.05
+STU1154,Rohan Iyer,BCA,7,72,8.05,8.02,70,66,1,78,-0.03
+STU1155,Shreya Rao,B.Tech Mechanical,6,78,8.35,8.06,87,73,1,83,-0.29
+STU1156,Pari Joshi,B.Tech Mechanical,7,78,8.01,8.15,91,74,3,78,0.14
+STU1157,Navya Gupta,MCA,5,89,8.29,8.54,86,94,0,96,0.25
+STU1158,Ananya Mehta,BCA,8,82,9.25,9.21,93,83,1,96,-0.04
+STU1159,Simran Rao,B.Tech Mechanical,2,82,8.41,8.24,76,87,1,85,-0.17
+STU1160,Shreya Rao,B.Tech Mechanical,4,67,7.86,7.38,65,75,1,62,-0.48
+STU1161,Riya Gupta,MCA,3,89,8.18,8.46,100,78,0,95,0.28
+STU1162,Shreya Patel,MBA,1,70,7.7,7.79,68,80,0,73,0.09
+STU1163,Fatima Mehta,B.Tech Mechanical,5,61,7.51,6.77,63,61,1,66,-0.74
+STU1164,Neha Gupta,B.Tech Computer Science,1,86,7.76,7.26,74,68,1,81,-0.5
+STU1165,Amit Kumar,B.Tech Computer Science,2,74,8.31,7.74,79,73,0,69,-0.57
+STU1166,Reyansh Joshi,B.Tech Computer Science,7,89,8.27,8.68,79,87,0,83,0.41
+STU1167,Sai Nair,B.Tech Computer Science,2,85,7.73,7.39,84,78,1,91,-0.34
+STU1168,Dhruv Singh,MBA,7,85,8.28,8.29,88,87,0,84,0.01
+STU1169,Sai Bose,BCA,1,76,8.6,8.44,78,73,0,78,-0.16
+STU1170,Rahul Nair,MBA,4,91,8.38,8.26,82,86,1,84,-0.12
+STU1171,Atharva Mehta,B.Tech Computer Science,1,85,7.36,6.91,89,87,1,82,-0.45
+STU1172,Sneha Malhotra,B.Tech Electronics,1,67,7.5,6.68,64,77,4,62,-0.82
+STU1173,Isha Reddy,MBA,7,83,8.12,8.05,74,78,0,79,-0.07
+STU1174,Meera Chopra,B.Tech Mechanical,1,82,8.51,8.12,82,82,2,62,-0.39
+STU1175,Simran Mehta,MCA,8,82,8.3,7.96,82,76,1,89,-0.34
+STU1176,Pari Kapoor,B.Tech Electronics,5,91,8.04,8.01,66,83,0,90,-0.03
+STU1177,Meera Malhotra,BCA,4,77,7.68,7.65,80,78,2,83,-0.03
+STU1178,Simran Patel,BCA,8,89,7.8,7.66,88,85,0,93,-0.14
+STU1179,Myra Gupta,B.Tech Electronics,4,68,7.47,7.32,72,64,1,71,-0.15
+STU1180,Atharva Bose,B.Tech Electronics,4,76,7.73,7.23,70,72,0,66,-0.5
+STU1181,Arjun Rao,MBA,4,81,7.62,7.68,93,76,1,77,0.06
+STU1182,Diya Nair,B.Tech Computer Science,6,81,8.52,8.19,85,90,0,77,-0.33
+STU1183,Myra Chopra,MCA,7,79,7.74,7.66,82,82,1,76,-0.08
+STU1184,Manish Chatterjee,B.Tech Electronics,5,86,7.56,7.92,90,83,1,87,0.36
+STU1185,Kabir Kulkarni,B.Tech Electronics,3,95,8.54,9.08,90,89,0,81,0.54
+STU1186,Simran Malhotra,B.Tech Mechanical,8,85,7.83,7.59,79,80,2,78,-0.24
+STU1187,Neha Malhotra,MBA,5,78,7.67,7.65,73,78,0,72,-0.02
+STU1188,Rahul Chatterjee,B.Tech Computer Science,7,81,7.09,6.96,84,74,2,67,-0.13
+STU1189,Meera Joshi,BCA,4,77,8.16,8.41,98,81,0,93,0.25
+STU1190,Ananya Kapoor,B.Tech Mechanical,2,70,7.5,6.65,71,77,2,54,-0.85
+STU1191,Meera Joshi,B.Tech Mechanical,8,82,8.09,7.83,73,72,2,75,-0.26
+STU1192,Zoya Verma,MBA,6,89,8.13,7.98,97,85,0,77,-0.15
+STU1193,Amit Das,BCA,3,73,8.37,7.97,85,80,2,68,-0.4
+STU1194,Manish Patel,B.Tech Computer Science,7,56,7.66,6.73,44,56,2,53,-0.93
+STU1195,Ishaan Chopra,MCA,1,86,8.35,8.29,87,84,0,81,-0.06
+STU1196,Sneha Joshi,B.Tech Mechanical,8,73,7.82,6.9,73,73,2,68,-0.92
+STU1197,Diya Das,BCA,5,84,8.77,8.23,88,88,1,81,-0.54
+STU1198,Isha Mehta,MBA,5,89,7.9,8.1,82,84,0,75,0.2
+STU1199,Navya Gupta,B.Tech Computer Science,1,63,7.66,6.91,54,63,2,60,-0.75
+STU1200,Dhruv Iyer,BCA,2,89,7.17,7.39,99,88,1,80,0.22
+STU1201,Rahul Bose,B.Tech Mechanical,6,64,7.67,7.68,58,80,6,61,0.01
+STU1202,Aadhya Joshi,MCA,5,78,8.56,8.29,77,80,3,78,-0.27
+STU1203,Ishaan Rao,B.Tech Computer Science,2,59,8.17,7.09,46,76,2,60,-1.08
+STU1204,Navya Kumar,MCA,6,93,8.01,7.63,82,80,0,81,-0.38
+STU1205,Reyansh Gupta,B.Tech Computer Science,6,80,8.33,8.12,75,76,1,98,-0.21
+STU1206,Manish Rao,B.Tech Electronics,3,93,7.71,7.66,85,86,1,79,-0.05
+STU1207,Amit Kapoor,MCA,6,84,8.84,8.86,100,87,0,82,0.02
+STU1208,Zoya Kapoor,MCA,8,87,8.15,8.58,99,78,0,78,0.43
+STU1209,Diya Mishra,B.Tech Electronics,4,86,8.18,8.05,91,99,1,90,-0.13
+STU1210,Sai Iyer,MCA,2,91,7.98,7.76,94,89,2,80,-0.22
+STU1211,Navya Sharma,B.Tech Electronics,8,82,7.33,6.73,70,72,0,75,-0.6
+STU1212,Rahul Chopra,B.Tech Mechanical,8,94,7.54,7.78,93,89,1,74,0.24
+STU1213,Arjun Kulkarni,B.Tech Mechanical,4,56,7.92,6.99,72,75,3,57,-0.93
+STU1214,Vihaan Patel,MBA,4,88,8.32,8.32,79,75,1,80,0.0
+STU1215,Rahul Bose,B.Tech Mechanical,7,74,7.43,7.29,71,80,0,61,-0.14
+STU1216,Manish Reddy,MBA,1,54,7.08,6.06,42,59,5,53,-1.02
+STU1217,Navya Patel,B.Tech Computer Science,3,95,8.07,8.52,94,91,0,98,0.45
+STU1218,Sneha Kulkarni,B.Tech Mechanical,5,82,7.9,7.74,88,82,2,72,-0.16
+STU1219,Riya Chopra,B.Tech Electronics,6,88,8.77,8.83,82,89,1,80,0.06
+STU1220,Ananya Kulkarni,B.Tech Computer Science,6,91,7.21,6.81,82,86,1,73,-0.4
+STU1221,Isha Patel,B.Tech Electronics,3,86,7.73,7.71,97,99,1,97,-0.02
+STU1222,Rohan Rao,MCA,7,85,7.9,7.9,84,76,1,74,0.0
+STU1223,Aditya Kapoor,B.Tech Electronics,6,79,7.29,7.04,78,88,1,75,-0.25
+STU1224,Ishaan Bose,B.Tech Electronics,5,79,8.03,8.01,78,80,0,69,-0.02
+STU1225,Amit Reddy,B.Tech Computer Science,8,81,7.63,7.69,73,77,0,71,0.06
+STU1226,Myra Gupta,BCA,1,78,8.32,8.19,74,82,0,82,-0.13
+STU1227,Rahul Sharma,B.Tech Computer Science,6,91,8.22,8.24,88,87,1,91,0.02
+STU1228,Rohan Joshi,B.Tech Computer Science,8,89,8.87,9.41,90,93,0,87,0.54
+STU1229,Vihaan Kapoor,MCA,6,91,8.33,8.43,86,81,0,74,0.1
+STU1230,Meera Sharma,MBA,5,62,7.23,6.45,72,72,1,70,-0.78
+STU1231,Aarav Mehta,BCA,3,96,8.02,7.92,98,81,0,85,-0.1
+STU1232,Pooja Gupta,B.Tech Computer Science,3,82,8.0,7.85,86,79,0,82,-0.15
+STU1233,Pari Das,MBA,5,61,7.18,6.56,45,63,6,47,-0.62
+STU1234,Pari Iyer,B.Tech Electronics,8,72,6.96,6.44,74,68,4,66,-0.52
+STU1235,Aarav Sharma,B.Tech Computer Science,4,90,7.64,7.61,96,87,1,88,-0.03
+STU1236,Sneha Chatterjee,B.Tech Electronics,1,77,7.91,7.65,88,85,2,78,-0.26
+STU1237,Ishaan Singh,MCA,4,78,8.47,7.6,80,88,0,82,-0.87
+STU1238,Diya Joshi,B.Tech Electronics,1,86,8.29,7.91,85,75,0,80,-0.38
+STU1239,Riya Das,B.Tech Mechanical,8,83,8.92,9.21,100,74,0,76,0.29
+STU1240,Vivaan Reddy,MCA,5,63,7.12,5.87,69,59,1,61,-1.25
+STU1241,Rahul Das,MBA,2,65,7.61,7.28,67,67,4,74,-0.33
+STU1242,Deepak Bose,B.Tech Computer Science,5,98,9.18,9.63,100,93,1,92,0.45
+STU1243,Priya Das,BCA,5,65,7.62,6.78,48,71,0,60,-0.84
+STU1244,Navya Das,B.Tech Mechanical,5,97,8.54,8.7,93,88,0,83,0.16
+STU1245,Shaurya Reddy,B.Tech Computer Science,5,86,8.19,8.35,78,80,1,71,0.16
+STU1246,Reyansh Reddy,B.Tech Mechanical,8,83,7.99,7.26,60,75,1,86,-0.73
+STU1247,Sai Rao,B.Tech Computer Science,7,66,7.41,7.12,53,67,4,68,-0.29
+STU1248,Shreya Rao,BCA,3,47,7.21,6.03,47,63,3,56,-1.18
+STU1249,Zoya Reddy,MCA,2,93,8.62,8.37,93,98,0,87,-0.25
+STU1250,Amit Singh,B.Tech Computer Science,8,78,7.73,7.09,52,72,2,60,-0.64

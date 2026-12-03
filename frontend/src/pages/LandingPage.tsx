@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { 
   ShieldAlert, 
@@ -27,8 +27,17 @@ import {
 } from 'lucide-react';
 import { TiltCard } from '../components/TiltCard';
 import { soundFx } from '../lib/soundFx';
+import { api, DEFAULT_DASHBOARD_STATS, DashboardStats } from '../lib/api';
 
 export const LandingPage: React.FC = () => {
+  const [cohort, setCohort] = useState<DashboardStats>(DEFAULT_DASHBOARD_STATS);
+  useEffect(() => {
+    let active = true;
+    api.getDashboard().then(d => { if (active) setCohort(d); });
+    return () => { active = false; };
+  }, []);
+  const pct = (n: number) => (cohort.totalStudents ? ((n / cohort.totalStudents) * 100).toFixed(1) : '0.0');
+
   return (
     <div className="min-h-screen relative overflow-hidden">
       
@@ -124,9 +133,9 @@ export const LandingPage: React.FC = () => {
                     className="p-4 rounded-2xl bg-[#0b1120] border border-white/[0.12] hover:border-indigo-500/40 transition-all cursor-pointer hover:bg-[#11182c]"
                   >
                     <div className="text-[11px] font-mono text-slate-300 uppercase tracking-wider">Cohort Monitored</div>
-                    <div className="text-3xl font-extrabold text-white font-mono mt-1">1,250</div>
+                    <div className="text-3xl font-extrabold text-white font-mono mt-1">{cohort.totalStudents.toLocaleString()}</div>
                     <div className="text-[11px] text-emerald-400 flex items-center gap-1 mt-1 font-mono font-semibold">
-                      <span>✓ 100% active telemetry</span>
+                      <span>Simulated demo cohort</span>
                     </div>
                   </div>
 
@@ -135,7 +144,7 @@ export const LandingPage: React.FC = () => {
                     className="p-4 rounded-2xl bg-[#0b1120] border border-white/[0.12] hover:border-rose-500/40 transition-all cursor-pointer hover:bg-[#11182c]"
                   >
                     <div className="text-[11px] font-mono text-slate-300 uppercase tracking-wider">High Risk Alert</div>
-                    <div className="text-3xl font-extrabold text-rose-400 font-mono mt-1">84 <span className="text-xs text-slate-300 font-normal">(6.7%)</span></div>
+                    <div className="text-3xl font-extrabold text-rose-400 font-mono mt-1">{cohort.highRisk} <span className="text-xs text-slate-300 font-normal">({pct(cohort.highRisk)}%)</span></div>
                     <div className="text-[11px] text-rose-300 flex items-center gap-1 mt-1 font-mono font-semibold">
                       <span>● Priority advising queue</span>
                     </div>
@@ -148,7 +157,7 @@ export const LandingPage: React.FC = () => {
                     <div className="text-[11px] font-mono text-slate-300 uppercase tracking-wider">ML Validation</div>
                     <div className="text-3xl font-extrabold text-cyan-300 font-mono mt-1">0.925 <span className="text-xs text-slate-300 font-normal">AUC</span></div>
                     <div className="text-[10px] text-slate-300 mt-1 font-mono font-medium">
-                      UCI Benchmark (4,424 samples)
+                      Trained on real UCI data (4,424 students)
                     </div>
                   </div>
 
@@ -156,10 +165,10 @@ export const LandingPage: React.FC = () => {
                     onMouseEnter={() => soundFx.playHover()}
                     className="p-4 rounded-2xl bg-[#0b1120] border border-white/[0.12] hover:border-indigo-500/40 transition-all cursor-pointer hover:bg-[#11182c]"
                   >
-                    <div className="text-[11px] font-mono text-slate-300 uppercase tracking-wider">Intervention SLA</div>
-                    <div className="text-3xl font-extrabold text-indigo-300 font-mono mt-1">4.2h</div>
+                    <div className="text-[11px] font-mono text-slate-300 uppercase tracking-wider">Medium Risk</div>
+                    <div className="text-3xl font-extrabold text-indigo-300 font-mono mt-1">{cohort.mediumRisk} <span className="text-xs text-slate-300 font-normal">({pct(cohort.mediumRisk)}%)</span></div>
                     <div className="text-[10px] text-indigo-300 mt-1 font-mono font-medium">
-                      Mean advisor response
+                      Watch-list for early support
                     </div>
                   </div>
                 </div>
@@ -171,8 +180,8 @@ export const LandingPage: React.FC = () => {
                       !
                     </div>
                     <div>
-                      <div className="font-bold text-white text-sm">Active Case Study: STU1024 (Kavya Sharma, B.Tech CS Sem 4)</div>
-                      <div className="text-slate-300 text-[11px]">Primary drivers: 2 Course Backlogs (40.5%), GPA drop (-0.9), Attendance (58%)</div>
+                      <div className="font-bold text-white text-sm">Demo Student: STU1024 (Kavya Sharma, MCA Sem 3, simulated)</div>
+                      <div className="text-slate-300 text-[11px]">Example profile: 3 course backlogs, GPA drop (-1.5), attendance 52%</div>
                     </div>
                   </div>
                   <Link 
@@ -261,7 +270,7 @@ export const LandingPage: React.FC = () => {
                 </div>
                 <h3 className="text-lg font-bold text-white mb-2 font-display">Predictive Inference</h3>
                 <p className="text-xs text-slate-400 leading-relaxed">
-                  Calibrated Random Forest and Logistic Regression engines evaluate multi-variate correlations to generate risk probabilities and confidence intervals.
+                  Random Forest and Logistic Regression models evaluate multi-variate correlations to generate risk scores and explain what drives them.
                 </p>
               </div>
             </TiltCard>

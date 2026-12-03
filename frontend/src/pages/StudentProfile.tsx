@@ -106,6 +106,7 @@ export const StudentProfile: React.FC = () => {
       const res = await api.simulate(
         {
           studentId: currData.studentId,
+          riskScore: currData.riskScore,
           attendance: currData.academicDetails.attendance,
           currentGpa: currData.academicDetails.currentGpa,
           previousGpa: currData.academicDetails.previousGpa,
@@ -375,7 +376,7 @@ export const StudentProfile: React.FC = () => {
               
               <p className="text-xs text-slate-400 max-w-xl font-sans leading-relaxed">
                 {profile.studentId === "STU1024"
-                  ? "Standardized benchmark scenario modeling multi-variate academic distress, calibrated backlogs, and counterfactual What-If remediation."
+                  ? "Simulated demo student showing multi-variate academic distress and counterfactual What-If remediation."
                   : "Continuous academic and behavioral telemetry evaluated by DropoutGuard AI Diagnostic Inference Engine."}
               </p>
             </div>
